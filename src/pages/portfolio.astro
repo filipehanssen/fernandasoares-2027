@@ -1,0 +1,43 @@
+---
+import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+const filtros = ["Peças", "Feiras", "Ao Vivo"];
+const pecas = ["Caneca", "Enfeite", "Gnomo", "Porta-vela"];
+---
+<Base titulo="Portfólio — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Portfolio" nome="06-cabecalho-portfolio" largura={280} />
+    <h1>Portfólio</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="filtros" role="group" aria-label="Filtros">
+      {filtros.map((f, i) => <button class="filtro" type="button" aria-pressed={i === 0 ? "true" : "false"}>{f}</button>)}
+    </div>
+    <div class="coluna-texto fumo">
+      <p>Fernanda Soares. Registo Nacional do Artesão n.º 115301. Fotografia por Marco Oliveira Photography.</p>
+      <p>Sou ceramista de fantasia. Crio peças funcionais e artísticas moldadas pela influência do medieval e da fantasia, inspiradas por dragões, castelos, feiticeiros e criaturas lendárias. A minha cerâmica nasce da fusão entre história e imaginação, trazendo para o dia a dia fragmentos de mundos fantásticos.</p>
+      <p>Nasci no Brasil e comecei a trabalhar com as artes aos 9 anos, ao lado da minha mãe. Hoje vivo em Portugal, onde transformo barro em peças carregadas do imaginário fantástico que me acompanha desde a infância.</p>
+      <p>Minhas influências são: O Hobbit, O Senhor dos Anéis, Harry Potter, Eragon, As Crónicas de Nárnia, A Guerra dos Tronos e muitos outros.</p>
+    </div>
+    <ul class="pecas portfolio">
+      {pecas.map((n) => (
+        <li class="peca marca">
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>EXEMPLO — {n}</span>
+          </div>
+          <a class="botao-placa" href="/portfolio/">Ver</a>
+        </li>
+      ))}
+    </ul>
+  </article>
+  <script>
+    document.querySelectorAll<HTMLButtonElement>(".filtro").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll(".filtro").forEach((o) => o.setAttribute("aria-pressed", "false"));
+        b.setAttribute("aria-pressed", "true");
+      });
+    });
+  </script>
+</Base>

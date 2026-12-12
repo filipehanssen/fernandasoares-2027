@@ -1,0 +1,26 @@
+{
+  "name": "fernandasoares-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "start": "node ./dist/server/entry.mjs",
+    "preview": "astro preview --host 127.0.0.1",
+    "preparar": "node scripts/preparar.mjs",
+    "escolher-fornada": "node scripts/escolher-fornada.mjs",
+    "imagens": "node scripts/imagens-webp.mjs",
+    "test": "node --test test/stock.test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "^9.4.4",
+    "@fontsource/crimson-pro": "^5.2.7",
+    "@fontsource/im-fell-english-sc": "^5.2.8",
+    "astro": "^5.16.6",
+    "mysql2": "^3.15.3",
+    "otpauth": "^9.4.1"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

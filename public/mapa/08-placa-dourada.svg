@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5E8C7"/><stop offset="0.25" stop-color="#CFB53B"/>
+      <stop offset="0.7" stop-color="#CFB53B"/><stop offset="1" stop-color="#7A6A22"/>
+    </linearGradient>
+    <linearGradient id="madeira" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A3A3E"/><stop offset="1" stop-color="#27272A"/>
+    </linearGradient>
+  </defs>
+  <!-- moldura dourada com cantos recortados -->
+  <path d="M14 2 H226 L238 14 V50 L226 62 H14 L2 50 V14 Z" fill="url(#ouro)" stroke="#27272A" stroke-width="1.5"/>
+  <!-- tábua escura -->
+  <path d="M18 8 H222 L232 18 V46 L222 56 H18 L8 46 V18 Z" fill="url(#madeira)"/>
+  <!-- veios da madeira -->
+  <g stroke="#0F3D21" stroke-opacity="0.35" stroke-width="1" fill="none">
+    <path d="M20 20 C70 17 120 23 220 19"/><path d="M14 33 C80 36 150 29 226 34"/><path d="M20 46 C90 43 150 48 220 45"/>
+  </g>
+  <!-- filete interior -->
+  <path d="M21 12 H219 L227 20 V44 L219 52 H21 L13 44 V20 Z" fill="none" stroke="#CFB53B" stroke-width="1" stroke-opacity="0.8"/>
+  <!-- rebites -->
+  <g fill="#CFB53B" stroke="#7A6A22" stroke-width="0.6">
+    <circle cx="9" cy="32" r="2.4"/><circle cx="231" cy="32" r="2.4"/>
+  </g>
+  <!-- área de texto (vazia): x 26–214, y 18–46 -->
+  <rect id="area-texto" x="26" y="18" width="188" height="28" fill="none"/>
+</svg>

@@ -1,0 +1,144 @@
+---
+export const prerender = false;
+import Base from "../layouts/Base.astro";
+import posicoes from "../dados/10-posicoes.json";
+import { baloes, frasesEscondidas, boasVindas } from "../content/baloes";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { lerFornadas, escolherAtiva } from "../server/fornadas.mjs";
+
+const ativa = escolherAtiva(lerFornadas());
+const textos = { ...baloes };
+if (!ativa) {
+  textos["placa-natal"] = {
+    ...textos["placa-natal"],
+    titulo: "Próxima fornada em breve",
+    fantasia: "A praça está quieta. O feiticeiro diz que a próxima fornada ainda não abriu.",
+    cta: "Ver as fornadas",
+    href: "/fornadas/",
+  };
+} else {
+  textos["placa-natal"] = { ...textos["placa-natal"], href: "/natal/", titulo: ativa.titulo };
+}
+
+const ligacao: Record<string, string> = {
+  "local-fornadas": "fornadas",
+  "local-portfolio": "portfolio",
+  "local-atelier-do-barro": "atelier-do-barro",
+  "local-contactos": "contactos",
+  "local-agenda": "agenda",
+  "local-informacoes": "informacoes",
+  "local-cavalete-natal": "placa-natal",
+  "local-corvo-instagram": "corvo",
+};
+const fraseDe: Record<string, string> = {
+  "local-poco": "poco",
+  "local-pelourinho": "pelourinho",
+  "local-placa-cuidado-dragao": "dragao",
+};
+const elementos = posicoes.elementos.filter((e) => e.elemento !== "fundo" && !e.elemento.startsWith("feiticeiro"));
+const feiticeiro = posicoes.elementos.find((e) => e.elemento.startsWith("feiticeiro"))!;
+function publico(ficheiro: string) {
+  if (ficheiro === "02-pergaminho.png") return "02-pergaminho.webp";
+  return ficheiro;
+}
+function srcset(ficheiro: string) {
+  const nome = publico(ficheiro);
+  if (!nome.endsWith(".png")) return undefined;
+  const dobro = nome.replace(".png", "@2x.png");
+  if (!existsSync(join(process.cwd(), "public", "mapa", dobro))) return undefined;
+  return `/mapa/${nome} 1x, /mapa/${dobro} 2x`;
+}
+const dados = {
+  caminhos: posicoes.caminhos_pontos_pergaminho_px,
+  largura: posicoes.pergaminho.largura,
+  altura: posicoes.pergaminho.altura,
+  pes: [feiticeiro.ancora_pes_x! - posicoes.pergaminho.x, feiticeiro.ancora_pes_y! - posicoes.pergaminho.y],
+  baloes: textos,
+  frases: frasesEscondidas,
+};
+---
+<Base titulo="Aldeia — Fernanda Soares" corpo="inicio">
+  <main id="conteudo" class="mapa-palco">
+    <img class="fundo-mesa" src="/mapa/01-fundo-mesa.webp" alt="" />
+    <div class="mapa-pergaminho">
+      {elementos.map((el) => {
+        const z = el.elemento.startsWith("arvore") ? 65 : el.z;
+        const estilo = `left:${el.x_pct}%;top:${el.y_pct}%;width:${el.largura_pct}%;height:${el.altura_pct}%;z-index:${z}`;
+        const id = ligacao[el.elemento];
+        const frase = fraseDe[el.elemento];
+        if (el.elemento === "rio") {
+          return <img class="camada rio" src="/mapa/04-rio.svg" alt="" style={estilo} />;
+        }
+        if (el.elemento === "caminhos") {
+          return <img class="camada caminhos" src="/mapa/03-caminhos.svg" alt="" style={estilo} />;
+        }
+        if (el.elemento === "brilho-vela" || el.elemento === "brilho-lanterna") {
+          return <img class="camada brilho-chama" src={`/mapa/${publico(el.ficheiro)}`} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+        }
+        if (el.elemento === "lanterna") {
+          return <img class="camada lanterna" src="/mapa/07-lanterna.png" srcset={srcset("07-lanterna.png")} alt="" style={estilo} />;
+        }
+        if (el.elemento === "vela") {
+          return <img class="camada vela-mesa" src="/mapa/07-vela.png" srcset={srcset("07-vela.png")} alt="" style={estilo} />;
+        }
+        const src = "/mapa/" + publico(el.ficheiro);
+        if (id) {
+          const b = textos[id];
+          return (
+            <a class="camada local" data-cena={id} href={b.href} target={b.externo ? "_blank" : undefined} rel={b.externo ? "noopener noreferrer" : undefined} style={estilo} aria-label={el.placa_texto || b.titulo}>
+              <img src={src} srcset={srcset(el.ficheiro)} alt="" />
+            </a>
+          );
+        }
+        if (frase) {
+          return (
+            <button type="button" class="camada local" data-cena={frase} data-frase="1" style={estilo} aria-label={el.elemento.replace("local-", "")}>
+              <img src={src} srcset={srcset(el.ficheiro)} alt="" />
+            </button>
+          );
+        }
+        const classe = el.elemento.startsWith("arvore") ? "camada arvore" : "camada";
+        return <img class={classe} src={src} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+      })}
+      {elementos.filter((el) => el.placa_texto).map((el) => {
+        const id = ligacao[el.elemento];
+        const b = textos[id];
+        return (
+          <a class="placa placa-local" data-cena={id} href={b.href} target={b.externo ? "_blank" : undefined} rel={b.externo ? "noopener noreferrer" : undefined} style={`left:${el.placa_ancora_x_pct}%;top:${el.placa_ancora_y_pct}%`}>{el.placa_texto}</a>
+        );
+      })}
+      <span class="zona" style="left:0"></span>
+      <span class="zona" style="left:33.33%"></span>
+      <span class="zona" style="left:66.66%"></span>
+      <div class="feiticeiro" style={`left:${feiticeiro.x_pct}%;top:${feiticeiro.y_pct}%;width:${feiticeiro.largura_pct}%;height:${feiticeiro.altura_pct}%`} aria-hidden="true"></div>
+      <div class="balao" role="dialog" aria-live="polite" hidden></div>
+      <aside class="boas-vindas balao" hidden>
+        <p class="balao-titulo">{boasVindas.titulo}</p>
+        <p>{boasVindas.fantasia}</p>
+        <p class="balao-pratica">{boasVindas.pratica}</p>
+      </aside>
+    </div>
+  </main>
+  <section class="miolo encontros">
+    <h2>Encontros de Natal</h2>
+    <p>Yule Festival de Natal, Sintra, 18, 19 e 20 de dezembro. Um Natal inspirado no solstício de inverno, no folclore nórdico e nas lendas dos espíritos da floresta.</p>
+    <p>Mercadinho de Natal, Castelo Branco, a partir de 7 de dezembro. Luzes, casinhas de madeira e artesanato.</p>
+    <p>As feiras, as peças e o dia a dia estão no Instagram da Fernanda, @fernandasoaresatelier.</p>
+  </section>
+  <p class="dica-deslizar">Desliza o mapa para os lados ⟷</p>
+  <ul id="lista-locais" class="lista-locais">
+    <li><a class="placa" href="/fornadas/">Fornadas</a></li>
+    <li><a class="placa" href="/portfolio/">Portfólio</a></li>
+    <li><a class="placa" href="/atelier/">Atelier do Barro</a></li>
+    <li><a class="placa" href="/contactos/">Contactos</a></li>
+    <li><a class="placa" href="/agenda/">Agenda</a></li>
+    <li><a class="placa" href="/informacoes/">Informações</a></li>
+    <li><a class="placa" href="/natal/">Fornada de Natal</a></li>
+    <li><a class="placa" href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+  </ul>
+  <script id="dados-mapa" type="application/json" set:html={JSON.stringify(dados)}></script>
+  <script>
+    import "../scripts/mapa.ts";
+  </script>
+</Base>

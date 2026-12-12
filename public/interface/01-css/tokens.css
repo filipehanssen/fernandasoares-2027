@@ -1,0 +1,14 @@
+/* tokens.css — Interface «Noite na Aldeia» 2027 */
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English+SC&display=swap");
+:root{
+  --carvao:#27272A; --floresta:#0F3D21; --ouro:#CFB53B; --brasa:#FF7514; --vinho:#9B1B30; --pergaminho:#F5E8C7;
+  --madeira-clara:#4a3222; --madeira-escura:#2e1f15; --pergaminho-sombra:#d9c391; --tinta:#3b2f25; --vinho-claro:#c43349; --vinho-escuro:#5e0f1c;
+  --fonte-titulo:"IM Fell English SC", Georgia, "Times New Roman", serif;
+  --fonte-texto:"Crimson Pro", Georgia, "Times New Roman", serif;
+  --t-h1:clamp(1.9rem, 1.2rem + 2.2vw, 3rem); --t-h2:clamp(1.4rem, 1rem + 1.2vw, 2rem); --t-corpo:clamp(1.05rem, .98rem + .25vw, 1.2rem); --t-pequeno:.92rem;
+  --cabecalho-alt:88px; --cabecalho-alt-mobile:56px; --margem:40px; --margem-mobile:16px;
+  --raio:6px; --raio-cartao:4px; --selo:92px; --selo-pequeno:44px;
+  --sombra:0 6px 18px rgb(0 0 0 / .6); --sombra-cartao:0 8px 22px rgb(0 0 0 / .55);
+  --halo-vela:0 0 0 3px var(--carvao), 0 0 14px 4px var(--brasa), 0 0 28px 8px rgb(207 181 59 / .45);
+}
+@media (max-width:699px){ :root{ --cabecalho-alt:var(--cabecalho-alt-mobile); --margem:var(--margem-mobile); --selo:72px; } }

@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+const secoes = [
+  { icone: "19-icone-envios", titulo: "Envios", texto: "Processamento até 3 dias úteis após o pagamento. Envio pelos CTT, só para Portugal continental e ilhas. Entrega estimada: 2 a 5 dias úteis. Continente: 6 € até 200 g, 9 € de 200 g a 2 kg, 12 € acima de 2 kg. Ilhas: o mesmo escalão, mais 3 €. Cada peça vai embalada à parte. Pagamento por PayPal ou transferência bancária. Preços com IVA quando aplicável; vendas nacionais ao abrigo da isenção do artigo 53.º do Código do IVA." },
+  { icone: "19-icone-cuidados", titulo: "Peças artesanais", texto: "Todas as peças são artesanais, únicas e feitas à mão em barro vermelho, com queima a 1135 °C. Podem ter variações de cor, textura, forma, marcas de produção ou vidrado escorrido. Isso faz parte da autenticidade e não é defeito." },
+  { icone: "19-icone-devolucoes", titulo: "Devoluções", texto: "Tens 14 dias corridos para a livre resolução (DL 24/2014), com a peça sem uso e na embalagem original. O custo da devolução é teu. O reembolso faz-se em 14 dias, pelo mesmo meio de pagamento. Não há devolução por mudança de gosto, por diferenças mínimas já descritas, por danos no transporte de volta, nem em peças por medida (art. 17.º). Podes cancelar antes do envio, por contacto@fernandasoares.pt." },
+  { icone: "19-icone-livro", titulo: "Livro de Reclamações", texto: "Livro de Reclamações conforme o DL 156/2005, em papel no atelier e em livroreclamacoes.pt. Fernanda Soares de Miranda, NIF 297637304, Rua das Fontainhas, 37, 6000-445 Castelo Branco. contacto@fernandasoares.pt. Registo Nacional do Artesanato n.º 115301 / UPA 124863. Última atualização: março de 2026." },
+];
+---
+<Base titulo="Informações — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Informacoes" nome="06-cabecalho-informacoes" largura={280} />
+    <h1>Informações</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="infos">
+      {secoes.map((s) => (
+        <section class="info">
+          <img class="icone" src={`/img/interior/Informacoes/${s.icone}-desktop@2x.webp`} alt="" width="72" height="72" />
+          <div>
+            <h2>{s.titulo}</h2>
+            <p>{s.texto}</p>
+          </div>
+          <img class="fita" src="/img/interior/Informacoes/19-fitinha-desktop@2x.webp" alt="" width="28" />
+        </section>
+      ))}
+    </div>
+    <p><a class="sublinhado" href="/privacidade/">Política de Privacidade</a></p>
+  </article>
+</Base>

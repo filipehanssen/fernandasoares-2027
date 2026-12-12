@@ -1,0 +1,14 @@
+{
+  "exemplo": true,
+  "titulo": "EXEMPLO — Fornada de Natal",
+  "slug": "exemplo-natal-2026",
+  "link": "/fornadas/exemplo-natal-2026/",
+  "texto": "EXEMPLO. Dados de demonstração, não são peças reais. Canecas, enfeites, gnomos, presépios, porta-velas e queimadores de incenso, feitos à mão em barro vermelho.",
+  "imagemCavalete": "/mapa/locais/local-cavalete-natal.png",
+  "inicio": "2026-12-01",
+  "fim": "2026-12-24",
+  "produtos": [
+    { "id": "EXEMPLO-CANECA", "quantidade": 2, "nome": "EXEMPLO — Caneca", "preco": "0,00 €" },
+    { "id": "EXEMPLO-GNOMO", "quantidade": 1, "nome": "EXEMPLO — Gnomo", "preco": "0,00 €" }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.local
+segredos/
+src/generated/
+*.log
+.DS_Store

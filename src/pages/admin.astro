@@ -1,0 +1,113 @@
+---
+export const prerender = false;
+import Base from "../layouts/Base.astro";
+import { obterPool } from "../server/db.mjs";
+import { lerCookie, sessaoValida } from "../server/auth.mjs";
+import { listarStock } from "../server/stock.mjs";
+import { lerFornadas } from "../server/fornadas.mjs";
+
+const pool = obterPool();
+const sessao = await sessaoValida(pool, lerCookie(Astro.request.headers.get("cookie"), "fs_sess"));
+const separador = Astro.url.searchParams.get("separador") === "stock" ? "stock" : "fornada";
+const erro = Astro.url.searchParams.get("erro");
+let stock = [];
+let reservas = [];
+if (sessao) {
+  stock = await listarStock(pool);
+  const [rows] = await pool.query("SELECT id, fornada, produto, quantidade, expira_em, estado FROM reservas ORDER BY criada_em DESC LIMIT 30");
+  reservas = rows;
+}
+const fornadas = lerFornadas();
+---
+<Base titulo="Administração — Fernanda Soares">
+  <main class="admin">
+    <h1>Administração</h1>
+    {!sessao ? (
+      <form method="post" action="/api/admin/entrar">
+        <p>Entrada única da Fernanda, com palavra-passe e código da app autenticadora (ou um código de recuperação).</p>
+        {erro && <p>A entrada não foi aceite.</p>}
+        <label>Palavra-passe <input type="password" name="password" autocomplete="current-password" required /></label>
+        <label>Código <input name="codigo" inputmode="numeric" autocomplete="one-time-code" required /></label>
+        <button type="submit">Entrar</button>
+      </form>
+    ) : (
+      <>
+        <nav class="separadores" aria-label="Separadores">
+          <a href="/admin?separador=fornada" aria-current={separador === "fornada" ? "page" : undefined}>Fornada</a>
+          <a href="/admin?separador=stock" aria-current={separador === "stock" ? "page" : undefined}>Stock</a>
+        </nav>
+        {separador === "fornada" ? (
+          <section>
+            <h2>Fornada</h2>
+            <p>Grava o ficheiro JSON neste servidor. Não envia nada para o GitHub: a chave de acesso ainda é criada pela Fernanda.</p>
+            <ul>{fornadas.map((f) => <li>{f.titulo} ({f.inicio} a {f.fim})</li>)}</ul>
+            <form method="post" action="/api/admin/fornada">
+              <input type="hidden" name="csrf" value={sessao.csrf} />
+              <label>Título <input name="titulo" required /></label>
+              <label>Slug <input name="slug" pattern="[a-z0-9-]+" required /></label>
+              <label>Texto <textarea name="texto" rows="3" required></textarea></label>
+              <label>Imagem do cavalete <input name="imagem" value="/mapa/locais/local-cavalete-natal.png" /></label>
+              <label>Início <input name="inicio" type="date" required /></label>
+              <label>Fim <input name="fim" type="date" required /></label>
+              <label>Lote, uma peça por linha: id|quantidade|nome
+                <textarea name="produtos" rows="4" placeholder="EXEMPLO-PECA|1|EXEMPLO — Peça"></textarea>
+              </label>
+              <button type="submit">Gravar fornada</button>
+            </form>
+          </section>
+        ) : (
+          <section>
+            <h2>Stock</h2>
+            <p>Um acerto soma ou retira à quantidade inicial. As vendas já registadas mantêm-se.</p>
+            <table>
+              <thead><tr><th>Fornada</th><th>Peça</th><th>Inicial</th><th>Vendidas</th><th>Reservadas</th><th>Disponível</th><th>Acerto</th></tr></thead>
+              <tbody>
+                {stock.map((l) => (
+                  <tr>
+                    <td>{l.fornada}{l.exemplo ? " (exemplo)" : ""}</td>
+                    <td>{l.produto}</td>
+                    <td>{l.quantidade_inicial}</td>
+                    <td>{l.vendidas}</td>
+                    <td>{l.reservadas}</td>
+                    <td>{l.disponivel}</td>
+                    <td>
+                      <form method="post" action="/api/admin/stock">
+                        <input type="hidden" name="csrf" value={sessao.csrf} />
+                        <input type="hidden" name="fornada" value={l.fornada} />
+                        <input type="hidden" name="produto" value={l.produto} />
+                        <input name="delta" type="number" value="1" style="width:4rem" />
+                        <button type="submit">Acertar</button>
+                      </form>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <h3>Reservas</h3>
+            <table>
+              <thead><tr><th>Peça</th><th>Estado</th><th>Até</th><th></th></tr></thead>
+              <tbody>
+                {reservas.map((r) => (
+                  <tr>
+                    <td>{r.fornada} / {r.produto}</td>
+                    <td>{r.estado}</td>
+                    <td>{new Date(r.expira_em).toISOString()}</td>
+                    <td>
+                      {r.estado === "pendente" && (
+                        <form method="post" action="/api/admin/stock">
+                          <input type="hidden" name="csrf" value={sessao.csrf} />
+                          <input type="hidden" name="reserva" value={r.id} />
+                          <button type="submit">Confirmar pagamento</button>
+                        </form>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        )}
+      </>
+    )}
+  </main>
+</Base>

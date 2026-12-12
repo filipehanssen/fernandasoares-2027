@@ -1,0 +1,173 @@
+---
+interface Props { titulo: string; descricao?: string; corpo?: string; }
+const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
+const caminho = Astro.url.pathname;
+const inicio = caminho === "/";
+const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal", "/entrar", "/conta", "/pagamento", "/administracao", "/privacidade", "/fernanda", "/cursos", "/historias"].some((p) => caminho.startsWith(p));
+const folha = interior && !caminho.startsWith("/contactos");
+const locais = [
+  { id: "fornadas", href: "/fornadas/", nome: "Fornadas" },
+  { id: "portfolio", href: "/portfolio/", nome: "Portfólio" },
+  { id: "atelier-do-barro", href: "/atelier/", nome: "Atelier" },
+  { id: "contactos", href: "/contactos/", nome: "Contactos" },
+  { id: "agenda", href: "/agenda/", nome: "Agenda" },
+  { id: "informacoes", href: "/informacoes/", nome: "Informações" },
+  { id: "natal", href: "/natal/", nome: "Natal" },
+  { id: "aldeia", href: "/", nome: "Aldeia" },
+];
+function atual(href: string) {
+  if (href === "/") return caminho === "/";
+  return caminho.startsWith(href);
+}
+---
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    <link rel="stylesheet" href="/interface/01-css/tokens.css" />
+    <link rel="stylesheet" href="/interface/01-css/componentes.css" />
+    <link rel="stylesheet" href="/interface/01-css/mapa.css" />
+    <link rel="stylesheet" href="/interface/01-css/interior.css" />
+    <link rel="stylesheet" href="/interface/01-css/barra-fornada.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Petrona:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body class:list={[corpo, interior && "interior", folha && "folha"]}>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+    <header class="barra-fornada">
+        <a class="brand" href="/">
+          <img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Borboleta, marca de Fernanda Soares" width="192" height="192" />
+          <span class="brand-name">FERNANDA SOARES<small>Cerâmica Fantástica</small></span>
+        </a>
+        <div class="festa-tools">
+          <button class="cesto-btn" type="button" id="abrir-cesto" aria-expanded="false" aria-controls="cesto" aria-label="Abrir o cesto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 10.5h11l-.9 8.1a1.3 1.3 0 0 1-1.3 1.1H8.7a1.3 1.3 0 0 1-1.3-1.1z"/><path d="M8.2 10.5c.2-2.8 1.7-4.6 3.8-4.6s3.6 1.8 3.8 4.6"/><path d="M8.6 13.4h6.8M8.4 16.2h7.2"/></svg>
+            <span class="cesto-n" hidden>0</span>
+          </button>
+          <a class="entrar-btn" href="/entrar/" aria-label="Entrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="2.4"/><path d="M6.2 19c.8-3 2.8-4.4 5.8-4.4s5 1.4 5.8 4.4"/></svg>
+          </a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-site" aria-label="Abrir o menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M8 17h11"/></svg>
+          </button>
+        </div>
+        <nav class="menu-panel" id="menu-site" hidden aria-label="O site">
+          <button class="sobre-btn" type="button" id="abrir-sobre">O que é a fornada?</button>
+          <a href="/" aria-current={caminho === "/" ? "page" : undefined}>Início</a>
+          <a href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a>
+          <a href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a>
+          <a href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a>
+          <a href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier do Barro</a>
+          <a href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a>
+          <a href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a>
+          <a href="/fernanda/" aria-current={caminho.startsWith("/fernanda") ? "page" : undefined}>Fernanda</a>
+          <a href="/cursos/" aria-current={caminho.startsWith("/cursos") ? "page" : undefined}>Cursos</a>
+          <a href="/historias/" aria-current={caminho.startsWith("/historias") ? "page" : undefined}>Histórias</a>
+        </nav>
+        <dialog class="sobre-fornada" id="sobre-fornada">
+          <p>Cada fornada tem um conjunto de peças à venda. É só escolher, adicionar ao cesto de compras e finalizar a compra.</p>
+          <button type="button" class="sobre-fechar">Fechar</button>
+        </dialog>
+        <div class="cesto-painel" id="cesto" hidden>
+          <p class="cesto-vazio">O cesto está vazio.</p>
+          <ul class="cesto-linhas"></ul>
+          <a class="sobre-btn" href="/pagamento/">Efetuar pagamento</a>
+        </div>
+      </header>
+    {folha ? (
+      <div class="folha-aberta">
+        <img class="folha-ponta" src="/img/interior/Comuns/09-pergaminho-topo-desktop@2x.webp" alt="" width="900" />
+        <div class="folha-meio"><slot /></div>
+        <img class="folha-ponta" src="/img/interior/Comuns/09-pergaminho-base-desktop@2x.webp" alt="" width="900" />
+      </div>
+    ) : <slot />}
+    <footer class="rodape-ilustrado">
+      <div class="rodape-placa">
+        <picture>
+          <source media="(min-width: 768px)" srcset="/img/interior/Comuns/20-rodape-placa-desktop@2x.webp" type="image/webp" />
+          <source media="(min-width: 768px)" srcset="/img/interior/Comuns/20-rodape-placa-desktop@2x.png" type="image/png" />
+          <source srcset="/img/interior/Comuns/20-rodape-placa-telemovel@2x.webp" type="image/webp" />
+          <img src="/img/interior/Comuns/20-rodape-placa-telemovel@2x.png" alt="" width="340" />
+        </picture>
+        <a class="rodape-livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer"><span class="sr">Livro de Reclamações</span></a>
+      </div>
+      <p class="rodape-linha"><a class="sublinhado" href="/informacoes/">Informações</a> · <a class="sublinhado" href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a> · © Fernanda Soares</p>
+    </footer>
+    <script>
+      const botao = document.querySelector<HTMLButtonElement>(".botao-menu");
+      const painel = document.querySelector<HTMLElement>("#painel-menu");
+      const fechar = () => {
+        painel?.classList.remove("aberto");
+        if (painel) painel.hidden = true;
+        botao?.setAttribute("aria-expanded", "false");
+      };
+      botao?.addEventListener("click", () => {
+        const abrir = botao.getAttribute("aria-expanded") !== "true";
+        botao.setAttribute("aria-expanded", abrir ? "true" : "false");
+        painel?.classList.toggle("aberto", abrir);
+        if (painel) painel.hidden = !abrir;
+      });
+      const menuBtn = document.querySelector<HTMLButtonElement>(".barra-fornada .menu-btn");
+      const menu = document.querySelector<HTMLElement>("#menu-site");
+      const fecharMenu = () => {
+        if (menu) menu.hidden = true;
+        menuBtn?.setAttribute("aria-expanded", "false");
+      };
+      menuBtn?.addEventListener("click", () => {
+        const abrir = menuBtn.getAttribute("aria-expanded") !== "true";
+        menuBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
+        if (menu) menu.hidden = !abrir;
+      });
+      const cestoBtn = document.querySelector<HTMLButtonElement>("#abrir-cesto");
+      const cesto = document.querySelector<HTMLElement>("#cesto");
+      const pintarCesto = () => {
+        const lista = JSON.parse(sessionStorage.getItem("aldeia-cesto") || "[]") as { nome: string; preco: string }[];
+        const vazio = cesto?.querySelector(".cesto-vazio") as HTMLElement | null;
+        const linhas = cesto?.querySelector(".cesto-linhas");
+        if (vazio) vazio.hidden = lista.length > 0;
+        if (linhas) {
+          linhas.replaceChildren();
+          for (const item of lista) {
+            const li = document.createElement("li");
+            li.textContent = `${item.nome} — ${item.preco}`;
+            linhas.append(li);
+          }
+        }
+        const badge = document.querySelector(".cesto-n");
+        if (badge) {
+          badge.textContent = String(lista.length);
+          badge.toggleAttribute("hidden", lista.length === 0);
+        }
+      };
+      pintarCesto();
+      window.addEventListener("aldeia-cesto", pintarCesto);
+      cestoBtn?.addEventListener("click", () => {
+        const abrir = cestoBtn.getAttribute("aria-expanded") !== "true";
+        cestoBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
+        if (cesto) cesto.hidden = !abrir;
+        pintarCesto();
+      });
+      const sobre = document.querySelector<HTMLDialogElement>("#sobre-fornada");
+      document.querySelector("#abrir-sobre")?.addEventListener("click", () => sobre?.showModal());
+      sobre?.querySelector(".sobre-fechar")?.addEventListener("click", () => sobre.close());
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") {
+          fechar();
+          fecharMenu();
+          if (cesto) cesto.hidden = true;
+          cestoBtn?.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.addEventListener("pointerdown", (ev) => {
+        const alvo = ev.target as Node;
+        if (painel && !painel.hidden && !painel.contains(alvo) && !botao?.contains(alvo)) fechar();
+        if (menu && !menu.hidden && !menu.contains(alvo) && !menuBtn?.contains(alvo)) fecharMenu();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+.fundo-mesa{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.camada{position:absolute;pointer-events:none;display:block}
+.local{pointer-events:auto;background:none;border:0;padding:0;cursor:pointer}
+.local img{width:100%;height:100%;object-fit:fill}
+.rio,.caminhos,.brilho-chama,.lanterna,.vela-mesa{object-fit:fill}
+.brilho-chama{mix-blend-mode:screen}
+.lanterna{transform-origin:top center}
+.local.visitada::after{content:"";position:absolute;left:42%;top:8%;width:14%;height:18%;background:radial-gradient(circle,var(--pergaminho),var(--brasa) 55%,transparent 72%);pointer-events:none}
+.mapa-pergaminho .placa-local{position:absolute;transform:translate(-50%,-50%);z-index:70;min-width:9.4%}
+.feiticeiro{position:absolute;z-index:60;background:url(/mapa/feiticeiro.webp) 0 0 / 600% 800% no-repeat;pointer-events:none}
+.balao{position:absolute;z-index:80;width:min(280px,46%);color:var(--carvao);padding:18px 16px 22px;background:linear-gradient(180deg,rgb(239 223 183 / .78),rgb(245 232 199 / .72) 12%,rgb(245 232 199 / .72) 88%,rgb(230 211 166 / .78));border-top:8px solid rgb(217 195 145 / .55);border-bottom:8px solid rgb(217 195 145 / .55);box-shadow:0 8px 22px rgb(0 0 0 / .28)}
+.balao::before{content:"";position:absolute;inset:0;background:url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px;opacity:.38;pointer-events:none}
+.balao > *{position:relative}
+.balao p{margin:.3rem 0}
+.balao-titulo{font-family:var(--fonte-titulo);color:var(--vinho);margin:0 0 6px}
+.balao-pratica{font-size:.92rem}
+.balao-cta{display:inline-block;margin-top:.4rem;background:var(--vinho);color:var(--pergaminho);padding:.35rem .7rem;border-radius:4px}
+.boas-vindas{left:50%;right:auto;top:0;transform:translateX(-50%);width:min(460px,52%);max-height:20%;overflow:auto;padding:8px 12px 10px;font-size:.86rem}
+.zona{position:absolute;top:0;bottom:0;width:33.33%;pointer-events:none}
+.brilho-chama.animar{animation:tremeluz 2.4s ease-in-out infinite alternate}
+.rio.animar{animation:rio-correr 8s linear infinite}
+.lanterna.animar{animation:lanterna-oscilar 3.2s ease-in-out infinite alternate}
+@keyframes tremeluz{from{opacity:.75}to{opacity:1}}
+@keyframes rio-correr{from{transform:translateY(0)}to{transform:translateY(-1%)}}
+@keyframes lanterna-oscilar{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){
+  .brilho-chama.animar,.rio.animar,.lanterna.animar{animation:none}
+}

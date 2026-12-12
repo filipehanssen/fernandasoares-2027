@@ -1,0 +1,36 @@
+---
+export const prerender = false;
+import Base from "../../layouts/Base.astro";
+import { lerFornadas } from "../../server/fornadas.mjs";
+const { slug } = Astro.params;
+const fornada = lerFornadas().find((f) => f.slug === slug);
+if (!fornada) return new Response(null, { status: 404, statusText: "Não encontrada" });
+---
+<Base titulo={`${fornada.titulo} — Fernanda Soares`}>
+  <article id="conteudo" class="pagina">
+    <p><a href="/fornadas/">Fornadas</a></p>
+    <h1>{fornada.titulo}</h1>
+    {fornada.exemplo && <p class="aviso-exemplo">EXEMPLO. Estas peças e preços não são uma venda real.</p>}
+    <img src={fornada.imagemCavalete} alt="" width="160" />
+    <p>{fornada.texto}</p>
+    <ul>
+      {fornada.produtos.map((p) => (
+        <li>
+          {p.nome} — {p.preco}
+          <form method="post" action="/api/venda">
+            <input type="hidden" name="fornada" value={fornada.slug} />
+            <input type="hidden" name="produto" value={p.id} />
+            <input type="hidden" name="quantidade" value="1" />
+            <button type="submit">Comprar exemplo</button>
+          </form>
+          <form method="post" action="/api/reserva">
+            <input type="hidden" name="fornada" value={fornada.slug} />
+            <input type="hidden" name="produto" value={p.id} />
+            <input type="hidden" name="quantidade" value="1" />
+            <button type="submit">Reservar por transferência (24 h)</button>
+          </form>
+        </li>
+      ))}
+    </ul>
+  </article>
+</Base>

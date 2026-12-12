@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+import eventos from "../content/agenda.json";
+const papeis = ["18-papel-1", "18-papel-2", "18-papel-3"];
+---
+<Base titulo="Agenda — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Agenda" nome="06-cabecalho-agenda" largura={280} />
+    <h1>Agenda</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="quadro">
+      <div class="papeis">
+        {eventos.map((e, i) => (
+          <article class="papel">
+            <img src={`/img/interior/Agenda/${papeis[i % 3]}-desktop@2x.webp`} alt="" />
+            <div>
+              <p>{e.tipo}</p>
+              <time>{e.data}</time>
+              <h2>{e.nome}</h2>
+              <p>{e.local}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </article>
+</Base>

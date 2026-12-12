@@ -1,0 +1,55 @@
+.barra-fornada{
+  position:sticky;z-index:200;top:0;display:flex;align-items:center;justify-content:space-between;
+  gap:.75rem;padding:.55rem 1rem .45rem;color:#efe6d4;
+  background:linear-gradient(rgba(10,16,13,.94),rgba(10,16,13,.78));
+  border-bottom:1px solid color-mix(in srgb,#3e7388 40%,transparent);
+}
+.barra-fornada .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:#efe6d4}
+.barra-fornada .brand img{width:2.5rem;height:2.5rem;border-radius:50%}
+.barra-fornada .brand-name{font-family:"Cinzel","Palatino Linotype",Palatino,serif;font-weight:500;letter-spacing:.035em;font-size:1rem;line-height:1.05}
+.barra-fornada .brand-name small{display:block;margin-top:.2rem;font-family:"Cinzel","Palatino Linotype",Palatino,serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#d7b56a;font-weight:400}
+.barra-fornada .festa-tools{display:flex;align-items:center;gap:.45rem;margin-left:auto}
+.barra-fornada .cesto-btn,.barra-fornada .entrar-btn,.barra-fornada .menu-btn{
+  display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;padding:0;
+  border-radius:50%;border:1.5px solid rgba(240,212,138,.9);background:rgba(12,16,13,.78);color:#f3d48a;
+  text-decoration:none;cursor:pointer;
+}
+.barra-fornada .cesto-btn svg,.barra-fornada .entrar-btn svg,.barra-fornada .menu-btn svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.barra-fornada .cesto-btn svg{width:1.25rem;height:1.25rem;stroke-width:1.6}
+.barra-fornada .cesto-btn{position:relative}
+.barra-fornada .menu-btn[aria-expanded="true"]{background:#f3d48a;color:#1a140c}
+.barra-fornada .menu-panel{
+  position:absolute;top:calc(100% - .1rem);right:.7rem;z-index:201;display:flex;flex-direction:column;
+  min-width:16rem;max-height:min(70vh,36rem);overflow:auto;padding:.4rem;
+  border:1px solid rgba(240,212,138,.55);border-radius:.95rem;background:rgba(10,14,12,.97);
+  box-shadow:0 18px 40px rgba(0,0,0,.45);
+}
+.barra-fornada .menu-panel[hidden]{display:none}
+.barra-fornada .menu-panel a{
+  display:flex;align-items:center;min-height:2.75rem;padding:.3rem .85rem;border-radius:.7rem;
+  color:#f6efe2;text-decoration:none;font-family:"Cinzel","Palatino Linotype",Palatino,serif;font-size:.92rem;letter-spacing:.04em;
+}
+.barra-fornada .menu-panel a:hover,.barra-fornada .menu-panel a[aria-current="page"]{background:rgba(240,212,138,.12)}
+.barra-fornada .menu-panel a[aria-current="page"]{color:#f3d48a}
+.barra-fornada .sobre-btn{
+  display:block;margin:.15rem .15rem .5rem;padding:.75rem .85rem;border-radius:.75rem;border:1.5px solid #fff1c9;
+  background:radial-gradient(circle at 50% 0%,rgba(255,236,190,.28),transparent 55%),linear-gradient(180deg,#6a5224,#241c10);
+  color:#fff6df;font-family:"Cinzel","Palatino Linotype",Palatino,serif;font-size:.82rem;font-weight:500;letter-spacing:.08em;
+  line-height:1.3;text-align:center;text-transform:uppercase;cursor:pointer;
+}
+.barra-fornada .cesto-painel{
+  position:absolute;top:calc(100% + .35rem);right:.7rem;z-index:202;width:min(18rem,80vw);padding:.8rem .9rem;
+  background:rgba(10,14,12,.97);color:#f6efe2;border:1px solid rgba(240,212,138,.55);border-radius:.7rem;
+  font-family:Petrona,Palatino,serif;
+}
+.barra-fornada .cesto-linhas{list-style:none;margin:.4rem 0;padding:0}
+.barra-fornada .cesto-vazio{margin:0}
+.barra-fornada .sobre-fornada{border:1px solid rgba(240,212,138,.45);border-radius:1rem;background:#12211b;color:#efe6d4;max-width:28rem;font-family:Petrona,Palatino,serif}
+.barra-fornada .sobre-fechar{margin-top:.7rem;background:none;border:0;color:#f3d48a;font-family:"Cinzel",Palatino,serif;cursor:pointer}
+@media (max-width:899px){
+  .barra-fornada{padding:.4rem .7rem}
+  .barra-fornada .brand-name{font-size:.78rem}
+}
+@media (min-width:700px){
+  .barra-fornada{padding-inline:max(1.4rem,calc((100% - 78rem) / 2))}
+}

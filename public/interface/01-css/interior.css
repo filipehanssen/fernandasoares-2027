@@ -1,0 +1,141 @@
+.interior{color:var(--pergaminho)}
+.interior .cabecalho{background:none;box-shadow:none;padding:8px 12px 0;position:relative;z-index:40}
+.placa-topo{display:block;margin:0 auto;width:min(900px,92vw)}
+.placa-topo img{width:100%;height:auto;display:block}
+.nav-icones{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin:6px auto 0;padding:0;max-width:820px}
+.nav-icones a{min-height:44px;display:inline-flex;align-items:center;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:.95rem;letter-spacing:.04em;opacity:.82}
+.nav-icones a[aria-current="page"]{color:var(--brasa);opacity:1}
+.botao-menu{display:none;position:absolute;top:18px;right:12px;min-width:44px;min-height:44px;padding:0 8px;border:0;background:none;cursor:pointer;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:.95rem}
+.painel-menu{display:none}
+.painel-menu.aberto{display:block;position:absolute;z-index:80;right:8px;top:100%;width:min(220px,70vw);padding:8px 4px}
+.folha .painel-grelha a{color:var(--carvao)}
+.folha .painel-grelha a[aria-current="page"]{color:var(--brasa)}
+.painel-grelha{list-style:none;margin:0;padding:0;display:grid}
+.painel-grelha a{display:flex;align-items:center;min-height:44px;padding:0 8px;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:1.05rem}
+.painel-grelha a[aria-current="page"]{color:var(--brasa)}
+.folha-aberta{width:min(1080px,96vw);margin:8px auto 0}
+.folha-ponta{display:block;width:100%;height:auto}
+.folha-meio{background:url("/img/interior/Comuns/09-pergaminho-meio-desktop@2x.webp") center top / 100% auto repeat-y;color:var(--carvao);margin-top:-140px;position:relative;z-index:1}
+.folha-aberta > .folha-ponta:last-child{margin-top:-120px}
+.folha .miolo h1,.folha .info h2,.folha .oferta h2{color:var(--verde)}
+.folha .coluna-texto,.folha .nota-exemplo,.folha .info p,.folha .oferta p,.folha .papel{color:var(--carvao)}
+.folha .sublinhado{color:var(--carvao)}
+.miolo{position:relative;z-index:1;width:min(1100px,100%);margin:0 auto;padding:8px 16px 24px;text-align:center;overflow-x:clip}
+.cabeca-pagina{margin:8px auto 0}
+.cabeca-pagina img{width:min(280px,46vw);height:auto}
+.miolo h1{margin:.2rem 0 0;color:var(--ouro);font-size:clamp(2rem,4vw,3rem)}
+.divisor{width:min(420px,70vw);height:auto;margin:4px auto 12px}
+.fumo{position:relative}
+.fumo::before{content:"";position:absolute;inset:-20px -8% -20px;background:image-set(url("/img/interior/Comuns/08-fumo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Comuns/08-fumo-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat;pointer-events:none;z-index:0}
+.fumo > *{position:relative;z-index:1}
+.coluna-texto{width:min(680px,100%);margin:0 auto;color:var(--pergaminho);text-align:center}
+.sublinhado{display:inline-block;color:var(--pergaminho);background:image-set(url("/img/interior/Comuns/14-sublinhado-telemovel@2x.webp") type("image/webp"),url("/img/interior/Comuns/14-sublinhado-telemovel@2x.png") type("image/png")) center bottom / 100% 8px no-repeat;text-decoration:none;padding-bottom:4px}
+.botao-placa,.botao-selo{display:inline-grid;place-items:center;border:0;cursor:pointer;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:1.15rem;text-decoration:none;background:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-normal@2x.png") type("image/png")) center/100% 100% no-repeat;min-height:56px;width:100%;max-width:100%;padding:8px 16px}
+.botao-placa:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-hover@2x.png") type("image/png"))}
+.botao-placa:active{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-premido@2x.png") type("image/png"))}
+.botao-selo{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-normal@2x.png") type("image/png"));width:96px;height:96px;min-height:44px;border-radius:50%}
+.botao-selo:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-hover@2x.png") type("image/png"))}
+.botao-selo:active{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-premido@2x.png") type("image/png"))}
+.pecas{display:grid;grid-template-columns:1fr;gap:28px;width:min(1080px,100%);margin:18px auto 0;list-style:none;padding:0}
+.peca{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:36px 28px 32px;background:none}
+.peca::before,.oferta::before{content:"";position:absolute;inset:6px;border:1.25px solid #4a4338;outline:1.25px solid #4a4338;outline-offset:-5px;pointer-events:none}
+.peca .moldura{display:none}
+.pecas.portfolio{gap:18px;margin-top:8px}
+.pecas.anuncio{grid-template-columns:1fr}
+.anuncio-peca{gap:10px;padding:28px 22px 24px}
+.anuncio-peca .foto{width:min(180px,68%);aspect-ratio:1;object-fit:cover;margin:0;border-radius:.7rem;border:1px solid #8b6244;box-shadow:0 0 0 4px rgb(245 232 199 / .45),0 0 0 5px #c4a15a;background:#1a140f}
+.anuncio-peca h2{margin:.2rem 0 0;color:var(--verde);font-size:1.35rem}
+.anuncio-peca .preco{margin:0;font-family:var(--fonte-titulo);color:var(--vinho)}
+.anuncio-peca .curta{margin:0 0 4px;color:var(--carvao)}
+.anuncio-peca .botao-placa{width:min(200px,100%);margin-top:4px}
+.pergaminho-peca{border:0;padding:0;background:transparent;max-width:min(520px,94vw)}
+.pergaminho-peca::backdrop{background:rgb(10 14 12 / .55)}
+.pergaminho-miolo{padding:72px 64px 80px;color:var(--carvao);background:url("/img/interior/Comuns/09-pergaminho-meio-desktop@2x.webp") center / 100% 100% no-repeat;text-align:left}
+.pergaminho-miolo h2{margin:0 0 8px;color:var(--verde);font-family:var(--fonte-titulo)}
+.pergaminho-miolo h3{margin:.8rem 0 .2rem;font-family:var(--fonte-titulo);font-size:1rem}
+.pergaminho-miolo ul{margin:0;padding-left:1.1rem}
+@media (min-width:768px){
+  .pecas.anuncio{grid-template-columns:repeat(2,1fr)}
+}
+.peca .moldura{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);pointer-events:none}
+.peca .moldura path,.peca .moldura rect{fill:none;stroke:#4a4338;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+.peca .foto{width:min(240px,70%);height:auto;margin-bottom:-18px;position:relative;z-index:1}
+.peca .sombra{width:min(200px,60%);height:auto;margin-top:-8px}
+.etiqueta{position:relative;width:min(160px,70%);min-height:80px;display:grid;place-items:center}
+.etiqueta img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.etiqueta span{position:relative;color:var(--carvao);font-family:var(--fonte-titulo);font-size:1rem;padding:18px 16px 8px}
+.nota-exemplo{color:var(--brasa);font-size:.92rem}
+.ofertas{display:grid;grid-template-columns:1fr;gap:18px;width:min(860px,100%);margin:12px auto}
+.oferta{position:relative;padding:22px 16px 16px;background:none}
+.oferta img{width:min(140px,40vw);height:auto}
+.carta{position:relative;width:min(340px,100%);margin:0 auto;padding:36px 28px 72px;background:image-set(url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat;text-align:left;color:var(--carvao)}
+.carta label{display:block;margin:10px 0 2px;font-family:var(--fonte-titulo)}
+.carta fieldset{border:0;margin:12px 0;padding:0}
+.carta legend{font-family:var(--fonte-titulo);color:var(--verde)}
+.carta table{width:100%;border-collapse:collapse;font-size:.95rem}
+.carta th,.carta td{text-align:left;padding:6px 4px;vertical-align:top}
+.conta-nav{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;margin:8px 0 16px}
+.conta-nav a{color:var(--carvao);font-family:var(--fonte-titulo)}
+.carta input,.carta textarea{width:100%;border:0;background:image-set(url("/img/interior/Contactos/17-linha-campo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-linha-campo-telemovel@2x.png") type("image/png")) left bottom / 100% 12px no-repeat;color:var(--carvao);font:1.05rem var(--fonte-texto);padding:6px 2px 10px}
+.carta textarea{min-height:90px;resize:vertical}
+.pena{position:absolute;right:8px;bottom:8px;width:72px;height:auto;pointer-events:none}
+.selo-enviar{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:88px;height:88px;border:0;background:image-set(url("/img/interior/Contactos/17-selo-enviar-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-selo-enviar-telemovel@2x.png") type("image/png")) center/contain no-repeat;color:var(--pergaminho);font-family:var(--fonte-titulo);cursor:pointer}
+.quadro{position:relative;width:min(900px,100%);margin:12px auto}
+.quadro .tabua{display:none}
+.papeis{display:grid;gap:16px}
+.papel{position:relative;width:min(320px,100%);margin:0 auto;min-height:140px;display:grid;place-items:center;color:var(--carvao);padding:24px}
+.papel img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.papel div{position:relative}
+.infos{width:min(680px,100%);margin:0 auto;display:grid;gap:8px}
+.info{display:grid;grid-template-columns:56px 1fr 36px;gap:10px;align-items:center;text-align:left}
+.info h2{margin:0;color:var(--ouro);font-size:1.35rem}
+.info p{margin:.15rem 0 0}
+.info .icone{width:56px;height:56px;object-fit:contain}
+.info .fita{width:28px;height:auto}
+.filtros{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:8px 0 4px}
+.filtro{border:0;cursor:pointer;min-height:44px;min-width:110px;padding:8px 12px;color:var(--carvao);font-family:var(--fonte-titulo);background:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-normal-telemovel@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-normal-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat}
+.filtro[aria-pressed="true"]{color:var(--pergaminho);background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-telemovel@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-telemovel@2x.png") type("image/png"))}
+.rodape-ilustrado{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 12px 28px;background:transparent}
+.rodape-placa{position:relative;width:min(340px,92vw)}
+.rodape-placa img{width:100%;height:auto;display:block}
+.rodape-livro{position:absolute;right:8%;bottom:18%;width:42%;height:36%;display:block;overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rodape-linha{margin:0;font-size:.9rem;color:var(--pergaminho)}
+.rodape-linha .sublinhado{color:var(--pergaminho)}
+@media (min-width:768px){
+  .placa-topo{width:min(900px,70vw)}
+  .botao-menu,.painel-menu{display:none !important}
+  .nav-icones{display:flex}
+  .fumo::before{background-image:image-set(url("/img/interior/Comuns/08-fumo-desktop@2x.webp") type("image/webp"),url("/img/interior/Comuns/08-fumo-desktop@2x.png") type("image/png"))}
+  .botao-placa{width:200px;height:60px;background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-normal@2x.png") type("image/png"))}
+  .botao-placa:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-hover@2x.png") type("image/png"))}
+  .botao-placa:active{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-premido@2x.png") type("image/png"))}
+  .botao-selo{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-desktop-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-desktop-normal@2x.png") type("image/png"))}
+  .pecas{grid-template-columns:repeat(4,1fr)}
+  .pecas.portfolio{grid-template-columns:repeat(4,1fr)}
+  .pecas.portfolio{grid-template-columns:1fr 1fr}
+  .etiqueta{width:200px;min-height:90px}
+  .peca .sombra{width:220px}
+  .ofertas{grid-template-columns:1fr 1fr}
+  .oferta img{width:200px}
+  .carta{width:min(640px,100%);padding:64px 72px 90px;background-image:image-set(url("/img/interior/Contactos/17-carta-fundo-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-carta-fundo-desktop@2x.png") type("image/png"))}
+  .carta input,.carta textarea{background-image:image-set(url("/img/interior/Contactos/17-linha-campo-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-linha-campo-desktop@2x.png") type("image/png"))}
+  .selo-enviar{background-image:image-set(url("/img/interior/Contactos/17-selo-enviar-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-selo-enviar-desktop@2x.png") type("image/png"))}
+  .papeis{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;gap:16px}
+  .papel{width:auto;min-height:180px}
+  .info{grid-template-columns:72px 1fr 48px}
+  .info .icone{width:72px;height:72px}
+  .filtro{min-width:130px;background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-normal-desktop@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-normal-desktop@2x.png") type("image/png"))}
+  .filtro[aria-pressed="true"]{background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-desktop@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-desktop@2x.png") type("image/png"))}
+  .rodape-placa{width:min(600px,70vw)}
+  .sublinhado{background-image:image-set(url("/img/interior/Comuns/14-sublinhado-desktop@2x.webp") type("image/webp"),url("/img/interior/Comuns/14-sublinhado-desktop@2x.png") type("image/png"))}
+}
+@media (max-width:767px){
+  .nav-icones{display:none}
+  .botao-menu{display:block}
+  .cabecalho{display:block}
+  .placa-topo{width:min(360px,78vw);margin-right:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  .painel-menu{scroll-behavior:auto}
+}

@@ -1,0 +1,48 @@
+---
+export const prerender = false;
+import Base from "../../layouts/Base.astro";
+import Figura from "../../components/Figura.astro";
+import { lerFornadas, escolherAtiva } from "../../server/fornadas.mjs";
+const fornadas = lerFornadas();
+const ativa = escolherAtiva(fornadas);
+const pecas = ativa?.produtos ?? [];
+const outras = fornadas.filter((f) => f.slug !== ativa?.slug);
+---
+<Base titulo="Fornadas — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Fornadas" nome="06-cabecalho-fornadas" largura={280} />
+    <h1>Fornadas</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="fumo">
+      <p class="coluna-texto">Canecas, enfeites, gnomos, presépios, porta-velas, queimadores de incenso e vasos de plantas.</p>
+      <p><a class="sublinhado" href="/natal/">Ver peças da Fornada de Natal</a></p>
+      <p class="coluna-texto">As outras fornadas — Halloween, RPG e Dragões — estão no repositório fernanda-soares como páginas à espera da queima. Nesta aldeia a queima acesa é a de Natal.</p>
+    </div>
+    <ul class="pecas">
+      {pecas.map((p) => (
+        <li class="peca">
+          <svg class="moldura" viewBox="0 0 200 260" preserveAspectRatio="none" aria-hidden="true"><rect x="6" y="6" width="188" height="248" /><path d="M6 22c28-12 52-4 94-8s70-2 94 8M6 238c28 12 52 4 94 8s70 2 94-8M22 6c-8 30 2 60-2 124s-6 90 2 124M178 6c8 30-2 60 2 124s6 90-2 124" /><path d="M18 18l8 3-3 8M182 18l-8 3 3 8M18 242l8-3-3-8M182 242l-8-3 3-8" /></svg>
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>{p.nome}</span>
+          </div>
+          <a class="botao-placa" href={ativa?.link || "/fornadas/"}>Ver</a>
+        </li>
+      ))}
+      {outras.map((f) => (
+        <li class="peca">
+          <svg class="moldura" viewBox="0 0 200 260" preserveAspectRatio="none" aria-hidden="true"><rect x="6" y="6" width="188" height="248" /><path d="M6 22c28-12 52-4 94-8s70-2 94 8M6 238c28 12 52 4 94 8s70 2 94-8M22 6c-8 30 2 60-2 124s-6 90 2 124M178 6c8 30-2 60 2 124s6 90-2 124" /><path d="M18 18l8 3-3 8M182 18l-8 3 3 8M18 242l8-3-3-8M182 242l-8-3 3-8" /></svg>
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>{f.titulo}</span>
+          </div>
+          <a class="botao-placa" href="/contactos/">Avisa-me</a>
+        </li>
+      ))}
+    </ul>
+  </article>
+</Base>

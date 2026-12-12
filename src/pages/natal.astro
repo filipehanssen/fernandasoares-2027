@@ -1,0 +1,73 @@
+---
+import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+import catalogo from "../content/catalogo.json";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
+const pecas = catalogo
+  .filter((p) => p.categoria === "fornada")
+  .map((p) => ({
+    ...p,
+    foto: existsSync(join(process.cwd(), "public/img/natal", p.imagem))
+      ? `/img/natal/${p.imagem}`
+      : "/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp",
+  }));
+const fichas = Object.fromEntries(pecas.map((p) => [String(p.id), p.html]));
+---
+<Base titulo="Fornada de Natal — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Natal" nome="06-cabecalho-natal" largura={280} />
+    <h1>Fornada de Natal</h1>
+    <Figura pasta="Natal" nome="07-divisor-natal" largura={420} />
+    <p class="coluna-texto">Canecas, enfeites, gnomos, presépios, porta-velas, queimadores de incenso e vasos de plantas. Catálogo de fernanda-soares, {pecas.length} peças.</p>
+    <ul class="pecas anuncio">
+      {pecas.map((p) => (
+        <li class="peca anuncio-peca">
+          <img class="foto" src={p.foto} alt={p.titulo} width="240" loading="lazy" />
+          <h2>{p.titulo}</h2>
+          <p class="preco">{p.preco}</p>
+          <p class="curta">{p.stock} em stock</p>
+          <button class="botao-placa mais" type="button" data-id={p.id}>Descrição</button>
+          <button class="botao-placa cesto" type="button">Adicionar ao carrinho</button>
+        </li>
+      ))}
+    </ul>
+  </article>
+  <dialog class="pergaminho-peca" id="pergaminho-peca">
+    <div class="pergaminho-miolo">
+      <h2 id="pergaminho-titulo"></h2>
+      <div id="pergaminho-corpo"></div>
+      <button class="botao-placa" type="button" id="pergaminho-fechar">Fechar</button>
+    </div>
+  </dialog>
+  <script type="application/json" id="fichas" set:html={JSON.stringify(fichas)}></script>
+  <script>
+    const fichas = JSON.parse(document.querySelector("#fichas")?.textContent || "{}");
+    const dialogo = document.querySelector<HTMLDialogElement>("#pergaminho-peca");
+    const titulo = document.querySelector("#pergaminho-titulo");
+    const corpo = document.querySelector("#pergaminho-corpo");
+    document.querySelectorAll<HTMLButtonElement>(".mais").forEach((b) => {
+      b.addEventListener("click", () => {
+        const id = b.dataset.id || "";
+        const peca = b.closest(".anuncio-peca");
+        if (titulo) titulo.textContent = peca?.querySelector("h2")?.textContent || "";
+        if (corpo) corpo.innerHTML = fichas[id] || "";
+        dialogo?.showModal();
+      });
+    });
+    document.querySelector("#pergaminho-fechar")?.addEventListener("click", () => dialogo?.close());
+    document.querySelectorAll<HTMLButtonElement>(".cesto").forEach((b) => {
+      b.addEventListener("click", () => {
+        const peca = b.closest(".anuncio-peca");
+        const nome = peca?.querySelector("h2")?.textContent || "";
+        const preco = peca?.querySelector(".preco")?.textContent || "";
+        const lista = JSON.parse(sessionStorage.getItem("aldeia-cesto") || "[]");
+        lista.push({ nome, preco });
+        sessionStorage.setItem("aldeia-cesto", JSON.stringify(lista));
+        b.textContent = "No cesto";
+        window.dispatchEvent(new Event("aldeia-cesto"));
+      });
+    });
+  </script>
+</Base>
