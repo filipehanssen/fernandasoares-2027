@@ -1,46 +1,34 @@
 ---
 import Base from "../layouts/Base.astro";
 import Figura from "../components/Figura.astro";
+import catalogo from "../content/catalogo.json";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 
-const descricaoCaneca = [
-  ["Função", ["Loiça funcional"]],
-  ["Tamanho", ["Capacidade aproximada: 240 ml", "Altura 8 cm / diâmetro da base 7,2 cm", "Peso aproximado: 350 g"]],
-  ["Produção", ["Barro vermelho e queima a 1135 °C", "Vidrados seguros para alimento, livres de chumbo e cádmio", "Resistente e durável"]],
-  ["Recomendações", ["Lavagem manual no uso diário e à máquina esporadicamente", "Aquecimento no micro-ondas até 100 °C", "Não resistente ao choque térmico"]],
-  ["Acabamento", ["Todas as peças são artesanais, únicas e produzidas manualmente. Cada uma pode apresentar variações naturais de cor, textura e forma. Isso faz parte da autenticidade e não constitui defeito."]],
-];
-const descricaoEnfeite = [
-  ["Função", ["Enfeite de Natal"]],
-  ["Produção", ["Barro vermelho e queima a 1135 °C", "Peça decorativa, feita à mão"]],
-  ["Acabamento", ["Todas as peças são artesanais, únicas e produzidas manualmente. Cada uma pode apresentar variações naturais de cor, textura e forma. Isso faz parte da autenticidade e não constitui defeito."]],
-];
-const pecas = [
-  ["caneca-00.jpg", "Caneca 00", "32,00 €", "Caneca de barro vermelho, cerca de 240 ml.", descricaoCaneca],
-  ["caneca-01.jpg", "Caneca 01", "32,00 €", "Caneca de barro vermelho, cerca de 240 ml.", descricaoCaneca],
-  ["caneca-02.jpg", "Caneca 02", "32,00 €", "Caneca de barro vermelho, cerca de 240 ml.", descricaoCaneca],
-  ["caneca-03.jpg", "Caneca 03", "32,00 €", "Caneca de barro vermelho, cerca de 240 ml.", descricaoCaneca],
-  ["caneca-04.jpg", "Caneca 04", "32,00 €", "Caneca de barro vermelho, cerca de 240 ml.", descricaoCaneca],
-  ["enfeite-01.jpg", "Enfeite 01", "6,00 €", "Enfeite de Natal em barro vermelho.", descricaoEnfeite],
-  ["enfeite-02.jpg", "Enfeite 02", "6,00 €", "Enfeite de Natal em barro vermelho.", descricaoEnfeite],
-  ["enfeite-03.jpg", "Enfeite 03", "6,00 €", "Enfeite de Natal em barro vermelho.", descricaoEnfeite],
-  ["enfeite-04.jpg", "Enfeite 04", "6,00 €", "Enfeite de Natal em barro vermelho.", descricaoEnfeite],
-  ["enfeite-05.jpg", "Enfeite 05", "6,00 €", "Enfeite de Natal em barro vermelho.", descricaoEnfeite],
-] as const;
+const pecas = catalogo
+  .filter((p) => p.categoria === "fornada")
+  .map((p) => ({
+    ...p,
+    foto: existsSync(join(process.cwd(), "public/img/natal", p.imagem))
+      ? `/img/natal/${p.imagem}`
+      : "/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp",
+  }));
+const fichas = Object.fromEntries(pecas.map((p) => [String(p.id), p.html]));
 ---
 <Base titulo="Fornada de Natal — Fernanda Soares">
   <article id="conteudo" class="miolo">
     <Figura pasta="Natal" nome="06-cabecalho-natal" largura={280} />
     <h1>Fornada de Natal</h1>
     <Figura pasta="Natal" nome="07-divisor-natal" largura={420} />
-    <p class="nota-exemplo">EXEMPLO. Fotografias da pasta Natal 2026. O cesto desta aldeia ainda não guarda a compra.</p>
+    <p class="coluna-texto">Canecas, enfeites, gnomos, presépios, porta-velas, queimadores de incenso e vasos de plantas. Catálogo de fernanda-soares, {pecas.length} peças.</p>
     <ul class="pecas anuncio">
-      {pecas.map(([foto, nome, preco, curta]) => (
+      {pecas.map((p) => (
         <li class="peca anuncio-peca">
-          <img class="foto" src={`/img/natal/${foto}`} alt={nome} width="240" loading="lazy" />
-          <h2>{nome}</h2>
-          <p class="preco">{preco}</p>
-          <p class="curta">{curta}</p>
-          <button class="botao-placa mais" type="button" data-peca={nome}>Descrição</button>
+          <img class="foto" src={p.foto} alt={p.titulo} width="240" loading="lazy" />
+          <h2>{p.titulo}</h2>
+          <p class="preco">{p.preco}</p>
+          <p class="curta">{p.stock} em stock</p>
+          <button class="botao-placa mais" type="button" data-id={p.id}>Descrição</button>
           <button class="botao-placa cesto" type="button">Adicionar ao carrinho</button>
         </li>
       ))}
@@ -53,32 +41,23 @@ const pecas = [
       <button class="botao-placa" type="button" id="pergaminho-fechar">Fechar</button>
     </div>
   </dialog>
-  <script define:vars={{ pecas }}>
-    const ficha = new Map(pecas.map((p) => [p[1], p[4]]));
-    const dialogo = document.querySelector("#pergaminho-peca");
+  <script type="application/json" id="fichas" set:html={JSON.stringify(fichas)}></script>
+  <script>
+    const fichas = JSON.parse(document.querySelector("#fichas")?.textContent || "{}");
+    const dialogo = document.querySelector<HTMLDialogElement>("#pergaminho-peca");
     const titulo = document.querySelector("#pergaminho-titulo");
     const corpo = document.querySelector("#pergaminho-corpo");
-    document.querySelectorAll(".mais").forEach((b) => {
+    document.querySelectorAll<HTMLButtonElement>(".mais").forEach((b) => {
       b.addEventListener("click", () => {
-        const nome = b.getAttribute("data-peca");
-        titulo.textContent = nome;
-        corpo.replaceChildren();
-        for (const [rotulo, linhas] of ficha.get(nome) || []) {
-          const h = document.createElement("h3");
-          h.textContent = rotulo;
-          const ul = document.createElement("ul");
-          for (const linha of linhas) {
-            const li = document.createElement("li");
-            li.textContent = linha;
-            ul.append(li);
-          }
-          corpo.append(h, ul);
-        }
-        dialogo.showModal();
+        const id = b.dataset.id || "";
+        const peca = b.closest(".anuncio-peca");
+        if (titulo) titulo.textContent = peca?.querySelector("h2")?.textContent || "";
+        if (corpo) corpo.innerHTML = fichas[id] || "";
+        dialogo?.showModal();
       });
     });
-    document.querySelector("#pergaminho-fechar")?.addEventListener("click", () => dialogo.close());
-    document.querySelectorAll(".cesto").forEach((b) => {
+    document.querySelector("#pergaminho-fechar")?.addEventListener("click", () => dialogo?.close());
+    document.querySelectorAll<HTMLButtonElement>(".cesto").forEach((b) => {
       b.addEventListener("click", () => {
         const peca = b.closest(".anuncio-peca");
         const nome = peca?.querySelector("h2")?.textContent || "";
@@ -87,7 +66,6 @@ const pecas = [
         lista.push({ nome, preco });
         sessionStorage.setItem("aldeia-cesto", JSON.stringify(lista));
         b.textContent = "No cesto";
-        document.querySelector("#cesto")?.replaceChildren();
         window.dispatchEvent(new Event("aldeia-cesto"));
       });
     });

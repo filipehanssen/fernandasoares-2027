@@ -3,7 +3,7 @@ interface Props { titulo: string; descricao?: string; corpo?: string; }
 const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
 const caminho = Astro.url.pathname;
 const inicio = caminho === "/";
-const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal", "/entrar", "/conta", "/pagamento", "/administracao", "/privacidade"].some((p) => caminho.startsWith(p));
+const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal", "/entrar", "/conta", "/pagamento", "/administracao", "/privacidade", "/fernanda", "/cursos", "/historias"].some((p) => caminho.startsWith(p));
 const folha = interior && !caminho.startsWith("/contactos");
 const locais = [
   { id: "fornadas", href: "/fornadas/", nome: "Fornadas" },
@@ -65,6 +65,9 @@ function atual(href: string) {
           <a href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier do Barro</a>
           <a href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a>
           <a href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a>
+          <a href="/fernanda/" aria-current={caminho.startsWith("/fernanda") ? "page" : undefined}>Fernanda</a>
+          <a href="/cursos/" aria-current={caminho.startsWith("/cursos") ? "page" : undefined}>Cursos</a>
+          <a href="/historias/" aria-current={caminho.startsWith("/historias") ? "page" : undefined}>Histórias</a>
         </nav>
         <dialog class="sobre-fornada" id="sobre-fornada">
           <p>Cada fornada tem um conjunto de peças à venda. É só escolher, adicionar ao cesto de compras e finalizar a compra.</p>

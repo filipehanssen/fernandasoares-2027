@@ -1,0 +1,682 @@
+[
+  {
+    "id": 3000,
+    "titulo": "Caneca 00",
+    "preco": "32,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-00.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3001,
+    "titulo": "Caneca 01",
+    "preco": "32,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-01.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3002,
+    "titulo": "Caneca 02",
+    "preco": "32,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-02.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3003,
+    "titulo": "Caneca 03",
+    "preco": "32,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-03.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3004,
+    "titulo": "Caneca 04",
+    "preco": "32,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-04.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3005,
+    "titulo": "Caneca 05",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-05.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3006,
+    "titulo": "Caneca 06",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-06.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3007,
+    "titulo": "Caneca 07",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-07.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3008,
+    "titulo": "Caneca 08",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-08.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3009,
+    "titulo": "Caneca 09",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-09.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3010,
+    "titulo": "Caneca 10",
+    "preco": "28,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "caneca-10.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Capacidade aproximada: 240ml</li>\n<li>Altura 8cm / Diâmetro da base 7,2cm</li>\n<li>Peso aproximado: 350g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3011,
+    "titulo": "Enfeite 01",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-01.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3012,
+    "titulo": "Enfeite 02",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-02.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3013,
+    "titulo": "Enfeite 03",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-03.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3014,
+    "titulo": "Enfeite 04",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-04.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3015,
+    "titulo": "Enfeite 05",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-05.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3016,
+    "titulo": "Enfeite 06",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-06.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3017,
+    "titulo": "Enfeite 07",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-07.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3018,
+    "titulo": "Enfeite 08",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-08.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3019,
+    "titulo": "Enfeite 09",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-09.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3020,
+    "titulo": "Enfeite 10",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-10.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3021,
+    "titulo": "Enfeite 11",
+    "preco": "6,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "enfeite-de-natal-11.jpg",
+    "curta": "FUNÇÃO: Fio de algodão TAMANHO: Altura 5,5cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Fio de algodã",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Fio de algodão</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 5,5cm</li>\n<li>Peso aproximado: 28g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Fio de algodão;</li>\n<li>Resistente, porém frágil à impactos.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3022,
+    "titulo": "Gnomo 01",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "gnomo-01.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 7,5 cm / Diâmetro da base 4cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3023,
+    "titulo": "Gnomo 02",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "gnomo-02.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 7,5 cm / Diâmetro da base 4cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3024,
+    "titulo": "Gnomo 03",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "gnomo-03.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 7,5 cm / Diâmetro da base 4cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3025,
+    "titulo": "Gnomo 04",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "gnomo-04.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 7,5 cm / Diâmetro da base 4cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3026,
+    "titulo": "Gnomo 05",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "gnomo-05.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 7,5 cm / Diâmetro da base 4cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3027,
+    "titulo": "Porta-velas 01",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "porta-velas-01.jpg",
+    "curta": "FUNÇÃO: Porta-Velas Escultura decorativa TAMANHO: Altura 12 cm Peso aproximado: 120g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cá",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Porta-Velas</li>\n<li>Escultura decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 12 cm</li>\n<li>Peso aproximado: 120g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3028,
+    "titulo": "Porta-velas 02",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "porta-velas-02.jpg",
+    "curta": "FUNÇÃO: Porta-Velas Escultura decorativa TAMANHO: Altura 12 cm Peso aproximado: 120g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cá",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Porta-Velas</li>\n<li>Escultura decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 12 cm</li>\n<li>Peso aproximado: 120g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3029,
+    "titulo": "Porta-velas 03",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "porta-velas-03.jpg",
+    "curta": "FUNÇÃO: Porta-Velas Escultura decorativa TAMANHO: Altura 8 cm Peso aproximado: 120g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cád",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Porta-Velas</li>\n<li>Escultura decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 8 cm</li>\n<li>Peso aproximado: 120g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3030,
+    "titulo": "Presépio 01",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-01.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3031,
+    "titulo": "Presépio 02",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-02.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3032,
+    "titulo": "Presépio 03",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-03.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3033,
+    "titulo": "Presépio 04",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-04.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3034,
+    "titulo": "Presépio 05",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-05.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3035,
+    "titulo": "Presépio 06",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-06.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3036,
+    "titulo": "Presépio 07",
+    "preco": "18,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "presepio-07.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: 5x5cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resistente e d",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Escultura Decorativa</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>5x5cm</li>\n<li>Peso aproximado: 65g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3037,
+    "titulo": "Queimador de incenso 01",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "queimador-de-incenso-01.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso Vertical TAMANHO: Altura 3 cm / Diâmetro da base 9cm Peso aproximado: 100g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Queimador de Incenso Vertical</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 3 cm / Diâmetro da base 9cm</li>\n<li>Peso aproximado: 100g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3038,
+    "titulo": "Queimador de incenso 02",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "queimador-de-incenso-02.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso Vertical TAMANHO: Altura 3 cm / Diâmetro da base 9cm Peso aproximado: 100g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Queimador de Incenso Vertical</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 3 cm / Diâmetro da base 9cm</li>\n<li>Peso aproximado: 100g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3039,
+    "titulo": "Queimador de incenso 03",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "queimador-de-incenso-03.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso Vertical TAMANHO: Altura 3 cm / Diâmetro da base 9cm Peso aproximado: 100g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Queimador de Incenso Vertical</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 3 cm / Diâmetro da base 9cm</li>\n<li>Peso aproximado: 100g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3040,
+    "titulo": "Queimador de incenso 04",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "queimador-de-incenso-04.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso Vertical TAMANHO: Altura 3 cm / Diâmetro da base 9cm Peso aproximado: 100g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Queimador de Incenso Vertical</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 3 cm / Diâmetro da base 9cm</li>\n<li>Peso aproximado: 100g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3041,
+    "titulo": "Queimador de incenso 05",
+    "preco": "12,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "queimador-de-incenso-05.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso Vertical TAMANHO: Altura 3 cm / Diâmetro da base 9cm Peso aproximado: 100g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Queimador de Incenso Vertical</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 3 cm / Diâmetro da base 9cm</li>\n<li>Peso aproximado: 100g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>SÉRIE:</em></strong></p>\n<ul>\n<li>Peças em &#8220;SÉRIE&#8221; são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li>\n<li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 3042,
+    "titulo": "Vaso de plantas 01",
+    "preco": "55,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "vaso-de-plantas-01.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Altura 18 cm / Diâmetro da base 9,2 cm Peso aproximado: 550g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados seguros para",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p>\n<ul>\n<li>Loiça Funcional</li>\n</ul>\n<p><em><strong>TAMANHO:</strong></em></p>\n<ul>\n<li>Altura 18 cm / Diâmetro da base 9,2 cm</li>\n<li>Peso aproximado: 550g</li>\n</ul>\n<p><strong><em>PRODUÇÃO:</em></strong></p>\n<ul>\n<li>Barro vermelho e queima à 1135 °C;</li>\n<li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li>\n<li>Resistente e durável.</li>\n</ul>\n<p><strong><em>RECOMENDAÇÕES:</em></strong></p>\n<ul>\n<li>Lavagem manual no uso diário e à máquina esporadicamente;</li>\n<li>Aquecimento no micro-ondas até 100°C;</li>\n<li>Não resistente ao choque térmico.</li>\n</ul>\n<p><strong><em>ACABAMENTO:</em></strong></p>\n<ul>\n<li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li>\n</ul>"
+  },
+  {
+    "id": 1451,
+    "titulo": "Jogo do Galo Bruxa",
+    "preco": "35,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_7087-scaled.jpg",
+    "curta": "FUNÇÃO: Jogo do Galo Decorativo TAMANHO: Altura aproximada das peças 2,5cm / Base 12x12cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vid",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Jogo do Galo Decorativo</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura aproximada das peças 2,5cm / Base 12x12cm</li><li>Peso aproximado: 350g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 592,
+    "titulo": "Série Escultura Bruxa",
+    "preco": "12,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6569-scaled.jpg",
+    "curta": "FUNÇÃO: A cor da faixa do chapéu é ALEATÓRIA; Escultura Decorativa. TAMANHO: Altura 7,5 cm / Diâmetro da base 4cm Peso aproximado: 65g PRODUÇÃO: Barro vermelho ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>A cor da faixa do chapéu é ALEATÓRIA;</li><li>Escultura Decorativa.</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 7,5 cm / Diâmetro da base 4cm</li><li>Peso aproximado: 65g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>SÉRIE:</em></strong></p><ul><li>Peças em “SÉRIE” são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li><li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1150,
+    "titulo": "Casa Incenso Bruxa",
+    "preco": "45,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6842-scaled.jpg",
+    "curta": "FUNÇÃO: Queimador de Incenso de Cone TAMANHO: Altura 12 cm / Diâmetro do chapéu 13cm / Diâmetro da base 10,5cm Peso aproximado: 550g PRODUÇÃO: Barro vermelho e ",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Queimador de Incenso de Cone</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 12 cm / Diâmetro do chapéu 13cm / Diâmetro da base 10,5cm</li><li>Peso aproximado: 550g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 462,
+    "titulo": "Caneca Caveira Média",
+    "preco": "28,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6514-scaled.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Loiça Funcional</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Capacidade aproximada: 240ml</li><li>Altura 8cm / Diâmetro da base 7,2cm</li><li>Peso aproximado: 350g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>RECOMENDAÇÕES:</em></strong></p><ul><li>Lavagem manual no uso diário e à máquina esporadicamente;</li><li>Aquecimento no micro-ondas até 100°C;</li><li>Não resistente ao choque térmico.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1918,
+    "titulo": "Série Anel Caveiras",
+    "preco": "10,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_7092-scaled.jpg",
+    "curta": "FUNÇÃO: Anel TAMANHO: Diâmetro 2,5cm Peso aproximado: 5g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Aço inoxidável ajustáv",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Anel</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Diâmetro 2,5cm</li><li>Peso aproximado: 5g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Aço inoxidável ajustável;</li><li>Resistente, porém frágil à impactos.</li></ul><p><strong><em>RECOMENDAÇÃO:</em></strong></p><ul><li>Limpar com pano húmido;</li><li>Não expor a humidade excessiva;</li><li>Armazenar em saco de tecido (incluído).</li></ul><p><strong><em>SÉRIE:</em></strong></p><ul><li>Peças em “SÉRIE” são produzidas em processo manual, onde cada uma ganha um efeito diferente, tornando a sua peça única.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 972,
+    "titulo": "Série Íman Chapéu de Bruxa",
+    "preco": "5,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_7071-scaled.jpg",
+    "curta": "FUNÇÃO: A cor da faixa central é ALEATÓRIA; Íman para frigorífico. TAMANHO: Altura 6cm Peso aproximado: 28g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrado",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>A cor da faixa central é ALEATÓRIA;</li><li>Íman para frigorífico.</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 6cm</li><li>Peso aproximado: 28g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Íman forte de Neodímio;</li><li>Resistente, porém frágil à impactos.</li></ul><p><strong><em>SÉRIE:</em></strong></p><ul><li>Peças em “SÉRIE” são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li><li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 2024,
+    "titulo": "PRÉ VENDA - Jogo de Xadrez",
+    "preco": "90,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "xadrez7-scaled.jpeg",
+    "curta": "PRÉ VENDA: As peças são produzidas após a compra, com prazo previsto de 60 dias; As cores podem ser escolhidas dentro da paleta disponível; O modelo de referênc",
+    "html": "<p><strong><em>PRÉ VENDA:</em></strong></p><ul><li>As peças são produzidas após a compra, com prazo previsto de 60 dias;</li><li>As cores podem ser escolhidas dentro da paleta disponível;</li><li>O modelo de referência é o que se vê nas fotografias deste produto.</li></ul><p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Jogo de Xadrez Decorativo</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura aproximada das peças de 3cm a 6,5cm</li><li>Base 27x27cm</li><li>Peso aproximado: 2000g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1450,
+    "titulo": "Jogo do Galo Floresta Encantada",
+    "preco": "35,00 €",
+    "stock": 3,
+    "categoria": "fornada",
+    "imagem": "IMG_7085-scaled.jpg",
+    "curta": "FUNÇÃO: Jogo do Galo Decorativo TAMANHO: Altura aproximada das peças 2,5cm / Base 12x12cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vid",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Jogo do Galo Decorativo</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura aproximada das peças 2,5cm / Base 12x12cm</li><li>Peso aproximado: 350g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1435,
+    "titulo": "Jogo do Galo Aldeia Histórica",
+    "preco": "35,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "IMG_7077-scaled.jpg",
+    "curta": "FUNÇÃO: Jogo do Galo Decorativo TAMANHO: Altura aproximada das peças 2,5cm / Base 12x12cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vid",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Jogo do Galo Decorativo</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura aproximada das peças 2,5cm / Base 12x12cm</li><li>Peso aproximado: 350g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 752,
+    "titulo": "Série Miniatura Castelo",
+    "preco": "5,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6301-scaled.jpg",
+    "curta": "FUNÇÃO: Miniatura decorativa Peça para jogos de tabuleiro TAMANHO: Altura 2cm / Base 2,5×1,5cm Peso aproximado: 15g PRODUÇÃO: Barro vermelho e queima à 1135 °C;",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Miniatura decorativa</li><li>Peça para jogos de tabuleiro</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 2cm / Base 2,5×1,5cm</li><li>Peso aproximado: 15g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>SÉRIE:</em></strong></p><ul><li>Peças em “SÉRIE” são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li><li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 533,
+    "titulo": "Porta-Velas Medieval Astra",
+    "preco": "18,00 €",
+    "stock": 2,
+    "categoria": "fornada",
+    "imagem": "IMG_6324-scaled.jpg",
+    "curta": "FUNÇÃO: Porta- Velas TAMANHO: Altura 8,5 cm / Diâmetro da base 10,5cm Peso aproximado: 190g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chum",
+    "html": "<p><strong><em>FUNÇÃO:</em></strong></p><ul><li>Porta- Velas</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 8,5 cm / Diâmetro da base 10,5cm</li><li>Peso aproximado: 190g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>RECOMENDAÇÕES:</em></strong></p><ul><li>Lavagem manual no uso diário e à máquina esporadicamente;</li><li>Não resistente ao choque térmico.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 975,
+    "titulo": "Série Íman Moeda Medieval",
+    "preco": "5,00 €",
+    "stock": 1,
+    "categoria": "fornada",
+    "imagem": "IMG_6363-scaled.jpg",
+    "curta": "FUNÇÃO: Íman para frigorífico TAMANHO: Diâmetro 3cm Peso aproximado: 20g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados livres de chumbo e cádmio; Resist",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Íman para frigorífico</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Diâmetro 3cm</li><li>Peso aproximado: 20g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente, porém frágil à impactos.</li></ul><p><strong><em>SÉRIE:</em></strong></p><ul><li>Peças em “SÉRIE” são produzidas em processo manual, onde cada uma ganha um detalhe diferente, tornando a sua peça única.</li><li>Variações como: formato do chapéu, tamanho do nariz ou direção do rabo, serão sempre uma surpresa!</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1379,
+    "titulo": "Escultura Dragão Astra",
+    "preco": "20,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6926-scaled.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7 cm / Largura 10cm / Comprimento 7cm Peso aproximado: 60g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Escultura Decorativa</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 7 cm / Largura 10cm / Comprimento 7cm</li><li>Peso aproximado: 60g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável, porém frágil à impactos.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1380,
+    "titulo": "Escultura Dragão Cobre",
+    "preco": "20,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6929-scaled.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7 cm / Largura 10cm / Comprimento 7cm Peso aproximado: 60g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Escultura Decorativa</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 7 cm / Largura 10cm / Comprimento 7cm</li><li>Peso aproximado: 60g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável, porém frágil à impactos.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1359,
+    "titulo": "Escultura Dragão Egeu",
+    "preco": "20,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6923-scaled.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7 cm / Largura 10cm / Comprimento 7cm Peso aproximado: 60g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Escultura Decorativa</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 7 cm / Largura 10cm / Comprimento 7cm</li><li>Peso aproximado: 60g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável, porém frágil à impactos.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 1381,
+    "titulo": "Escultura Dragão Santa Lúcia",
+    "preco": "20,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6932-scaled.jpg",
+    "curta": "FUNÇÃO: Escultura Decorativa TAMANHO: Altura 7 cm / Largura 10cm / Comprimento 7cm Peso aproximado: 60g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados li",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Escultura Decorativa</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Altura 7 cm / Largura 10cm / Comprimento 7cm</li><li>Peso aproximado: 60g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados livres de chumbo e cádmio;</li><li>Resistente e durável, porém frágil à impactos.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 441,
+    "titulo": "Caneca Dragão Esmeralda Média",
+    "preco": "28,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6489-scaled.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional TAMANHO: Capacidade aproximada: 240ml Altura 8cm / Diâmetro da base 7,2cm Peso aproximado: 350g PRODUÇÃO: Barro vermelho e queima à 1135",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Loiça Funcional</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Capacidade aproximada: 240ml</li><li>Altura 8cm / Diâmetro da base 7,2cm</li><li>Peso aproximado: 350g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>RECOMENDAÇÕES:</em></strong></p><ul><li>Lavagem manual no uso diário e à máquina esporadicamente;</li><li>Aquecimento no micro-ondas até 100°C;</li><li>Não resistente ao choque térmico.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 956,
+    "titulo": "Prato Pequeno Dragão Esmeralda",
+    "preco": "8,00 €",
+    "stock": 0,
+    "categoria": "fornada",
+    "imagem": "IMG_6553-scaled.jpg",
+    "curta": "FUNÇÃO: Loiça Funcional Prato compatível com copo de café TAMANHO: Diâmetro 9cm Peso aproximado: 80g PRODUÇÃO: Barro vermelho e queima à 1135 °C; Vidrados segur",
+    "html": "<p><em><strong>FUNÇÃO:</strong></em></p><ul><li>Loiça Funcional</li><li>Prato compatível com copo de café</li></ul><p><em><strong>TAMANHO:</strong></em></p><ul><li>Diâmetro 9cm</li><li>Peso aproximado: 80g</li></ul><p><strong><em>PRODUÇÃO:</em></strong></p><ul><li>Barro vermelho e queima à 1135 °C;</li><li>Vidrados seguros para alimento, livres de chumbo e cádmio;</li><li>Resistente e durável.</li></ul><p><strong><em>RECOMENDAÇÕES:</em></strong></p><ul><li>Lavagem manual no uso diário e à máquina esporadicamente;</li><li>Aquecimento no micro-ondas até 100°C;</li><li>Não resistente ao choque térmico.</li></ul><p><strong><em>ACABAMENTO:</em></strong></p><ul><li>Todas as peças são artesanais, únicas e produzidas manualmente. Por isso, cada uma pode apresentar variações naturais de cor, textura, forma orgânica – isso faz parte da sua autenticidade e não constitui defeito.</li></ul>"
+  },
+  {
+    "id": 516,
+    "titulo": "Sessão Privada – 4h",
+    "preco": "70,00 €",
+    "stock": 99,
+    "categoria": "atelier do barro",
+    "imagem": "Ao-Vivo8.jpeg",
+    "curta": "Meta as mãos no barro e cria a tua própria magia em cerâmica. Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa. LEIA A DESCRIÇ",
+    "html": "<p><em><strong>Meta as mãos no barro e  cria a tua própria magia em cerâmica.</strong></em></p>\n<p>Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa.</p>\n<p>LEIA A DESCRIÇÃO COMPLETA</p><p><em><strong>DURAÇÃO:</strong></em></p>\n<ul>\n<li>4 aulas de 1h</li>\n<li>1 vez por semana ou à combinar</li>\n<li>validade: 2 meses</li>\n</ul>\n<p><em><strong>AGENDAMENTO:</strong></em></p>\n<ul>\n<li>Marcação semanal flexivel</li>\n<li>Horário Laboral ou Pós-Laboral</li>\n</ul>\n<p><em><strong>MATERIAIS INCLUÍDOS (utilização durante as aulas):</strong></em></p>\n<ul>\n<li>Barro vermelho</li>\n<li>Vidrados Reactivos</li>\n<li>Avental</li>\n<li>Ferramentas necessárias</li>\n<li>Carimbos, moldes e texturas</li>\n<li>Pincéis para vidragem</li>\n<li>Queimas necessárias</li>\n</ul>\n<p><em><strong>LOCALIZAÇÃO:</strong></em></p>\n<ul>\n<li>Officina Art Studio &amp; Coworking</li>\n<li>Local: 6000-410 Castelo Branco &#8211; Portugal</li>\n</ul>"
+  },
+  {
+    "id": 993,
+    "titulo": "Workshop em Grupo – Enfeites Pendurantes",
+    "preco": "90,00 €",
+    "stock": 99,
+    "categoria": "workshop",
+    "imagem": "photo-output_0-scaled.jpeg",
+    "curta": "Meta as mãos no barro e cria a tua própria magia em cerâmica. Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa. LEIA A DESCRIÇ",
+    "html": "<p><em><strong>Meta as mãos no barro e  cria a tua própria magia em cerâmica.</strong></em></p>\n<p>Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa.</p>\n<p>LEIA A DESCRIÇÃO COMPLETA</p><p><em><strong>DURAÇÃO:</strong></em></p>\n<ul>\n<li>Aproximadamente 1h</li>\n<li>Grupo de 6 participantes</li>\n<li>Cada participante faz 6 enfeites (2 grandes, 2 médios e 2 pequenos)</li>\n</ul>\n<p><em><strong>AGENDAMENTO:</strong></em></p>\n<ul>\n<li>Marcação flexível</li>\n<li>Validade: 2 meses</li>\n</ul>\n<p><em><strong>MATERIAIS INCLUÍDOS (utilização durante o workshop):</strong></em></p>\n<ul>\n<li>Barro vermelho</li>\n<li>Engobes coloridos</li>\n<li>Avental</li>\n<li>Ferramentas necessárias</li>\n<li>Carimbos, moldes e texturas</li>\n<li>Pincéis para pintura</li>\n<li>Queimas necessárias</li>\n<li>Vidragem transparente</li>\n</ul>\n<p><em><strong>LOCALIZAÇÃO:</strong></em></p>\n<ul>\n<li>Officina Art Studio &amp; Coworking</li>\n<li>Local: 6000-410 Castelo Branco &#8211; Portugal</li>\n</ul>"
+  },
+  {
+    "id": 992,
+    "titulo": "Workshop em Grupo – Taças Pequenas",
+    "preco": "90,00 €",
+    "stock": 99,
+    "categoria": "workshop",
+    "imagem": "photo-output_1-1-scaled.jpeg",
+    "curta": "Meta as mãos no barro e cria a tua própria magia em cerâmica. Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa. LEIA A DESCRIÇ",
+    "html": "<p><em><strong>Meta as mãos no barro e  cria a tua própria magia em cerâmica.</strong></em></p>\n<p>Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa.</p>\n<p>LEIA A DESCRIÇÃO COMPLETA</p><p><em><strong>DURAÇÃO:</strong></em></p>\n<ul>\n<li>Aproximadamente 1h</li>\n<li>Grupo de 6 participantes</li>\n<li>Cada participante faz uma taça pequena</li>\n</ul>\n<p><em><strong>AGENDAMENTO:</strong></em></p>\n<ul>\n<li>Marcação flexível</li>\n<li>Validade: 2 meses</li>\n</ul>\n<p><em><strong>MATERIAIS INCLUÍDOS (utilização durante o workshop):</strong></em></p>\n<ul>\n<li>Barro vermelho</li>\n<li>Avental</li>\n<li>Ferramentas necessárias</li>\n<li>Carimbos, moldes e texturas</li>\n<li>Pincéis para pintura</li>\n<li>Queimas necessárias</li>\n<li>Vidragem interior incluída</li>\n</ul>\n<p><em><strong>LOCALIZAÇÃO:</strong></em></p>\n<ul>\n<li>Officina Art Studio &amp; Coworking</li>\n<li>Local: 6000-410 Castelo Branco &#8211; Portugal</li>\n</ul>"
+  },
+  {
+    "id": 991,
+    "titulo": "Workshop em Dupla – Taça Cobrinhas",
+    "preco": "90,00 €",
+    "stock": 99,
+    "categoria": "workshop",
+    "imagem": "photo-output_2-scaled.jpeg",
+    "curta": "Meta as mãos no barro e cria a tua própria magia em cerâmica. Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa. LEIA A DESCRIÇ",
+    "html": "<p><em><strong>Meta as mãos no barro e  cria a tua própria magia em cerâmica.</strong></em></p>\n<p>Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa.</p>\n<p>LEIA A DESCRIÇÃO COMPLETA</p><p><em><strong>DURAÇÃO:</strong></em></p>\n<ul>\n<li>Aproximadamente 3h</li>\n<li>Actividade feita em dupla</li>\n<li>Participantes criam uma taça grande juntos</li>\n</ul>\n<p><em><strong>AGENDAMENTO:</strong></em></p>\n<ul>\n<li>Marcação flexível</li>\n<li>Validade: 2 meses</li>\n</ul>\n<p><em><strong>MATERIAIS INCLUÍDOS (utilização durante o workshop):</strong></em></p>\n<ul>\n<li>Barro vermelho</li>\n<li>Avental</li>\n<li>Ferramentas necessárias</li>\n<li>Carimbos, moldes e texturas</li>\n<li>Pincéis para pintura</li>\n<li>Queimas necessárias</li>\n<li>Vidragem interior incluída</li>\n</ul>\n<p><em><strong>LOCALIZAÇÃO:</strong></em></p>\n<ul>\n<li>Officina Art Studio &amp; Coworking</li>\n<li>Local: 6000-410 Castelo Branco &#8211; Portugal</li>\n</ul>"
+  },
+  {
+    "id": 978,
+    "titulo": "Workshop em Grupo – Cupcakes",
+    "preco": "90,00 €",
+    "stock": 99,
+    "categoria": "workshop",
+    "imagem": "photo-output_7-scaled.jpeg",
+    "curta": "Meta as mãos no barro e cria a tua própria magia em cerâmica. Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa. LEIA A DESCRIÇ",
+    "html": "<p><em><strong>Meta as mãos no barro e  cria a tua própria magia em cerâmica.</strong></em></p>\n<p>Aulas presenciais em Castelo Branco. Arteterapia com aprendizagem, na medida certa.</p>\n<p>LEIA A DESCRIÇÃO COMPLETA</p><p><em><strong>DURAÇÃO:</strong></em></p>\n<ul>\n<li>2h (1h de criação / 1h de pintura)</li>\n<li>Grupo de 4 participantes</li>\n<li>Cada participante faz um cupcake (base e tampa)</li>\n</ul>\n<p><em><strong>AGENDAMENTO:</strong></em></p>\n<ul>\n<li>Marcação flexível</li>\n<li>Validade: 2 meses</li>\n</ul>\n<p><em><strong>MATERIAIS INCLUÍDOS (utilização durante o workshop):</strong></em></p>\n<ul>\n<li>Barro vermelho</li>\n<li>Engobes coloridos</li>\n<li>Vidrado transparente</li>\n<li>Avental</li>\n<li>Ferramentas necessárias</li>\n<li>Carimbos, moldes e texturas</li>\n<li>Pincéis para pintura</li>\n<li>Queimas necessárias</li>\n</ul>\n<p><em><strong>LOCALIZAÇÃO:</strong></em></p>\n<ul>\n<li>Officina Art Studio &amp; Coworking</li>\n<li>Local: 6000-410 Castelo Branco &#8211; Portugal</li>\n</ul>"
+  },
+  {
+    "id": 9001,
+    "titulo": "Demonstração ao vivo",
+    "preco": "0,00 €",
+    "stock": 99,
+    "categoria": "evento",
+    "imagem": "BTL2-768x768.jpeg",
+    "curta": "Demonstração ao vivo em feiras e eventos institucionais. Vê o barro ganhar forma diante dos teus olhos. O valor depende do evento. Pede um orçamento e combinamo",
+    "html": "<p>Demonstração ao vivo em feiras e eventos institucionais. Vê o barro ganhar forma diante dos teus olhos.</p><p>O valor depende do evento. Pede um orçamento e combinamos a data, o local e a duração.</p>"
+  },
+  {
+    "id": 9002,
+    "titulo": "Vídeo-aulas",
+    "preco": "0,00 €",
+    "stock": 0,
+    "categoria": "atelier do barro",
+    "imagem": "Ao-Vivo8-768x768.jpeg",
+    "curta": "Vídeo-aulas para download. O barro ao teu alcance: assiste a uma aula online e começa a tua própria jornada cerâmica. Estas aulas ainda não estão disponíveis.",
+    "html": "<p>Vídeo-aulas para download. O barro ao teu alcance: assiste a uma aula online e começa a tua própria jornada cerâmica.</p><p>Estas aulas ainda não estão disponíveis.</p>"
+  }
+]
