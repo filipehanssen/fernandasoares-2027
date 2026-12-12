@@ -1,0 +1,26 @@
+---
+import "../styles/global.css";
+interface Props { titulo: string; descricao?: string; }
+const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca." } = Astro.props;
+---
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23C73A24'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="cabeca">
+      <a href="/" style="text-decoration:none"><h1>Fernanda Soares</h1></a>
+      <nav aria-label="Atalhos">
+        <a href="/admin">Administração</a>
+        <a class="reclamacoes" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+      </nav>
+    </header>
+    <slot />
+  </body>
+</html>

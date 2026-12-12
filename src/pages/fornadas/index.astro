@@ -1,0 +1,18 @@
+---
+export const prerender = false;
+import Base from "../../layouts/Base.astro";
+import { lerFornadas, escolherAtiva } from "../../server/fornadas.mjs";
+const fornadas = lerFornadas();
+const ativa = escolherAtiva(fornadas);
+---
+<Base titulo="Fornadas — Fernanda Soares">
+  <article class="pagina">
+    <h1>Fornadas</h1>
+    <p>Na casa do forno, cada fornada guarda peças feitas à mão em barro vermelho. Cada uma pode ter pequenas variações.</p>
+    <p class="balao-pratica">Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento. O WhatsApp está na página de Contactos.</p>
+    {ativa ? <p><a href={ativa.link}>{ativa.titulo}</a></p> : <p>Próxima fornada em breve.</p>}
+    <ul>
+      {fornadas.map((f) => <li><a href={f.link}>{f.titulo}</a>{f.exemplo ? " — exemplo" : ""}</li>)}
+    </ul>
+  </article>
+</Base>

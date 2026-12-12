@@ -1,0 +1,196 @@
+@import "@fontsource/im-fell-english-sc/latin-400.css";
+@import "@fontsource/crimson-pro/latin-500.css";
+@import "@fontsource/crimson-pro/latin-500-italic.css";
+
+:root {
+  --fundo: #1c140e;
+  --fundo-2: #2a1d12;
+  --texto: #e9d3ad;
+  --texto-suave: #cdb68e;
+  --dourado: #d4a441;
+  --dourado-claro: #f0ce70;
+  --dourado-escuro: #8f6a1e;
+  --vermelho: #c73a24;
+  --brasa: #e08a3c;
+  --lanterna: #f3d48a;
+  --madeira-topo: #46301a;
+  --madeira-escura: #3a2412;
+  --madeira-fundo: #2e1c0e;
+  --fonte-titulo: "IM Fell English SC", Palatino, Georgia, serif;
+  --fonte-texto: "Crimson Pro", Palatino, Georgia, serif;
+  --cabeca: 4.25rem;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--fundo); color: var(--texto); }
+body { font: 500 1.125rem/1.6 var(--fonte-texto); }
+h1, h2, h3, .placa { font-family: var(--fonte-titulo); font-weight: 400; letter-spacing: 0.02em; }
+h1 { font-size: clamp(1.6rem, 3vw, 2.4rem); color: var(--lanterna); margin: 0; }
+a { color: var(--dourado-claro); }
+:focus-visible { outline: 3px solid var(--lanterna); outline-offset: 3px; }
+
+.cabeca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--cabeca);
+  padding: 0.4rem 1rem;
+  background: #120c08;
+  border-bottom: 1px solid rgba(212, 164, 65, 0.35);
+}
+.cabeca nav { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; }
+.reclamacoes {
+  display: inline-block;
+  background: var(--vermelho);
+  color: #fff6e0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 2px;
+}
+
+.mapa-palco {
+  position: relative;
+  height: calc(100dvh - var(--cabeca) - 1rem);
+  margin: 0.5rem;
+  overflow: hidden;
+}
+.mapa-vista { height: 100%; overflow: auto; }
+.mapa-mundo {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  min-width: 960px;
+  background: #8c6b5c;
+  isolation: isolate;
+}
+.mapa-base, .cena img {
+  mix-blend-mode: multiply;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mapa-base { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; }
+.caminhos { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 15; pointer-events: none; }
+.zona { pointer-events: all; fill: transparent; cursor: pointer; }
+.cena { position: absolute; z-index: 20; }
+.cena.ligacao { z-index: 30; }
+.cena.visitada::after {
+  content: "";
+  position: absolute;
+  left: 18%;
+  top: 22%;
+  width: 10px;
+  height: 16px;
+  background: radial-gradient(circle, var(--lanterna), var(--brasa) 60%, transparent 70%);
+  border-radius: 50% 50% 50% 50%;
+  pointer-events: none;
+}
+.placa {
+  position: absolute;
+  z-index: 40;
+  transform: translate(-50%, 0);
+  color: var(--dourado);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 0.45em 0.9em;
+  border: 2px solid var(--dourado);
+  border-radius: 6px;
+  background:
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.2) 0 1px, transparent 1px 7px),
+    linear-gradient(180deg, var(--madeira-topo), var(--madeira-escura) 55%, var(--madeira-fundo));
+  box-shadow: inset 0 0 0 3px var(--madeira-escura), inset 0 0 0 4px var(--dourado-escuro);
+  font-size: 1rem;
+}
+.placa:hover { color: var(--dourado-claro); border-color: var(--dourado-claro); }
+.feiticeiro {
+  position: absolute;
+  z-index: 50;
+  width: 80px;
+  height: 108px;
+  margin-left: -40px;
+  margin-top: -102px;
+  background: url("/mapa/feiticeiro.webp") 0 0 / 480px 864px no-repeat;
+  pointer-events: none;
+}
+.anel { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); }
+.anel-progresso { fill: none; stroke: var(--lanterna); stroke-width: 3; stroke-dasharray: 113; stroke-dashoffset: 113; }
+.balao {
+  position: absolute;
+  z-index: 56;
+  width: min(280px, 34%);
+  background: var(--fundo-2);
+  color: var(--texto);
+  border: 1px solid var(--dourado);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font-size: 0.98rem;
+}
+.balao-titulo { font-family: var(--fonte-titulo); color: var(--lanterna); margin: 0 0 0.3rem; }
+.balao p { margin: 0.3rem 0; }
+.balao-pratica { font-size: 0.82rem; color: var(--texto-suave); }
+.balao-cta {
+  display: inline-block;
+  margin-top: 0.4rem;
+  background: var(--vermelho);
+  color: #fff6e0;
+  text-decoration: none;
+  padding: 0.35rem 0.7rem;
+  border-radius: 4px;
+}
+.brasas-canvas, .nevoa-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.brasas-canvas { z-index: 35; }
+.nevoa-canvas { z-index: 60; }
+.mapa-palco::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 55;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 56%, transparent 0 36%, rgba(18, 12, 8, 0.55) 72%, rgba(18, 12, 8, 0.92) 100%);
+  animation: vela 7s ease-in-out infinite alternate;
+}
+@keyframes vela { from { opacity: 0.86; } to { opacity: 1; } }
+.corvo-voa { animation: voo 0.6s ease; }
+@keyframes voo { 50% { transform: translateY(-12px); } }
+.controlos {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  z-index: 58;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.controlos button, .controlos label {
+  background: var(--fundo-2);
+  color: var(--texto);
+  border: 1px solid var(--dourado);
+  border-radius: 6px;
+  padding: 0.35rem 0.55rem;
+  font: inherit;
+}
+.lista-locais { padding: 0 1rem 1.5rem; }
+.lista-locais a { margin-right: 0.8rem; }
+.pagina { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.pagina h1 { margin-bottom: 0.6rem; }
+.aviso-exemplo { border: 1px solid var(--brasa); padding: 0.6rem 0.8rem; border-radius: 8px; }
+.admin { max-width: 52rem; margin: 0 auto; padding: 1.2rem 1rem 3rem; }
+.admin form, .cartao { background: var(--fundo-2); padding: 1rem; border-radius: 10px; margin: 0.8rem 0; }
+label { display: block; margin: 0.4rem 0; }
+input, textarea, button { font: inherit; color: var(--texto); background: #120c08; border: 1px solid var(--dourado-escuro); border-radius: 6px; padding: 0.4rem 0.55rem; }
+button { background: var(--vermelho); color: #fff6e0; border: 0; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.35rem; border-bottom: 1px solid rgba(233, 211, 173, 0.2); }
+.separadores { display: flex; gap: 0.5rem; }
+.separadores a { color: var(--dourado); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mapa-palco::after, .corvo-voa { animation: none; }
+  .placa { transition: none; }
+}
+html[data-nevoa="clarear"] body { animation: clarear 0.5s ease; }
+@keyframes clarear { from { filter: brightness(0); } to { filter: none; } }

@@ -1,0 +1,107 @@
+---
+export const prerender = false;
+import Base from "../layouts/Base.astro";
+import { CENAS, NOS, ARESTAS, caixa } from "../content/mapa";
+import { baloes, frasesEscondidas, boasVindas } from "../content/baloes";
+import { lerFornadas, escolherAtiva } from "../server/fornadas.mjs";
+
+const ativa = escolherAtiva(lerFornadas());
+const textos = { ...baloes };
+if (!ativa) {
+  textos["placa-natal"] = {
+    ...textos["placa-natal"],
+    titulo: "Próxima fornada em breve",
+    fantasia: "A praça está quieta. O feiticeiro diz que a próxima fornada ainda não abriu.",
+    cta: "Ver as fornadas",
+    href: "/fornadas/",
+  };
+} else {
+  textos["placa-natal"] = { ...textos["placa-natal"], href: ativa.link, titulo: ativa.titulo };
+}
+
+const portas: Record<string, string> = {};
+const frases: Record<string, string> = {};
+for (const c of CENAS) {
+  portas[c.id] = c.porta;
+  if (c.frase) frases[c.id] = frasesEscondidas[c.frase];
+}
+const dados = { nos: NOS, arestas: ARESTAS, portas, baloes: textos, frases, boas: boasVindas };
+
+function pontos(a: string, b: string) {
+  const na = NOS.find((n) => n.id === a)!;
+  const nb = NOS.find((n) => n.id === b)!;
+  return `${na.x},${na.y} ${nb.x},${nb.y}`;
+}
+---
+<Base titulo="Aldeia — Fernanda Soares">
+  <a class="lista-locais" href="#lista-locais">Saltar para a lista de locais</a>
+  <main class="mapa-palco">
+    <div class="mapa-vista">
+      <div class="mapa-mundo">
+        <img class="mapa-base" src="/mapa/base-horizontal.webp" alt="" />
+        <svg class="caminhos" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          {ARESTAS.map(([a, b]) => <line x1={pontos(a, b).split(" ")[0].split(",")[0]} y1={pontos(a, b).split(" ")[0].split(",")[1]} x2={pontos(a, b).split(" ")[1].split(",")[0]} y2={pontos(a, b).split(" ")[1].split(",")[1]} stroke="#6b4a2a" stroke-width="1.1" stroke-linecap="round" />)}
+          {CENAS.filter((c) => c.link || c.frase).map((c) => {
+            const n = NOS.find((x) => x.id === c.porta)!;
+            return <ellipse class="zona" data-cena={c.id} data-porta={c.porta} data-link={c.link ? "1" : "0"} cx={n.x} cy={n.y} rx="3.2" ry="4.2" />;
+          })}
+        </svg>
+        {CENAS.map((c) => {
+          const b = caixa(c);
+          const estilo = `left:${b.l}%;top:${b.t}%;width:${b.w}%`;
+          return c.link ? (
+            <a class="cena ligacao" data-cena={c.id} data-porta={c.porta} data-link="1" href={c.id === "placa-natal" ? textos["placa-natal"].href : c.href} target={c.externo ? "_blank" : undefined} rel={c.externo ? "noopener noreferrer" : undefined} style={estilo} aria-label={c.nome}>
+              <img src={c.img} alt="" />
+            </a>
+          ) : (
+            <button type="button" class="cena" data-cena={c.id} data-porta={c.porta} data-link="0" style={estilo} aria-label={c.frase ? c.nome : undefined} aria-hidden={c.frase ? undefined : "true"}>
+              <img src={c.img} alt="" />
+            </button>
+          );
+        })}
+        {CENAS.filter((c) => c.link && c.id !== "placa-natal" && c.id !== "corvo").map((c) => {
+          const b = caixa(c);
+          return <a class="placa" data-cena={c.id} data-porta={c.porta} data-link="1" href={c.href} style={`left:${b.l + b.w / 2}%;top:${b.t + b.h}%;`}>{c.nome}</a>;
+        })}
+        <div class="feiticeiro" aria-hidden="true">
+          <svg class="anel" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+            <circle class="anel-progresso" cx="22" cy="22" r="18" />
+          </svg>
+        </div>
+        <div class="balao" role="dialog" aria-live="polite" hidden></div>
+        <canvas class="brasas-canvas" aria-hidden="true"></canvas>
+        <canvas class="nevoa-canvas" aria-hidden="true"></canvas>
+        <aside class="boas-vindas balao" style="left:48%;top:18%" hidden>
+          <p class="balao-titulo">{boasVindas.titulo}</p>
+          <p>{boasVindas.fantasia}</p>
+          <p class="balao-pratica">{boasVindas.pratica}</p>
+        </aside>
+      </div>
+    </div>
+    <div class="controlos">
+      <label><input id="entrar-ao-parar" type="checkbox" /> Entrar ao parar</label>
+      <button type="button" id="ver-tudo">Ver tudo</button>
+      <button type="button" id="zoom-menos" aria-label="Afastar">−</button>
+      <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
+    </div>
+  </main>
+  {ativa ? (
+    <p class="lista-locais aviso-exemplo">Cavalete: {ativa.titulo}. {ativa.exemplo ? "Estes dados são um exemplo." : ""}</p>
+  ) : (
+    <p class="lista-locais aviso-exemplo">Próxima fornada em breve.</p>
+  )}
+  <nav id="lista-locais" class="lista-locais" aria-label="Lista de locais">
+    <a href="/fornadas/">Fornadas</a>
+    <a href="/portfolio/">Portfólio</a>
+    <a href="/atelier/">Atelier do Barro</a>
+    <a href="/contactos/">Contactos</a>
+    <a href="/agenda/">Agenda</a>
+    <a href="/informacoes/">Informações</a>
+    <a href={textos["placa-natal"].href}>Fornada de Natal</a>
+    <a href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a>
+  </nav>
+  <script id="dados-mapa" type="application/json" set:html={JSON.stringify(dados)}></script>
+  <script>
+    import "../scripts/mapa.ts";
+  </script>
+</Base>
