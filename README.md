@@ -1,6 +1,6 @@
 # fernandasoares-2027
 
-Primeira versão do mapa da aldeia, só na horizontal. O repositório é [filipehanssen/fernandasoares-2027](https://github.com/filipehanssen/fernandasoares-2027). Nada disto publica o site público fernandasoares.pt.
+Primeira versão do mapa da aldeia, só na horizontal, com a paleta «Noite na Aldeia» em variáveis CSS e as camadas de `10-posicoes.json`. O brilho, o rio e a lanterna têm classe própria e ficam parados até se lhes juntar a classe `animar`. O repositório é [filipehanssen/fernandasoares-2027](https://github.com/filipehanssen/fernandasoares-2027). Nada disto publica o site público fernandasoares.pt.
 
 ## No Mac da Fernanda
 

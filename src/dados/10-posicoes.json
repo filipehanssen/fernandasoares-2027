@@ -1,0 +1,1381 @@
+{
+ "palco_referencia": {
+  "largura": 1920,
+  "altura": 1080,
+  "cabecalho": 80
+ },
+ "pergaminho": {
+  "x": 160,
+  "y": 150,
+  "largura": 1600,
+  "altura": 860,
+  "proporcao": "1600:860 (~1,86:1)"
+ },
+ "notas": "x/y/largura/altura em px no palco 1920x1080; *_pct em % do pergaminho (origem no canto superior esquerdo do pergaminho). Ancora das placas = centro da placa.",
+ "elementos": [
+  {
+   "elemento": "fundo",
+   "ficheiro": "01-fundo-mesa.webp",
+   "camada": "fundo",
+   "z": 0,
+   "x": 0,
+   "y": 0,
+   "largura": 1920,
+   "altura": 1080,
+   "x_pct": -10.0,
+   "y_pct": -17.44,
+   "largura_pct": 120.0,
+   "altura_pct": 125.58
+  },
+  {
+   "elemento": "pergaminho",
+   "ficheiro": "02-pergaminho.png",
+   "camada": "pergaminho",
+   "z": 10,
+   "x": 160,
+   "y": 150,
+   "largura": 1600,
+   "altura": 860,
+   "x_pct": 0.0,
+   "y_pct": 0.0,
+   "largura_pct": 100.0,
+   "altura_pct": 100.0
+  },
+  {
+   "elemento": "rio",
+   "ficheiro": "04-rio.svg",
+   "camada": "rio",
+   "z": 20,
+   "x": 160,
+   "y": 150,
+   "largura": 1600,
+   "altura": 860,
+   "x_pct": 0.0,
+   "y_pct": 0.0,
+   "largura_pct": 100.0,
+   "altura_pct": 100.0
+  },
+  {
+   "elemento": "caminhos",
+   "ficheiro": "03-caminhos.svg",
+   "camada": "caminhos",
+   "z": 25,
+   "x": 160,
+   "y": 150,
+   "largura": 1600,
+   "altura": 860,
+   "x_pct": 0.0,
+   "y_pct": 0.0,
+   "largura_pct": 100.0,
+   "altura_pct": 100.0
+  },
+  {
+   "elemento": "ponte",
+   "ficheiro": "04-ponte.png",
+   "camada": "ponte",
+   "z": 30,
+   "x": 1145,
+   "y": 605,
+   "largura": 124,
+   "altura": 71,
+   "x_pct": 61.57,
+   "y_pct": 52.93,
+   "largura_pct": 7.75,
+   "altura_pct": 8.26
+  },
+  {
+   "elemento": "montanha-01",
+   "ficheiro": "sprites/montanha-01.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 175,
+   "y": 188,
+   "largura": 230,
+   "altura": 135,
+   "x_pct": 0.94,
+   "y_pct": 4.36,
+   "largura_pct": 14.37,
+   "altura_pct": 15.7
+  },
+  {
+   "elemento": "montanha-02",
+   "ficheiro": "sprites/montanha-02.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 375,
+   "y": 196,
+   "largura": 150,
+   "altura": 73,
+   "x_pct": 13.44,
+   "y_pct": 5.29,
+   "largura_pct": 9.38,
+   "altura_pct": 8.49
+  },
+  {
+   "elemento": "montanha-03",
+   "ficheiro": "sprites/montanha-03.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 765,
+   "y": 190,
+   "largura": 170,
+   "altura": 80,
+   "x_pct": 37.81,
+   "y_pct": 4.65,
+   "largura_pct": 10.62,
+   "altura_pct": 9.3
+  },
+  {
+   "elemento": "montanha-04",
+   "ficheiro": "sprites/montanha-08.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1000,
+   "y": 192,
+   "largura": 170,
+   "altura": 79,
+   "x_pct": 52.5,
+   "y_pct": 4.94,
+   "largura_pct": 10.62,
+   "altura_pct": 9.19
+  },
+  {
+   "elemento": "montanha-05",
+   "ficheiro": "sprites/montanha-04.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1310,
+   "y": 202,
+   "largura": 220,
+   "altura": 95,
+   "x_pct": 71.88,
+   "y_pct": 6.1,
+   "largura_pct": 13.75,
+   "altura_pct": 11.05
+  },
+  {
+   "elemento": "montanha-06",
+   "ficheiro": "sprites/montanha-05.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1510,
+   "y": 244,
+   "largura": 200,
+   "altura": 91,
+   "x_pct": 84.38,
+   "y_pct": 10.99,
+   "largura_pct": 12.5,
+   "altura_pct": 10.58
+  },
+  {
+   "elemento": "montanha-07",
+   "ficheiro": "sprites/montanha-06.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1555,
+   "y": 428,
+   "largura": 170,
+   "altura": 104,
+   "x_pct": 87.19,
+   "y_pct": 32.33,
+   "largura_pct": 10.62,
+   "altura_pct": 12.09
+  },
+  {
+   "elemento": "montanha-08",
+   "ficheiro": "sprites/montanha-07.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 175,
+   "y": 630,
+   "largura": 170,
+   "altura": 81,
+   "x_pct": 0.94,
+   "y_pct": 55.76,
+   "largura_pct": 10.62,
+   "altura_pct": 9.42
+  },
+  {
+   "elemento": "montanha-09",
+   "ficheiro": "sprites/montanha-03.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 195,
+   "y": 885,
+   "largura": 150,
+   "altura": 70,
+   "x_pct": 2.19,
+   "y_pct": 85.47,
+   "largura_pct": 9.38,
+   "altura_pct": 8.14
+  },
+  {
+   "elemento": "montanha-10",
+   "ficheiro": "sprites/montanha-02.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 580,
+   "y": 891,
+   "largura": 200,
+   "altura": 98,
+   "x_pct": 26.25,
+   "y_pct": 86.16,
+   "largura_pct": 12.5,
+   "altura_pct": 11.4
+  },
+  {
+   "elemento": "montanha-11",
+   "ficheiro": "sprites/montanha-05.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1345,
+   "y": 882,
+   "largura": 230,
+   "altura": 105,
+   "x_pct": 74.06,
+   "y_pct": 85.17,
+   "largura_pct": 14.37,
+   "altura_pct": 12.21
+  },
+  {
+   "elemento": "montanha-12",
+   "ficheiro": "sprites/montanha-01.png",
+   "camada": "montanhas",
+   "z": 35,
+   "x": 1565,
+   "y": 840,
+   "largura": 170,
+   "altura": 99,
+   "x_pct": 87.81,
+   "y_pct": 80.29,
+   "largura_pct": 10.62,
+   "altura_pct": 11.51
+  },
+  {
+   "elemento": "arvore-01",
+   "ficheiro": "sprites/arvore-01.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 601,
+   "y": 446,
+   "largura": 58,
+   "altura": 68,
+   "x_pct": 27.56,
+   "y_pct": 34.42,
+   "largura_pct": 3.62,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-02",
+   "ficheiro": "sprites/arvore-02.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 558,
+   "y": 636,
+   "largura": 63,
+   "altura": 67,
+   "x_pct": 24.91,
+   "y_pct": 56.57,
+   "largura_pct": 3.94,
+   "altura_pct": 7.79
+  },
+  {
+   "elemento": "arvore-03",
+   "ficheiro": "sprites/arvore-03.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 684,
+   "y": 676,
+   "largura": 73,
+   "altura": 68,
+   "x_pct": 32.72,
+   "y_pct": 61.16,
+   "largura_pct": 4.56,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-04",
+   "ficheiro": "sprites/arvore-04.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 752,
+   "y": 817,
+   "largura": 56,
+   "altura": 66,
+   "x_pct": 37.0,
+   "y_pct": 77.56,
+   "largura_pct": 3.5,
+   "altura_pct": 7.67
+  },
+  {
+   "elemento": "arvore-05",
+   "ficheiro": "sprites/arvore-05.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1102,
+   "y": 760,
+   "largura": 77,
+   "altura": 61,
+   "x_pct": 58.84,
+   "y_pct": 70.87,
+   "largura_pct": 4.81,
+   "altura_pct": 7.09
+  },
+  {
+   "elemento": "arvore-06",
+   "ficheiro": "sprites/arvore-06.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1122,
+   "y": 456,
+   "largura": 75,
+   "altura": 48,
+   "x_pct": 60.16,
+   "y_pct": 35.58,
+   "largura_pct": 4.69,
+   "altura_pct": 5.58
+  },
+  {
+   "elemento": "arvore-07",
+   "ficheiro": "sprites/arvore-07.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1054,
+   "y": 356,
+   "largura": 71,
+   "altura": 48,
+   "x_pct": 55.91,
+   "y_pct": 23.95,
+   "largura_pct": 4.44,
+   "altura_pct": 5.58
+  },
+  {
+   "elemento": "arvore-08",
+   "ficheiro": "sprites/arvore-08.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1264,
+   "y": 378,
+   "largura": 71,
+   "altura": 63,
+   "x_pct": 69.03,
+   "y_pct": 26.57,
+   "largura_pct": 4.44,
+   "altura_pct": 7.33
+  },
+  {
+   "elemento": "arvore-09",
+   "ficheiro": "sprites/arvore-09.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1632,
+   "y": 616,
+   "largura": 56,
+   "altura": 68,
+   "x_pct": 92.0,
+   "y_pct": 54.19,
+   "largura_pct": 3.5,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-10",
+   "ficheiro": "sprites/arvore-10.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1540,
+   "y": 596,
+   "largura": 79,
+   "altura": 47,
+   "x_pct": 86.28,
+   "y_pct": 51.92,
+   "largura_pct": 4.94,
+   "altura_pct": 5.47
+  },
+  {
+   "elemento": "arvore-11",
+   "ficheiro": "sprites/arvore-11.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1639,
+   "y": 744,
+   "largura": 82,
+   "altura": 52,
+   "x_pct": 92.44,
+   "y_pct": 69.07,
+   "largura_pct": 5.12,
+   "altura_pct": 6.05
+  },
+  {
+   "elemento": "arvore-12",
+   "ficheiro": "sprites/arvore-12.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 286,
+   "y": 418,
+   "largura": 69,
+   "altura": 64,
+   "x_pct": 7.84,
+   "y_pct": 31.16,
+   "largura_pct": 4.31,
+   "altura_pct": 7.44
+  },
+  {
+   "elemento": "arvore-13",
+   "ficheiro": "sprites/arvore-13.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 232,
+   "y": 539,
+   "largura": 77,
+   "altura": 62,
+   "x_pct": 4.47,
+   "y_pct": 45.23,
+   "largura_pct": 4.81,
+   "altura_pct": 7.21
+  },
+  {
+   "elemento": "arvore-14",
+   "ficheiro": "sprites/arvore-14.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 330,
+   "y": 590,
+   "largura": 80,
+   "altura": 60,
+   "x_pct": 10.62,
+   "y_pct": 51.16,
+   "largura_pct": 5.0,
+   "altura_pct": 6.98
+  },
+  {
+   "elemento": "arvore-15",
+   "ficheiro": "sprites/arvore-15.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 770,
+   "y": 441,
+   "largura": 81,
+   "altura": 58,
+   "x_pct": 38.09,
+   "y_pct": 33.84,
+   "largura_pct": 5.06,
+   "altura_pct": 6.74
+  },
+  {
+   "elemento": "arvore-16",
+   "ficheiro": "sprites/arvore-16.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1229,
+   "y": 807,
+   "largura": 62,
+   "altura": 66,
+   "x_pct": 66.81,
+   "y_pct": 76.4,
+   "largura_pct": 3.88,
+   "altura_pct": 7.67
+  },
+  {
+   "elemento": "arvore-17",
+   "ficheiro": "sprites/arvore-17.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 826,
+   "y": 638,
+   "largura": 67,
+   "altura": 65,
+   "x_pct": 41.66,
+   "y_pct": 56.69,
+   "largura_pct": 4.19,
+   "altura_pct": 7.56
+  },
+  {
+   "elemento": "arvore-18",
+   "ficheiro": "sprites/arvore-18.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1122,
+   "y": 909,
+   "largura": 75,
+   "altura": 62,
+   "x_pct": 60.16,
+   "y_pct": 88.26,
+   "largura_pct": 4.69,
+   "altura_pct": 7.21
+  },
+  {
+   "elemento": "arvore-19",
+   "ficheiro": "sprites/arvore-19.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 512,
+   "y": 894,
+   "largura": 56,
+   "altura": 71,
+   "x_pct": 22.0,
+   "y_pct": 86.57,
+   "largura_pct": 3.5,
+   "altura_pct": 8.26
+  },
+  {
+   "elemento": "arvore-20",
+   "ficheiro": "sprites/arvore-20.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1510,
+   "y": 806,
+   "largura": 59,
+   "altura": 68,
+   "x_pct": 84.41,
+   "y_pct": 76.28,
+   "largura_pct": 3.69,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-21",
+   "ficheiro": "sprites/arvore-21.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 978,
+   "y": 888,
+   "largura": 84,
+   "altura": 65,
+   "x_pct": 51.12,
+   "y_pct": 85.76,
+   "largura_pct": 5.25,
+   "altura_pct": 7.56
+  },
+  {
+   "elemento": "arvore-22",
+   "ficheiro": "sprites/arvore-22.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1276,
+   "y": 502,
+   "largura": 87,
+   "altura": 57,
+   "x_pct": 69.78,
+   "y_pct": 40.87,
+   "largura_pct": 5.44,
+   "altura_pct": 6.63
+  },
+  {
+   "elemento": "arvore-23",
+   "ficheiro": "sprites/arvore-23.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 572,
+   "y": 766,
+   "largura": 75,
+   "altura": 49,
+   "x_pct": 25.78,
+   "y_pct": 71.57,
+   "largura_pct": 4.69,
+   "altura_pct": 5.7
+  },
+  {
+   "elemento": "arvore-24",
+   "ficheiro": "sprites/arvore-24.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1676,
+   "y": 370,
+   "largura": 87,
+   "altura": 61,
+   "x_pct": 94.78,
+   "y_pct": 25.52,
+   "largura_pct": 5.44,
+   "altura_pct": 7.09
+  },
+  {
+   "elemento": "arvore-25",
+   "ficheiro": "sprites/arvore-01.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 771,
+   "y": 206,
+   "largura": 58,
+   "altura": 68,
+   "x_pct": 38.19,
+   "y_pct": 6.51,
+   "largura_pct": 3.62,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-26",
+   "ficheiro": "sprites/arvore-02.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1238,
+   "y": 202,
+   "largura": 63,
+   "altura": 67,
+   "x_pct": 67.41,
+   "y_pct": 5.99,
+   "largura_pct": 3.94,
+   "altura_pct": 7.79
+  },
+  {
+   "elemento": "arvore-27",
+   "ficheiro": "sprites/arvore-03.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 324,
+   "y": 336,
+   "largura": 73,
+   "altura": 68,
+   "x_pct": 10.22,
+   "y_pct": 21.63,
+   "largura_pct": 4.56,
+   "altura_pct": 7.91
+  },
+  {
+   "elemento": "arvore-28",
+   "ficheiro": "sprites/arvore-04.png",
+   "camada": "arvores",
+   "z": 36,
+   "x": 1022,
+   "y": 677,
+   "largura": 56,
+   "altura": 66,
+   "x_pct": 53.87,
+   "y_pct": 61.28,
+   "largura_pct": 3.5,
+   "altura_pct": 7.67
+  },
+  {
+   "elemento": "local-dragao-voar",
+   "ficheiro": "locais/local-dragao-voar.png",
+   "camada": "locais",
+   "z": 51,
+   "x": 539,
+   "y": 219,
+   "largura": 100,
+   "altura": 67,
+   "x_pct": 23.66,
+   "y_pct": 8.06,
+   "largura_pct": 6.25,
+   "altura_pct": 7.79
+  },
+  {
+   "elemento": "local-passaros",
+   "ficheiro": "locais/local-passaros.png",
+   "camada": "locais",
+   "z": 51,
+   "x": 1466,
+   "y": 262,
+   "largura": 110,
+   "altura": 39,
+   "x_pct": 81.61,
+   "y_pct": 13.06,
+   "largura_pct": 6.88,
+   "altura_pct": 4.53
+  },
+  {
+   "elemento": "local-portfolio",
+   "ficheiro": "locais/local-portfolio.png",
+   "camada": "locais",
+   "z": 52,
+   "x": 1144,
+   "y": 253,
+   "largura": 140,
+   "altura": 119,
+   "x_pct": 61.52,
+   "y_pct": 11.94,
+   "largura_pct": 8.75,
+   "altura_pct": 13.84,
+   "placa_texto": "Portfólio",
+   "placa_ancora_x": 1214,
+   "placa_ancora_y": 388,
+   "placa_ancora_x_pct": 65.9,
+   "placa_ancora_y_pct": 27.63
+  },
+  {
+   "elemento": "local-placa-cuidado-dragao",
+   "ficheiro": "locais/local-placa-cuidado-dragao.png",
+   "camada": "locais",
+   "z": 52,
+   "x": 528,
+   "y": 320,
+   "largura": 44,
+   "altura": 56,
+   "x_pct": 22.97,
+   "y_pct": 19.74,
+   "largura_pct": 2.75,
+   "altura_pct": 6.51
+  },
+  {
+   "elemento": "local-fornadas",
+   "ficheiro": "locais/local-fornadas.png",
+   "camada": "locais",
+   "z": 52,
+   "x": 644,
+   "y": 306,
+   "largura": 150,
+   "altura": 117,
+   "x_pct": 30.23,
+   "y_pct": 18.19,
+   "largura_pct": 9.38,
+   "altura_pct": 13.6,
+   "placa_texto": "Fornadas",
+   "placa_ancora_x": 719,
+   "placa_ancora_y": 439,
+   "placa_ancora_x_pct": 34.91,
+   "placa_ancora_y_pct": 33.65
+  },
+  {
+   "elemento": "local-contactos",
+   "ficheiro": "locais/local-contactos.png",
+   "camada": "locais",
+   "z": 54,
+   "x": 1367,
+   "y": 446,
+   "largura": 120,
+   "altura": 136,
+   "x_pct": 75.43,
+   "y_pct": 34.42,
+   "largura_pct": 7.5,
+   "altura_pct": 15.81,
+   "placa_texto": "Contactos",
+   "placa_ancora_x": 1427,
+   "placa_ancora_y": 598,
+   "placa_ancora_x_pct": 79.18,
+   "placa_ancora_y_pct": 52.1
+  },
+  {
+   "elemento": "local-atelier-do-barro",
+   "ficheiro": "locais/local-atelier-do-barro.png",
+   "camada": "locais",
+   "z": 54,
+   "x": 390,
+   "y": 481,
+   "largura": 180,
+   "altura": 84,
+   "x_pct": 14.38,
+   "y_pct": 38.52,
+   "largura_pct": 11.25,
+   "altura_pct": 9.77,
+   "placa_texto": "Atelier do Barro",
+   "placa_ancora_x": 480,
+   "placa_ancora_y": 581,
+   "placa_ancora_x_pct": 20.01,
+   "placa_ancora_y_pct": 50.15
+  },
+  {
+   "elemento": "local-cavalete-natal",
+   "ficheiro": "locais/local-cavalete-natal.png",
+   "camada": "locais",
+   "z": 54,
+   "x": 989,
+   "y": 498,
+   "largura": 72,
+   "altura": 111,
+   "x_pct": 51.81,
+   "y_pct": 40.48,
+   "largura_pct": 4.5,
+   "altura_pct": 12.91,
+   "placa_texto": "Fornada de Natal",
+   "placa_ancora_x": 1025,
+   "placa_ancora_y": 625,
+   "placa_ancora_x_pct": 54.06,
+   "placa_ancora_y_pct": 55.25
+  },
+  {
+   "elemento": "local-pelourinho",
+   "ficheiro": "locais/local-pelourinho.png",
+   "camada": "locais",
+   "z": 54,
+   "x": 840,
+   "y": 495,
+   "largura": 170,
+   "altura": 155,
+   "x_pct": 42.52,
+   "y_pct": 40.07,
+   "largura_pct": 10.62,
+   "altura_pct": 18.02
+  },
+  {
+   "elemento": "local-espada",
+   "ficheiro": "locais/local-espada.png",
+   "camada": "locais",
+   "z": 55,
+   "x": 1308,
+   "y": 600,
+   "largura": 36,
+   "altura": 49,
+   "x_pct": 71.73,
+   "y_pct": 52.37,
+   "largura_pct": 2.25,
+   "altura_pct": 5.7
+  },
+  {
+   "elemento": "local-poco",
+   "ficheiro": "locais/local-poco.png",
+   "camada": "locais",
+   "z": 56,
+   "x": 477,
+   "y": 674,
+   "largura": 56,
+   "altura": 81,
+   "x_pct": 19.8,
+   "y_pct": 60.94,
+   "largura_pct": 3.5,
+   "altura_pct": 9.42
+  },
+  {
+   "elemento": "local-agenda",
+   "ficheiro": "locais/local-agenda.png",
+   "camada": "locais",
+   "z": 56,
+   "x": 1365,
+   "y": 663,
+   "largura": 190,
+   "altura": 130,
+   "x_pct": 75.32,
+   "y_pct": 59.63,
+   "largura_pct": 11.88,
+   "altura_pct": 15.12,
+   "placa_texto": "Agenda",
+   "placa_ancora_x": 1460,
+   "placa_ancora_y": 809,
+   "placa_ancora_x_pct": 81.25,
+   "placa_ancora_y_pct": 76.6
+  },
+  {
+   "elemento": "local-informacoes",
+   "ficheiro": "locais/local-informacoes.png",
+   "camada": "locais",
+   "z": 57,
+   "x": 895,
+   "y": 722,
+   "largura": 95,
+   "altura": 144,
+   "x_pct": 45.95,
+   "y_pct": 66.48,
+   "largura_pct": 5.94,
+   "altura_pct": 16.74,
+   "placa_texto": "Informações",
+   "placa_ancora_x": 943,
+   "placa_ancora_y": 882,
+   "placa_ancora_x_pct": 48.92,
+   "placa_ancora_y_pct": 85.09
+  },
+  {
+   "elemento": "local-corvo-instagram",
+   "ficheiro": "locais/local-corvo-instagram.png",
+   "camada": "locais",
+   "z": 57,
+   "x": 337,
+   "y": 778,
+   "largura": 200,
+   "altura": 137,
+   "x_pct": 11.05,
+   "y_pct": 73.03,
+   "largura_pct": 12.5,
+   "altura_pct": 15.93,
+   "placa_texto": "Instagram",
+   "placa_ancora_x": 437,
+   "placa_ancora_y": 931,
+   "placa_ancora_x_pct": 17.3,
+   "placa_ancora_y_pct": 90.82
+  },
+  {
+   "elemento": "feiticeiro (ponto de partida)",
+   "ficheiro": "(Personagem feiticeiro) feiticeiro-sprites.png",
+   "camada": "feiticeiro",
+   "z": 60,
+   "x": 833,
+   "y": 562,
+   "largura": 80,
+   "altura": 108,
+   "x_pct": 42.08,
+   "y_pct": 47.96,
+   "largura_pct": 5.0,
+   "altura_pct": 12.56,
+   "ancora_pes_x": 873,
+   "ancora_pes_y": 664
+  },
+  {
+   "elemento": "vela",
+   "ficheiro": "07-vela.png",
+   "camada": "vela",
+   "z": 80,
+   "x": 10,
+   "y": 400,
+   "largura": 172,
+   "altura": 220,
+   "x_pct": -9.38,
+   "y_pct": 29.07,
+   "largura_pct": 10.75,
+   "altura_pct": 25.58
+  },
+  {
+   "elemento": "lanterna",
+   "ficheiro": "07-lanterna.png",
+   "camada": "lanterna",
+   "z": 80,
+   "x": 1775,
+   "y": 780,
+   "largura": 110,
+   "altura": 239,
+   "x_pct": 100.94,
+   "y_pct": 73.26,
+   "largura_pct": 6.88,
+   "altura_pct": 27.79
+  },
+  {
+   "elemento": "brilho-vela",
+   "ficheiro": "07-brilho-chama.png",
+   "camada": "brilho (mix-blend-mode: screen)",
+   "z": 81,
+   "x": -164,
+   "y": 188,
+   "largura": 520,
+   "altura": 520,
+   "x_pct": -20.25,
+   "y_pct": 4.47,
+   "largura_pct": 32.5,
+   "altura_pct": 60.47
+  },
+  {
+   "elemento": "brilho-lanterna",
+   "ficheiro": "07-brilho-chama.png",
+   "camada": "brilho (mix-blend-mode: screen)",
+   "z": 81,
+   "x": 1650,
+   "y": 743,
+   "largura": 360,
+   "altura": 360,
+   "x_pct": 93.12,
+   "y_pct": 69.0,
+   "largura_pct": 22.5,
+   "altura_pct": 41.86
+  }
+ ],
+ "caminhos_pontos_pergaminho_px": {
+  "fornadas-praca": [
+   [
+    558.6,
+    267.7
+   ],
+   [
+    567.7,
+    278.8
+   ],
+   [
+    580.6,
+    294.8
+   ],
+   [
+    595.0,
+    312.3
+   ],
+   [
+    608.7,
+    328.4
+   ],
+   [
+    622.4,
+    344.5
+   ],
+   [
+    636.9,
+    360.8
+   ],
+   [
+    652.6,
+    377.2
+   ],
+   [
+    672.0,
+    395.4
+   ],
+   [
+    693.5,
+    414.4
+   ],
+   [
+    711.6,
+    430.0
+   ]
+  ],
+  "atelier-praca": [
+   [
+    385.2,
+    403.6
+   ],
+   [
+    405.0,
+    407.7
+   ],
+   [
+    433.4,
+    413.6
+   ],
+   [
+    464.5,
+    419.6
+   ],
+   [
+    493.2,
+    424.2
+   ],
+   [
+    521.8,
+    428.1
+   ],
+   [
+    551.0,
+    431.7
+   ],
+   [
+    580.3,
+    435.3
+   ],
+   [
+    612.9,
+    439.4
+   ],
+   [
+    646.9,
+    443.7
+   ],
+   [
+    674.9,
+    447.3
+   ]
+  ],
+  "praca-ponte": [
+   [
+    823.1,
+    453.8
+   ],
+   [
+    842.7,
+    451.1
+   ],
+   [
+    870.8,
+    447.4
+   ],
+   [
+    900.1,
+    445.4
+   ],
+   [
+    924.2,
+    447.6
+   ],
+   [
+    946.6,
+    453.9
+   ],
+   [
+    967.2,
+    462.1
+   ],
+   [
+    985.0,
+    469.6
+   ],
+   [
+    1000.1,
+    476.4
+   ],
+   [
+    1012.6,
+    483.3
+   ],
+   [
+    1022.1,
+    488.8
+   ]
+  ],
+  "ponte-agenda": [
+   [
+    1068.8,
+    493.3
+   ],
+   [
+    1081.4,
+    494.1
+   ],
+   [
+    1099.5,
+    495.2
+   ],
+   [
+    1119.7,
+    498.4
+   ],
+   [
+    1139.3,
+    505.1
+   ],
+   [
+    1159.8,
+    514.9
+   ],
+   [
+    1181.0,
+    527.1
+   ],
+   [
+    1201.8,
+    540.8
+   ],
+   [
+    1223.9,
+    558.4
+   ],
+   [
+    1246.4,
+    578.7
+   ],
+   [
+    1264.9,
+    595.9
+   ]
+  ],
+  "praca-informacoes": [
+   [
+    765.3,
+    485.4
+   ],
+   [
+    766.9,
+    497.0
+   ],
+   [
+    769.1,
+    513.5
+   ],
+   [
+    771.4,
+    530.7
+   ],
+   [
+    773.6,
+    545.1
+   ],
+   [
+    776.0,
+    559.2
+   ],
+   [
+    778.2,
+    571.7
+   ],
+   [
+    779.8,
+    580.4
+   ]
+  ],
+  "poco-atelier": [
+   [
+    357.7,
+    588.3
+   ],
+   [
+    373.4,
+    584.7
+   ],
+   [
+    395.9,
+    579.5
+   ],
+   [
+    420.9,
+    570.8
+   ],
+   [
+    444.9,
+    556.5
+   ],
+   [
+    470.8,
+    535.2
+   ],
+   [
+    496.6,
+    511.5
+   ],
+   [
+    519.6,
+    490.7
+   ],
+   [
+    539.9,
+    473.2
+   ],
+   [
+    558.2,
+    457.3
+   ],
+   [
+    572.4,
+    444.9
+   ]
+  ],
+  "poco-corvo": [
+   [
+    340.4,
+    604.2
+   ],
+   [
+    333.6,
+    611.6
+   ],
+   [
+    323.9,
+    622.3
+   ],
+   [
+    313.4,
+    633.5
+   ],
+   [
+    303.8,
+    643.1
+   ],
+   [
+    293.3,
+    652.8
+   ],
+   [
+    283.6,
+    661.5
+   ],
+   [
+    276.8,
+    667.5
+   ]
+  ],
+  "margem-contactos": [
+   [
+    1100.6,
+    496.0
+   ],
+   [
+    1113.0,
+    485.5
+   ],
+   [
+    1130.8,
+    470.4
+   ],
+   [
+    1149.8,
+    455.0
+   ],
+   [
+    1166.7,
+    442.7
+   ],
+   [
+    1183.5,
+    431.7
+   ],
+   [
+    1199.6,
+    422.0
+   ],
+   [
+    1213.4,
+    414.2
+   ],
+   [
+    1224.4,
+    408.5
+   ],
+   [
+    1233.3,
+    404.6
+   ],
+   [
+    1239.9,
+    402.0
+   ]
+  ],
+  "margem-portfolio": [
+   [
+    1158.4,
+    448.5
+   ],
+   [
+    1155.3,
+    429.9
+   ],
+   [
+    1150.9,
+    403.1
+   ],
+   [
+    1144.8,
+    374.5
+   ],
+   [
+    1136.7,
+    349.0
+   ],
+   [
+    1126.1,
+    323.6
+   ],
+   [
+    1114.4,
+    299.1
+   ],
+   [
+    1103.5,
+    276.9
+   ],
+   [
+    1093.1,
+    256.7
+   ],
+   [
+    1082.8,
+    238.3
+   ],
+   [
+    1074.5,
+    223.9
+   ]
+  ],
+  "fornadas-placa": [
+   [
+    525.4,
+    237.4
+   ],
+   [
+    512.9,
+    233.8
+   ],
+   [
+    495.0,
+    228.6
+   ],
+   [
+    476.0,
+    223.5
+   ],
+   [
+    459.4,
+    219.9
+   ],
+   [
+    442.1,
+    217.2
+   ],
+   [
+    426.5,
+    215.1
+   ],
+   [
+    415.5,
+    213.6
+   ]
+  ]
+ }
+}

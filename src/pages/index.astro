@@ -1,7 +1,7 @@
 ---
 export const prerender = false;
 import Base from "../layouts/Base.astro";
-import { CENAS, NOS, ARESTAS, caixa } from "../content/mapa";
+import posicoes from "../dados/10-posicoes.json";
 import { baloes, frasesEscondidas, boasVindas } from "../content/baloes";
 import { lerFornadas, escolherAtiva } from "../server/fornadas.mjs";
 
@@ -19,77 +19,95 @@ if (!ativa) {
   textos["placa-natal"] = { ...textos["placa-natal"], href: ativa.link, titulo: ativa.titulo };
 }
 
-const portas: Record<string, string> = {};
-const frases: Record<string, string> = {};
-for (const c of CENAS) {
-  portas[c.id] = c.porta;
-  if (c.frase) frases[c.id] = frasesEscondidas[c.frase];
+const ligacao: Record<string, string> = {
+  "local-fornadas": "fornadas",
+  "local-portfolio": "portfolio",
+  "local-atelier-do-barro": "atelier-do-barro",
+  "local-contactos": "contactos",
+  "local-agenda": "agenda",
+  "local-informacoes": "informacoes",
+  "local-cavalete-natal": "placa-natal",
+  "local-corvo-instagram": "corvo",
+};
+const fraseDe: Record<string, string> = {
+  "local-poco": "poco",
+  "local-pelourinho": "pelourinho",
+  "local-placa-cuidado-dragao": "dragao",
+};
+const elementos = posicoes.elementos.filter((e) => e.elemento !== "fundo" && !e.elemento.startsWith("feiticeiro"));
+const feiticeiro = posicoes.elementos.find((e) => e.elemento.startsWith("feiticeiro"))!;
+function srcset(ficheiro: string) {
+  if (!ficheiro.endsWith(".png")) return undefined;
+  return `/mapa/${ficheiro} 1x, /mapa/${ficheiro.replace(".png", "@2x.png")} 2x`;
 }
-const dados = { nos: NOS, arestas: ARESTAS, portas, baloes: textos, frases, boas: boasVindas };
-
-function pontos(a: string, b: string) {
-  const na = NOS.find((n) => n.id === a)!;
-  const nb = NOS.find((n) => n.id === b)!;
-  return `${na.x},${na.y} ${nb.x},${nb.y}`;
-}
+const dados = {
+  caminhos: posicoes.caminhos_pontos_pergaminho_px,
+  largura: posicoes.pergaminho.largura,
+  altura: posicoes.pergaminho.altura,
+  pes: { x: feiticeiro.ancora_pes_x! - posicoes.pergaminho.x, y: feiticeiro.ancora_pes_y! - posicoes.pergaminho.y },
+  baloes: textos,
+  frases: frasesEscondidas,
+};
 ---
 <Base titulo="Aldeia — Fernanda Soares">
-  <a class="lista-locais" href="#lista-locais">Saltar para a lista de locais</a>
+  <a href="#lista-locais">Saltar para a lista de locais</a>
   <main class="mapa-palco">
-    <div class="mapa-vista">
-      <div class="mapa-mundo">
-        <img class="mapa-base" src="/mapa/base-horizontal.webp" alt="" />
-        <svg class="caminhos" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          {ARESTAS.map(([a, b]) => <line x1={pontos(a, b).split(" ")[0].split(",")[0]} y1={pontos(a, b).split(" ")[0].split(",")[1]} x2={pontos(a, b).split(" ")[1].split(",")[0]} y2={pontos(a, b).split(" ")[1].split(",")[1]} stroke="#6b4a2a" stroke-width="1.1" stroke-linecap="round" />)}
-          {CENAS.filter((c) => c.link || c.frase).map((c) => {
-            const n = NOS.find((x) => x.id === c.porta)!;
-            return <ellipse class="zona" data-cena={c.id} data-porta={c.porta} data-link={c.link ? "1" : "0"} cx={n.x} cy={n.y} rx="3.2" ry="4.2" />;
-          })}
-        </svg>
-        {CENAS.map((c) => {
-          const b = caixa(c);
-          const estilo = `left:${b.l}%;top:${b.t}%;width:${b.w}%`;
-          return c.link ? (
-            <a class="cena ligacao" data-cena={c.id} data-porta={c.porta} data-link="1" href={c.id === "placa-natal" ? textos["placa-natal"].href : c.href} target={c.externo ? "_blank" : undefined} rel={c.externo ? "noopener noreferrer" : undefined} style={estilo} aria-label={c.nome}>
-              <img src={c.img} alt="" />
+    <img class="fundo-mesa" src="/mapa/01-fundo-mesa.webp" alt="" />
+    <div class="mapa-pergaminho">
+      {elementos.map((el) => {
+        const estilo = `left:${el.x_pct}%;top:${el.y_pct}%;width:${el.largura_pct}%;height:${el.altura_pct}%;z-index:${el.z}`;
+        const id = ligacao[el.elemento];
+        const frase = fraseDe[el.elemento];
+        if (el.elemento === "rio") {
+          return <img class="camada rio" src="/mapa/04-rio.svg" alt="" style={estilo} />;
+        }
+        if (el.elemento === "caminhos") {
+          return <img class="camada caminhos" src="/mapa/03-caminhos.svg" alt="" style={estilo} />;
+        }
+        if (el.elemento === "brilho-vela" || el.elemento === "brilho-lanterna") {
+          return <img class="camada brilho-chama" src={`/mapa/${el.ficheiro}`} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+        }
+        if (el.elemento === "lanterna") {
+          return <img class="camada lanterna" src="/mapa/07-lanterna.png" srcset={srcset("07-lanterna.png")} alt="" style={estilo} />;
+        }
+        if (el.elemento === "vela") {
+          return <img class="camada vela-mesa" src="/mapa/07-vela.png" srcset={srcset("07-vela.png")} alt="" style={estilo} />;
+        }
+        const src = "/mapa/" + el.ficheiro;
+        if (id) {
+          const b = textos[id];
+          return (
+            <a class="camada local" data-cena={id} href={b.href} target={b.externo ? "_blank" : undefined} rel={b.externo ? "noopener noreferrer" : undefined} style={estilo} aria-label={el.placa_texto || b.titulo}>
+              <img src={src} srcset={srcset(el.ficheiro)} alt="" />
             </a>
-          ) : (
-            <button type="button" class="cena" data-cena={c.id} data-porta={c.porta} data-link="0" style={estilo} aria-label={c.frase ? c.nome : undefined} aria-hidden={c.frase ? undefined : "true"}>
-              <img src={c.img} alt="" />
+          );
+        }
+        if (frase) {
+          return (
+            <button type="button" class="camada local" data-cena={frase} data-frase="1" style={estilo} aria-label={el.elemento.replace("local-", "")}>
+              <img src={src} srcset={srcset(el.ficheiro)} alt="" />
             </button>
           );
-        })}
-        {CENAS.filter((c) => c.link && c.id !== "placa-natal" && c.id !== "corvo").map((c) => {
-          const b = caixa(c);
-          return <a class="placa" data-cena={c.id} data-porta={c.porta} data-link="1" href={c.href} style={`left:${b.l + b.w / 2}%;top:${b.t + b.h}%;`}>{c.nome}</a>;
-        })}
-        <div class="feiticeiro" aria-hidden="true">
-          <svg class="anel" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
-            <circle class="anel-progresso" cx="22" cy="22" r="18" />
-          </svg>
-        </div>
-        <div class="balao" role="dialog" aria-live="polite" hidden></div>
-        <canvas class="brasas-canvas" aria-hidden="true"></canvas>
-        <canvas class="nevoa-canvas" aria-hidden="true"></canvas>
-        <aside class="boas-vindas balao" style="left:48%;top:18%" hidden>
-          <p class="balao-titulo">{boasVindas.titulo}</p>
-          <p>{boasVindas.fantasia}</p>
-          <p class="balao-pratica">{boasVindas.pratica}</p>
-        </aside>
-      </div>
-    </div>
-    <div class="controlos">
-      <label><input id="entrar-ao-parar" type="checkbox" /> Entrar ao parar</label>
-      <button type="button" id="ver-tudo">Ver tudo</button>
-      <button type="button" id="zoom-menos" aria-label="Afastar">−</button>
-      <button type="button" id="zoom-mais" aria-label="Aproximar">+</button>
+        }
+        return <img class="camada" src={src} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+      })}
+      {elementos.filter((el) => el.placa_texto).map((el) => {
+        const id = ligacao[el.elemento];
+        const b = textos[id];
+        return (
+          <a class="placa" data-cena={id} href={b.href} target={b.externo ? "_blank" : undefined} rel={b.externo ? "noopener noreferrer" : undefined} style={`left:${el.placa_ancora_x_pct}%;top:${el.placa_ancora_y_pct}%;z-index:70`}>{el.placa_texto}</a>
+        );
+      })}
+      <div class="feiticeiro" style={`left:${feiticeiro.x_pct}%;top:${feiticeiro.y_pct}%;width:${feiticeiro.largura_pct}%;height:${feiticeiro.altura_pct}%`} aria-hidden="true"></div>
+      <div class="balao" role="dialog" aria-live="polite" hidden></div>
+      <aside class="boas-vindas balao" hidden>
+        <p class="balao-titulo">{boasVindas.titulo}</p>
+        <p>{boasVindas.fantasia}</p>
+        <p class="balao-pratica">{boasVindas.pratica}</p>
+      </aside>
     </div>
   </main>
-  {ativa ? (
-    <p class="lista-locais aviso-exemplo">Cavalete: {ativa.titulo}. {ativa.exemplo ? "Estes dados são um exemplo." : ""}</p>
-  ) : (
-    <p class="lista-locais aviso-exemplo">Próxima fornada em breve.</p>
-  )}
+  {ativa ? <p class="lista-locais aviso-exemplo">Cavalete: {ativa.titulo}. {ativa.exemplo ? "Estes dados são um exemplo." : ""}</p> : <p class="lista-locais aviso-exemplo">Próxima fornada em breve.</p>}
   <nav id="lista-locais" class="lista-locais" aria-label="Lista de locais">
     <a href="/fornadas/">Fornadas</a>
     <a href="/portfolio/">Portfólio</a>

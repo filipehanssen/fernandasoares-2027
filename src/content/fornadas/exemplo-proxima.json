@@ -4,7 +4,7 @@
   "slug": "exemplo-proxima",
   "link": "/fornadas/exemplo-proxima/",
   "texto": "EXEMPLO. Fornada fora das datas de hoje, para a praça mostrar o cavalete «próxima fornada em breve» quando nenhuma estiver ativa.",
-  "imagemCavalete": "/mapa/cena-placa-natal.webp",
+  "imagemCavalete": "/mapa/locais/local-cavalete-natal.png",
   "inicio": "2027-03-01",
   "fim": "2027-03-20",
   "produtos": [
