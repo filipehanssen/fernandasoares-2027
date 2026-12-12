@@ -32,6 +32,10 @@ function atual(href: string) {
     <link rel="stylesheet" href="/interface/01-css/componentes.css" />
     <link rel="stylesheet" href="/interface/01-css/mapa.css" />
     <link rel="stylesheet" href="/interface/01-css/interior.css" />
+    <link rel="stylesheet" href="/interface/01-css/barra-fornada.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Petrona:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
   </head>
   <body class:list={[corpo, interior && "interior", folha && "folha"]}>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
@@ -60,8 +64,38 @@ function atual(href: string) {
         </div>
       </header>
     ) : (
-      <header class="cabecalho">
-        <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
+      <header class="barra-fornada">
+        <a class="brand" href="/">
+          <img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Borboleta, marca de Fernanda Soares" width="192" height="192" />
+          <span class="brand-name">FERNANDA SOARES<small>Cerâmica Fantástica</small></span>
+        </a>
+        <div class="festa-tools">
+          <button class="cesto-btn" type="button" id="abrir-cesto" aria-expanded="false" aria-controls="cesto" aria-label="Abrir o cesto">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 10.5h11l-.9 8.1a1.3 1.3 0 0 1-1.3 1.1H8.7a1.3 1.3 0 0 1-1.3-1.1z"/><path d="M8.2 10.5c.2-2.8 1.7-4.6 3.8-4.6s3.6 1.8 3.8 4.6"/><path d="M8.6 13.4h6.8M8.4 16.2h7.2"/></svg>
+            <span class="cesto-n" hidden>0</span>
+          </button>
+          <a class="entrar-btn" href="/contactos/" aria-label="Entrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="2.4"/><path d="M6.2 19c.8-3 2.8-4.4 5.8-4.4s5 1.4 5.8 4.4"/></svg>
+          </a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-site" aria-label="Abrir o menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M8 17h11"/></svg>
+          </button>
+        </div>
+        <nav class="menu-panel" id="menu-site" hidden aria-label="O site">
+          <button class="sobre-btn" type="button" id="abrir-sobre">O que é a fornada?</button>
+          <a href="/" aria-current="page">Início</a>
+          <a href="/fornadas/">Fornadas</a>
+          <a href="/portfolio/">Portfólio</a>
+          <a href="/agenda/">Agenda</a>
+          <a href="/atelier/">Atelier do Barro</a>
+          <a href="/contactos/">Contactos</a>
+          <a href="/informacoes/">Informações</a>
+        </nav>
+        <dialog class="sobre-fornada" id="sobre-fornada">
+          <p>Cada fornada tem um conjunto de peças à venda. É só escolher, adicionar ao cesto de compras e finalizar a compra.</p>
+          <button type="button" class="sobre-fechar">Fechar</button>
+        </dialog>
+        <p class="cesto-vazio" id="cesto" hidden>O cesto está vazio.</p>
       </header>
     )}
     {folha ? (
@@ -97,14 +131,39 @@ function atual(href: string) {
         painel?.classList.toggle("aberto", abrir);
         if (painel) painel.hidden = !abrir;
       });
+      const menuBtn = document.querySelector<HTMLButtonElement>(".barra-fornada .menu-btn");
+      const menu = document.querySelector<HTMLElement>("#menu-site");
+      const fecharMenu = () => {
+        if (menu) menu.hidden = true;
+        menuBtn?.setAttribute("aria-expanded", "false");
+      };
+      menuBtn?.addEventListener("click", () => {
+        const abrir = menuBtn.getAttribute("aria-expanded") !== "true";
+        menuBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
+        if (menu) menu.hidden = !abrir;
+      });
+      const cestoBtn = document.querySelector<HTMLButtonElement>("#abrir-cesto");
+      const cesto = document.querySelector<HTMLElement>("#cesto");
+      cestoBtn?.addEventListener("click", () => {
+        const abrir = cestoBtn.getAttribute("aria-expanded") !== "true";
+        cestoBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
+        if (cesto) cesto.hidden = !abrir;
+      });
+      const sobre = document.querySelector<HTMLDialogElement>("#sobre-fornada");
+      document.querySelector("#abrir-sobre")?.addEventListener("click", () => sobre?.showModal());
+      sobre?.querySelector(".sobre-fechar")?.addEventListener("click", () => sobre.close());
       document.addEventListener("keydown", (ev) => {
-        if (ev.key === "Escape") fechar();
+        if (ev.key === "Escape") {
+          fechar();
+          fecharMenu();
+          if (cesto) cesto.hidden = true;
+          cestoBtn?.setAttribute("aria-expanded", "false");
+        }
       });
       document.addEventListener("pointerdown", (ev) => {
         const alvo = ev.target as Node;
-        if (!painel || painel.hidden) return;
-        if (painel.contains(alvo) || botao?.contains(alvo)) return;
-        fechar();
+        if (painel && !painel.hidden && !painel.contains(alvo) && !botao?.contains(alvo)) fechar();
+        if (menu && !menu.hidden && !menu.contains(alvo) && !menuBtn?.contains(alvo)) fecharMenu();
       });
     </script>
   </body>
