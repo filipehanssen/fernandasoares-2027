@@ -13,6 +13,7 @@
 .balao-titulo{font-family:var(--fonte-titulo);color:var(--vinho);margin:0 0 6px}
 .balao-pratica{font-size:.92rem}
 .balao-cta{display:inline-block;margin-top:.4rem;background:var(--vinho);color:var(--pergaminho);padding:.35rem .7rem;border-radius:4px}
+.boas-vindas{left:8%;top:4%;transform:none;width:min(260px,36%)}
 .zona{position:absolute;top:0;bottom:0;width:33.33%;pointer-events:none}
 .brilho-chama.animar{animation:tremeluz 2.4s ease-in-out infinite alternate}
 .rio.animar{animation:rio-correr 8s linear infinite}
