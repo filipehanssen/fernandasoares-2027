@@ -6,7 +6,7 @@ const ativa = escolherAtiva(lerFornadas());
 const pecas = ativa?.produtos ?? [];
 ---
 <Base titulo="Fornada de Natal — Fernanda Soares">
-  <article class="pagina">
+  <article id="conteudo" class="pagina">
     <h1 class="placa-titulo placa-titulo--natal">Fornada de Natal</h1>
     <div class="natal-colunas">
       <figure class="painel-ilustracao">
@@ -18,7 +18,7 @@ const pecas = ativa?.produtos ?? [];
           <li class="cartao">
             <h3>{p.nome}</h3>
             <p class="nota-exemplo">{ativa?.exemplo ? "Exemplo. Ainda sem fotografia real." : ""}</p>
-            <a class="selo selo--pequeno" href={ativa?.link || "/natal/"} aria-label={`Ver ${p.nome}`}>Ver</a>
+            <a class="placa" href={ativa?.link || "/natal/"} aria-label={`Ver ${p.nome}`}>Ver</a>
           </li>
         ))}
         {!pecas.length && <li class="cartao"><h3>Próxima fornada em breve</h3></li>}

@@ -7,7 +7,7 @@ const ativa = escolherAtiva(fornadas);
 const pecas = ativa?.produtos ?? [];
 ---
 <Base titulo="Fornadas — Fernanda Soares">
-  <article class="pagina">
+  <article id="conteudo" class="pagina">
     <div class="titulo-com-vinheta">
       <h1 class="placa-titulo">Fornadas</h1>
     </div>
@@ -20,14 +20,14 @@ const pecas = ativa?.produtos ?? [];
           <figure><img src="/mapa/locais/local-fornadas.png" alt="" /></figure>
           <h3>{p.nome}</h3>
           <p class="nota-exemplo">{ativa?.exemplo ? "Exemplo. Ainda sem fotografia real." : p.preco}</p>
-          <a class="selo selo--pequeno" href={ativa?.link || "/fornadas/"} aria-label={`Ver ${p.nome}`}>Ver</a>
+          <a class="placa" href={ativa?.link || "/fornadas/"} aria-label={`Ver ${p.nome}`}>Ver</a>
         </li>
       ))}
       {fornadas.filter((f) => f.slug !== ativa?.slug).map((f) => (
         <li class="cartao">
           <h3>{f.titulo}</h3>
           <p>{f.exemplo ? "Exemplo." : ""}</p>
-          <a class="selo selo--pequeno" href={f.link}>Ver</a>
+          <a class="placa" href={f.link}>Ver</a>
         </li>
       ))}
     </ul>

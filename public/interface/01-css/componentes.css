@@ -20,18 +20,18 @@ img{max-width:100%;height:auto}
   .cabecalho nav{display:none}
   .cabecalho nav.aberto{display:block;position:absolute;top:100%;left:0;right:0;background:var(--madeira-escura);padding:12px}
   .cabecalho nav.aberto ul{flex-direction:column;align-items:stretch}
-  .cabecalho .menu-botao{display:grid;place-items:center}
+  .cabecalho .menu-botao{display:inline-flex;min-width:96px}
 }
 .placa{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 16px;font-size:16px;color:var(--ouro);cursor:pointer;background:url(/interface/03-placas/placa-botao-madeira-160x40.svg) center/100% 100% no-repeat;border:0;box-shadow:none}
 .placa:hover{color:var(--pergaminho)}
 .placa:focus-visible,.selo:focus-visible,.local:focus-visible{filter:drop-shadow(0 0 8px var(--brasa))}
 .placa[aria-pressed="true"],.placa[aria-current="page"]{color:var(--pergaminho)}
-.placa-titulo{display:flex;align-items:center;justify-content:center;width:fit-content;min-width:min(480px,100%);max-width:100%;height:96px;margin:28px auto 24px;padding:0 76px;font-size:clamp(1.6rem,1rem + 1.6vw,2.6rem);color:var(--ouro);text-shadow:0 1px 0 #000;white-space:nowrap;background:url(/interface/03-placas/placa-titulo-madeira-480x96.svg) center/100% 100% no-repeat;border:0}
+.placa-titulo{display:flex;align-items:center;justify-content:center;width:fit-content;min-width:min(480px,100%);max-width:100%;height:auto;min-height:96px;margin:28px auto 24px;padding:18px 76px;font-size:clamp(1.6rem,1rem + 1.6vw,2.6rem);color:var(--ouro);text-shadow:0 1px 0 #000;text-align:center;line-height:1.05;background:url(/interface/03-placas/placa-titulo-madeira-480x96.svg) center/100% 100% no-repeat;border:0}
 .placa-titulo--verde{background-image:url(/interface/03-placas/placa-titulo-verde-480x96.svg)}
 .placa-titulo--natal{position:relative;background-image:url(/interface/03-placas/placa-titulo-natal-480x96.svg)}
 .placa-titulo--natal::before{content:"";position:absolute;left:-6%;right:-6%;top:-26%;height:60%;background:url(/interface/03-placas/grinalda-natal.png) center/contain no-repeat}
 @media (max-width:699px){
-  .placa-titulo{min-width:min(300px,86vw);height:64px;padding:0 34px;font-size:clamp(1.25rem,5.4vw,1.7rem);background-image:url(/interface/03-placas/placa-titulo-madeira-estreita-mobile-300x64.svg),linear-gradient(180deg,#3b2a1d,#24180f)}
+  .placa-titulo{min-width:min(300px,86vw);min-height:64px;height:auto;padding:12px 28px;font-size:clamp(1.25rem,5.4vw,1.7rem);background-image:url(/interface/03-placas/placa-titulo-madeira-estreita-mobile-300x64.svg)}
   .placa-titulo--verde{background-image:url(/interface/03-placas/placa-titulo-verde-estreita-mobile-300x64.svg),linear-gradient(180deg,var(--floresta),#062413)}
 }
 .selo{width:var(--selo);height:var(--selo);display:inline-grid;place-items:center;border:0;padding:6px;cursor:pointer;color:var(--pergaminho);font:14px/1.1 var(--fonte-titulo);text-align:center;background:url(/interface/05-selos/selo-lacre.png) center/contain no-repeat;border-radius:0;filter:drop-shadow(0 3px 6px rgb(0 0 0 / .55))}
@@ -49,9 +49,9 @@ img{max-width:100%;height:auto}
 .pergaminho-historia h2{font-size:1.3rem;color:var(--vinho);margin:0 0 6px}
 .agenda{position:relative;color:var(--carvao);padding:56px 90px;background:var(--pergaminho) url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px;border:0;display:grid;grid-template-columns:minmax(220px,1fr) 1.4fr;gap:28px;align-items:center}
 .agenda ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.agenda li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:10px 14px;border:0;background:rgb(245 232 199 / .55)}
+.agenda li{display:block;padding:10px 14px;border:0;background:rgb(245 232 199 / .55)}
 .agenda time{font:600 .85rem var(--fonte-texto);color:var(--carvao);background:var(--ouro);border-radius:3px;padding:1px 8px}
-@media (max-width:699px){.agenda{grid-template-columns:1fr;padding:48px 20px}}
+@media (max-width:899px){.agenda{grid-template-columns:1fr;padding:32px 20px}}
 .acordeao details{margin:0 0 12px;background:var(--pergaminho) url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px;color:var(--carvao);border:0}
 .acordeao summary{list-style:none;display:flex;align-items:center;gap:14px;padding:8px 14px;cursor:pointer;font:1.2rem var(--fonte-titulo);color:var(--vinho)}
 .acordeao summary::-webkit-details-marker{display:none}
@@ -94,7 +94,7 @@ img{max-width:100%;height:auto}
 .mapa-pergaminho{position:relative;width:min(100%,calc((100svh - var(--cabecalho-alt))*1600/860));height:min(100%,calc(100vw*860/1600));aspect-ratio:1600/860;margin:0 auto}
 @media (max-width:899px),(orientation:portrait){
   .inicio .mapa-palco,.mapa-palco{display:block;height:auto;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:12px 0}
-  .inicio .mapa-pergaminho,.mapa-pergaminho{width:max-content;height:calc(100svh - var(--cabecalho-alt) - 12px);aspect-ratio:1600/860;margin:0}
+  .inicio .mapa-pergaminho,.mapa-pergaminho{width:max-content;height:min(56svh,calc(100svh - var(--cabecalho-alt) - 250px));aspect-ratio:1600/860;margin:0 14vw}
   .dica-deslizar,.lista-locais{display:grid}
   .lista-locais{grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:0 16px;margin:16px 0}
   .lista-locais .placa{width:100%}

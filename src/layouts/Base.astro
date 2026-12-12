@@ -16,10 +16,10 @@ const caminho = Astro.url.pathname;
     <link rel="stylesheet" href="/interface/01-css/mapa.css" />
   </head>
   <body class={corpo}>
-    <a class="saltar" href="#lista-locais">Saltar para a lista de locais</a>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header class="cabecalho">
       <a class="marca" href="/">Fernanda Soares</a>
-      <button class="menu-botao selo selo--pequeno" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <button class="menu-botao placa" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       <nav id="menu" aria-label="Páginas">
         <ul>
           <li><a class="placa" href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a></li>

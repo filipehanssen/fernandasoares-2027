@@ -7,7 +7,7 @@ const fornada = lerFornadas().find((f) => f.slug === slug);
 if (!fornada) return new Response(null, { status: 404, statusText: "Não encontrada" });
 ---
 <Base titulo={`${fornada.titulo} — Fernanda Soares`}>
-  <article class="pagina">
+  <article id="conteudo" class="pagina">
     <p><a href="/fornadas/">Fornadas</a></p>
     <h1>{fornada.titulo}</h1>
     {fornada.exemplo && <p class="aviso-exemplo">EXEMPLO. Estas peças e preços não são uma venda real.</p>}

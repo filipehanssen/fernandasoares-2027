@@ -1,5 +1,5 @@
 export const LINHA_PRATICA =
-  "Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento. Devolução em 14 dias. O WhatsApp está na página de Contactos.";
+  "Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento. Devolução em 14 dias.";
 
 export const NOME_FEITICEIRO = "";
 
@@ -7,7 +7,7 @@ export const boasVindas = {
   titulo: "Bem-vindo à Aldeia Fantástica",
   fantasia:
     "Boa noite, viajante! Sou o feiticeiro desta aldeia e conheço cada caminho de terra. Toca num local, ou passa-lhe o rato por cima, e eu levo-te até lá para te contar a sua história. Por cada casa que visitares, acende-se uma vela.",
-  pratica: "Os locais também estão na lista por baixo do mapa, para quem navega pelo teclado.",
+  pratica: "No teclado, as setas levam-te de casa em casa.",
   cta: "",
   href: "",
 };

@@ -212,7 +212,11 @@ document.querySelectorAll<HTMLElement>("[data-cena]").forEach((el) => {
 });
 const palco = document.querySelector<HTMLElement>(".mapa-palco");
 if (palco && matchMedia("(max-width: 899px), (orientation: portrait)").matches) {
-  palco.scrollLeft = (palco.scrollWidth - palco.clientWidth) / 2;
+  const foco = document.querySelector<HTMLElement>('[data-cena="placa-natal"]');
+  if (foco) {
+    const meio = foco.offsetLeft + foco.offsetWidth / 2 - palco.clientWidth / 2;
+    palco.scrollLeft = Math.max(0, meio);
+  }
 }
 
 document.addEventListener("keydown", (ev) => {
@@ -233,9 +237,11 @@ balao.addEventListener("click", (ev) => {
 const boas = document.querySelector<HTMLElement>(".boas-vindas");
 if (boas) {
   boas.hidden = false;
-  window.setTimeout(() => {
+  const fechar = () => {
     boas.hidden = true;
-  }, reduzido.matches ? 4000 : 9000);
+  };
+  window.setTimeout(fechar, reduzido.matches ? 4000 : 9000);
+  document.querySelector(".mapa-pergaminho")?.addEventListener("pointerdown", fechar, { once: true });
 }
 colocar();
 requestAnimationFrame(passo);
