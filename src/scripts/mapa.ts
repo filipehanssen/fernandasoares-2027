@@ -194,14 +194,26 @@ function passo(agora: number) {
 document.querySelectorAll<HTMLElement>("[data-cena]").forEach((el) => {
   const id = el.dataset.cena!;
   if (visitadas.has(id)) el.classList.add("visitada");
-  const activar = (ev: Event) => {
-    if (el.tagName === "A") ev.preventDefault();
-    ir(id);
-  };
-  el.addEventListener("mouseenter", activar);
-  el.addEventListener("focus", activar);
-  el.addEventListener("click", activar);
+  let aberto = "";
+  el.addEventListener("mouseenter", () => ir(id));
+  el.addEventListener("focus", () => ir(id));
+  el.addEventListener("click", (ev) => {
+    if (el.tagName !== "A") {
+      ev.preventDefault();
+      ir(id);
+      return;
+    }
+    if (aberto !== id) {
+      ev.preventDefault();
+      aberto = id;
+      ir(id);
+    }
+  });
 });
+const palco = document.querySelector<HTMLElement>(".mapa-palco");
+if (palco && matchMedia("(max-width: 899px), (orientation: portrait)").matches) {
+  palco.scrollLeft = (palco.scrollWidth - palco.clientWidth) / 2;
+}
 
 document.addEventListener("keydown", (ev) => {
   if (ev.key === "Escape") balao.hidden = true;

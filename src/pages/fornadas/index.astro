@@ -4,15 +4,32 @@ import Base from "../../layouts/Base.astro";
 import { lerFornadas, escolherAtiva } from "../../server/fornadas.mjs";
 const fornadas = lerFornadas();
 const ativa = escolherAtiva(fornadas);
+const pecas = ativa?.produtos ?? [];
 ---
 <Base titulo="Fornadas — Fernanda Soares">
   <article class="pagina">
-    <h1>Fornadas</h1>
+    <div class="titulo-com-vinheta">
+      <h1 class="placa-titulo">Fornadas</h1>
+    </div>
     <p>Na casa do forno, cada fornada guarda peças feitas à mão em barro vermelho. Cada uma pode ter pequenas variações.</p>
-    <p class="balao-pratica">Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento. O WhatsApp está na página de Contactos.</p>
-    {ativa ? <p><a href={ativa.link}>{ativa.titulo}</a></p> : <p>Próxima fornada em breve.</p>}
-    <ul>
-      {fornadas.map((f) => <li><a href={f.link}>{f.titulo}</a>{f.exemplo ? " — exemplo" : ""}</li>)}
+    <p>Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento.</p>
+    {!ativa && <p class="nota-exemplo">Próxima fornada em breve.</p>}
+    <ul class="grelha-pecas">
+      {pecas.map((p) => (
+        <li class="cartao">
+          <figure><img src="/mapa/locais/local-fornadas.png" alt="" /></figure>
+          <h3>{p.nome}</h3>
+          <p class="nota-exemplo">{ativa?.exemplo ? "Exemplo. Ainda sem fotografia real." : p.preco}</p>
+          <a class="selo selo--pequeno" href={ativa?.link || "/fornadas/"} aria-label={`Ver ${p.nome}`}>Ver</a>
+        </li>
+      ))}
+      {fornadas.filter((f) => f.slug !== ativa?.slug).map((f) => (
+        <li class="cartao">
+          <h3>{f.titulo}</h3>
+          <p>{f.exemplo ? "Exemplo." : ""}</p>
+          <a class="selo selo--pequeno" href={f.link}>Ver</a>
+        </li>
+      ))}
     </ul>
   </article>
 </Base>

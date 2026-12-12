@@ -3,10 +3,41 @@ import Base from "../layouts/Base.astro";
 ---
 <Base titulo="Contactos — Fernanda Soares">
   <article class="pagina">
-    <h1>Contactos</h1>
-    <p>Dúvidas, orçamentos, peças ou workshops: e-mail, WhatsApp, Instagram, Facebook ou o formulário.</p>
-    <p>O endereço de e-mail e o número de WhatsApp ficam para a Fernanda os confirmar. Nesta primeira versão não há um número inventado.</p>
-    <p><a href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram @fernandasoaresatelier</a></p>
-    <p>O formulário de mensagens fica para quando o endereço de correio estiver confirmado. Até lá, o contacto público desta versão é o Instagram.</p>
+    <h1 class="placa-titulo">Contactos</h1>
+    <div class="duas-colunas">
+      <figure class="painel-ilustracao">
+        <img src="/mapa/locais/local-contactos.png" alt="" />
+      </figure>
+      <form class="carta" id="carta">
+        <p>Dúvidas, orçamentos, peças ou workshops. O e-mail e o WhatsApp ainda não estão publicados nesta versão.</p>
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" required />
+        </div>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" required></textarea>
+        </div>
+        <button class="selo selo--fitas" type="submit">Enviar</button>
+        <p class="nota" hidden>O envio desta carta ainda não está ligado a uma caixa de correio.</p>
+        <div class="redes">
+          <a class="placa" href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="placa" href="#carta">WhatsApp</a>
+          <a class="placa" href="https://x.com/fsoaresceramica" target="_blank" rel="noopener noreferrer">X</a>
+        </div>
+      </form>
+    </div>
   </article>
+  <script>
+    const form = document.querySelector<HTMLFormElement>("#carta");
+    form?.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const nota = form.querySelector(".nota") as HTMLElement;
+      nota.hidden = false;
+    });
+  </script>
 </Base>

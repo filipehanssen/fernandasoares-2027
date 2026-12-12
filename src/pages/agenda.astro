@@ -3,7 +3,25 @@ import Base from "../layouts/Base.astro";
 ---
 <Base titulo="Agenda — Fernanda Soares">
   <article class="pagina">
-    <h1>Agenda</h1>
-    <p>Feiras medievais, feiras de artesanato e eventos temáticos, entre eles o Yule. A lista fechada de datas ainda não está neste repositório.</p>
+    <h1 class="placa-titulo placa-titulo--verde">Agenda</h1>
+    <section class="agenda">
+      <figure class="painel-ilustracao">
+        <img src="/mapa/locais/local-agenda.png" alt="" />
+        <figcaption>Feiras medievais, feiras de artesanato e eventos temáticos, entre eles o Yule.</figcaption>
+      </figure>
+      <div>
+        <p class="nota-exemplo">A lista fechada de datas ainda não está neste repositório. A linha abaixo é um exemplo.</p>
+        <ol>
+          <li>
+            <span class="selo selo--pequeno" aria-hidden="true"></span>
+            <div>
+              <time datetime="2026-12-01">EXEMPLO</time>
+              <strong> Feira de exemplo</strong>
+              <p>Local por confirmar.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
   </article>
 </Base>

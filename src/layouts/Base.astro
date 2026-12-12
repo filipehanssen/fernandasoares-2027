@@ -1,7 +1,7 @@
 ---
-import "../styles/global.css";
-interface Props { titulo: string; descricao?: string; }
-const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca." } = Astro.props;
+interface Props { titulo: string; descricao?: string; corpo?: string; }
+const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
+const caminho = Astro.url.pathname;
 ---
 <!doctype html>
 <html lang="pt-PT">
@@ -11,16 +11,39 @@ const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação par
     <meta name="robots" content="noindex, nofollow" />
     <title>{titulo}</title>
     <meta name="description" content={descricao} />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23C73A24'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/interface/01-css/tokens.css" />
+    <link rel="stylesheet" href="/interface/01-css/componentes.css" />
+    <link rel="stylesheet" href="/interface/01-css/mapa.css" />
   </head>
-  <body>
-    <header class="cabeca">
-      <a href="/" style="text-decoration:none"><h1>Fernanda Soares</h1></a>
-      <nav aria-label="Atalhos">
-        <a href="/admin">Administração</a>
-        <a class="reclamacoes" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+  <body class={corpo}>
+    <a class="saltar" href="#lista-locais">Saltar para a lista de locais</a>
+    <header class="cabecalho">
+      <a class="marca" href="/">Fernanda Soares</a>
+      <button class="menu-botao selo selo--pequeno" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Páginas">
+        <ul>
+          <li><a class="placa" href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a></li>
+          <li><a class="placa" href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a></li>
+          <li><a class="placa" href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier</a></li>
+          <li><a class="placa" href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a></li>
+          <li><a class="placa" href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a></li>
+          <li><a class="placa" href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a></li>
+          <li><a class="placa" href="/natal/" aria-current={caminho.startsWith("/natal") ? "page" : undefined}>Natal</a></li>
+        </ul>
       </nav>
     </header>
     <slot />
+    <footer class="rodape">
+      <p>Cerâmica Fantástica · Fernanda Soares</p>
+      <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+    </footer>
+    <script>
+      const botao = document.querySelector<HTMLButtonElement>(".menu-botao");
+      const menu = document.querySelector("#menu");
+      botao?.addEventListener("click", () => {
+        const aberto = menu?.classList.toggle("aberto");
+        botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+      });
+    </script>
   </body>
 </html>

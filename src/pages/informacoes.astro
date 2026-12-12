@@ -3,8 +3,32 @@ import Base from "../layouts/Base.astro";
 ---
 <Base titulo="Informações — Fernanda Soares">
   <article class="pagina">
-    <h1>Informações</h1>
-    <p>A peça é preparada até 3 dias úteis depois da confirmação do pagamento. O envio é pelos CTT, só para moradas em Portugal. Cada peça vai embalada à parte, com proteção extra.</p>
-    <p>A devolução pode ser pedida no prazo de 14 dias. O Livro de Reclamações eletrónico está no cabeçalho de todas as páginas.</p>
+    <h1 class="placa-titulo placa-titulo--verde">Informações</h1>
+    <div class="duas-colunas">
+      <figure class="painel-ilustracao">
+        <img src="/mapa/locais/local-informacoes.png" alt="" />
+      </figure>
+      <div class="acordeao">
+        <details>
+          <summary>Envios</summary>
+          <div class="conteudo">A peça é preparada até 3 dias úteis depois da confirmação do pagamento. O envio é pelos CTT, só para moradas em Portugal. Cada peça vai embalada à parte, com proteção extra.</div>
+        </details>
+        <details>
+          <summary>Cuidados</summary>
+          <div class="conteudo">As peças são de barro. Lavam-se à mão.</div>
+        </details>
+        <details>
+          <summary>Devoluções</summary>
+          <div class="conteudo">A devolução pode ser pedida no prazo de 14 dias.</div>
+        </details>
+        <details open>
+          <summary>Livro de Reclamações</summary>
+          <div class="conteudo">
+            O Livro de Reclamações eletrónico está visível em todas as páginas.
+            <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+          </div>
+        </details>
+      </div>
+    </div>
   </article>
 </Base>

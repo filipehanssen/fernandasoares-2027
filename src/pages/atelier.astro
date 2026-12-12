@@ -3,8 +3,34 @@ import Base from "../layouts/Base.astro";
 ---
 <Base titulo="Atelier do Barro — Fernanda Soares">
   <article class="pagina">
-    <h1>Atelier do Barro</h1>
-    <p>Aulas presenciais em Castelo Branco, com o material incluído. Há sessão privada e workshops em grupo ou em dupla. O barro ganha forma numa pequena mesa giratória manual, sem roda de oleiro.</p>
-    <p><a href="/contactos/">Escreve-me</a></p>
+    <h1 class="placa-titulo">Atelier do Barro</h1>
+    <div class="duas-colunas">
+      <figure class="painel-ilustracao">
+        <img src="/mapa/locais/local-atelier-do-barro.png" alt="" />
+      </figure>
+      <div class="coluna">
+        <article class="cartao oficina">
+          <div>
+            <h3>Sessão privada</h3>
+            <p>Aulas presenciais em Castelo Branco, com o material incluído. O barro ganha forma numa pequena mesa giratória manual, sem roda de oleiro.</p>
+          </div>
+          <a class="selo selo--pequeno" href="/contactos/">Marcar</a>
+        </article>
+        <article class="cartao oficina">
+          <div>
+            <h3>Workshop em grupo</h3>
+            <p>Workshops em grupo, no atelier. Cada pessoa modela à mão.</p>
+          </div>
+          <a class="selo selo--pequeno" href="/contactos/">Marcar</a>
+        </article>
+        <article class="cartao oficina">
+          <div>
+            <h3>Em dupla</h3>
+            <p>Uma sessão para duas pessoas, com o material incluído.</p>
+          </div>
+          <a class="selo selo--pequeno" href="/contactos/">Marcar</a>
+        </article>
+      </div>
+    </div>
   </article>
 </Base>
