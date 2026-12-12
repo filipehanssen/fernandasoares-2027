@@ -1,0 +1,25 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base titulo="Entrar — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <h1>Área do cliente</h1>
+    <p class="coluna-texto">A conta da loja, para veres as tuas encomendas.</p>
+    <form class="carta" id="entrar">
+      <label for="username">Nome de utilizador ou e-mail</label>
+      <input id="username" name="username" autocomplete="username" required maxlength="200" />
+      <label for="password">Palavra-passe</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required />
+      <label class="lembrar"><input name="rememberme" type="checkbox" value="forever" /> Manter sessão</label>
+      <button class="botao-placa" type="submit">Entrar</button>
+      <p><a class="sublinhado" href="/contactos/">Esqueceu-se da palavra-passe?</a></p>
+      <p class="nota-exemplo">EXEMPLO. Nesta aldeia a sessão da loja não está ligada. A conta de administração continua em /admin.</p>
+    </form>
+  </article>
+  <script>
+    document.querySelector("#entrar")?.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      location.href = "/conta/";
+    });
+  </script>
+</Base>

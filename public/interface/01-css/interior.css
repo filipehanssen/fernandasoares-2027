@@ -41,6 +41,20 @@
 .peca::before,.oferta::before{content:"";position:absolute;inset:6px;border:1.25px solid #4a4338;outline:1.25px solid #4a4338;outline-offset:-5px;pointer-events:none}
 .peca .moldura{display:none}
 .pecas.portfolio{gap:18px;margin-top:8px}
+.pecas.anuncio{grid-template-columns:1fr}
+.anuncio-peca h2{margin:.2rem 0 0;color:var(--verde);font-size:1.35rem}
+.anuncio-peca .preco{margin:0;font-family:var(--fonte-titulo);color:var(--vinho)}
+.anuncio-peca .curta{margin:0 0 4px;color:var(--carvao)}
+.anuncio-peca .botao-placa{margin-top:4px}
+.pergaminho-peca{border:0;padding:0;background:transparent;max-width:min(520px,94vw)}
+.pergaminho-peca::backdrop{background:rgb(10 14 12 / .55)}
+.pergaminho-miolo{padding:28px 36px 32px;color:var(--carvao);background:url("/img/interior/Comuns/09-pergaminho-meio-desktop@2x.webp") center / 100% 100% no-repeat;text-align:left}
+.pergaminho-miolo h2{margin:0 0 8px;color:var(--verde);font-family:var(--fonte-titulo)}
+.pergaminho-miolo h3{margin:.8rem 0 .2rem;font-family:var(--fonte-titulo);font-size:1rem}
+.pergaminho-miolo ul{margin:0;padding-left:1.1rem}
+@media (min-width:768px){
+  .pecas.anuncio{grid-template-columns:repeat(2,1fr)}
+}
 .peca .moldura{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);pointer-events:none}
 .peca .moldura path,.peca .moldura rect{fill:none;stroke:#4a4338;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
 .peca .foto{width:min(240px,70%);height:auto;margin-bottom:-18px;position:relative;z-index:1}
@@ -54,6 +68,12 @@
 .oferta img{width:min(140px,40vw);height:auto}
 .carta{position:relative;width:min(340px,100%);margin:0 auto;padding:36px 28px 72px;background:image-set(url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat;text-align:left;color:var(--carvao)}
 .carta label{display:block;margin:10px 0 2px;font-family:var(--fonte-titulo)}
+.carta fieldset{border:0;margin:12px 0;padding:0}
+.carta legend{font-family:var(--fonte-titulo);color:var(--verde)}
+.carta table{width:100%;border-collapse:collapse;font-size:.95rem}
+.carta th,.carta td{text-align:left;padding:6px 4px;vertical-align:top}
+.conta-nav{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;margin:8px 0 16px}
+.conta-nav a{color:var(--carvao);font-family:var(--fonte-titulo)}
 .carta input,.carta textarea{width:100%;border:0;background:image-set(url("/img/interior/Contactos/17-linha-campo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-linha-campo-telemovel@2x.png") type("image/png")) left bottom / 100% 12px no-repeat;color:var(--carvao);font:1.05rem var(--fonte-texto);padding:6px 2px 10px}
 .carta textarea{min-height:90px;resize:vertical}
 .pena{position:absolute;right:8px;bottom:8px;width:72px;height:auto;pointer-events:none}

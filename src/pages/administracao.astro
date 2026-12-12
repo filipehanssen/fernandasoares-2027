@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+const catalogo = [
+  ["Workshop em Grupo – Enfeites Pendurantes", "", "90,00 €"],
+  ["Workshop em Grupo – Taças Pequenas", "", "90,00 €"],
+  ["Workshop em Dupla – Taça Cobrinhas", "", "90,00 €"],
+  ["Workshop em Grupo – Cupcakes", "", "90,00 €"],
+  ["Sessão Privada – 4h", "", "70,00 €"],
+];
+---
+<Base titulo="Administração da Fornada — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <h1>Loja importada</h1>
+    <p class="coluna-texto">O que entra nesta fornada. Isto é o catálogo público de fernandasoares.pt neste momento: cinco produtos de atelier. Nenhum tem SKU preenchido, e as peças de cerâmica não estão à venda nessa lista. Marca-se aqui o que vai ao forno e a quantidade dessa queima. A loja em si continua no WordPress. O stock e a reserva de 24 horas desta aldeia continuam em /admin.</p>
+    <form class="carta" id="lote">
+      <table>
+        <thead><tr><th>Produto</th><th>SKU</th><th>Preço</th><th>No forno</th><th>Quantidade</th></tr></thead>
+        <tbody>
+          {catalogo.map(([nome, sku, preco]) => (
+            <tr>
+              <td>{nome}</td>
+              <td>{sku || "—"}</td>
+              <td>{preco}</td>
+              <td><input type="checkbox" aria-label={`No forno: ${nome}`} /></td>
+              <td><input type="number" min="0" value="0" aria-label={`Quantidade: ${nome}`} /></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <button class="botao-placa" type="submit">Guardar a fornada</button>
+      <a class="botao-placa" href="/natal/">Ver o forno</a>
+      <p class="nota" hidden>EXEMPLO. A escolha ficou neste ecrã.</p>
+    </form>
+  </article>
+  <script>
+    document.querySelector("#lote")?.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const nota = document.querySelector("#lote .nota") as HTMLElement;
+      nota.hidden = false;
+    });
+  </script>
+</Base>

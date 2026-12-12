@@ -3,7 +3,7 @@ interface Props { titulo: string; descricao?: string; corpo?: string; }
 const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
 const caminho = Astro.url.pathname;
 const inicio = caminho === "/";
-const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal"].some((p) => caminho.startsWith(p));
+const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal", "/entrar", "/conta", "/pagamento", "/administracao"].some((p) => caminho.startsWith(p));
 const folha = interior && !caminho.startsWith("/contactos");
 const locais = [
   { id: "fornadas", href: "/fornadas/", nome: "Fornadas" },
@@ -49,7 +49,7 @@ function atual(href: string) {
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 10.5h11l-.9 8.1a1.3 1.3 0 0 1-1.3 1.1H8.7a1.3 1.3 0 0 1-1.3-1.1z"/><path d="M8.2 10.5c.2-2.8 1.7-4.6 3.8-4.6s3.6 1.8 3.8 4.6"/><path d="M8.6 13.4h6.8M8.4 16.2h7.2"/></svg>
             <span class="cesto-n" hidden>0</span>
           </button>
-          <a class="entrar-btn" href="/contactos/" aria-label="Entrar">
+          <a class="entrar-btn" href="/entrar/" aria-label="Entrar">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="2.4"/><path d="M6.2 19c.8-3 2.8-4.4 5.8-4.4s5 1.4 5.8 4.4"/></svg>
           </a>
           <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-site" aria-label="Abrir o menu">
@@ -70,7 +70,11 @@ function atual(href: string) {
           <p>Cada fornada tem um conjunto de peças à venda. É só escolher, adicionar ao cesto de compras e finalizar a compra.</p>
           <button type="button" class="sobre-fechar">Fechar</button>
         </dialog>
-        <p class="cesto-vazio" id="cesto" hidden>O cesto está vazio.</p>
+        <div class="cesto-painel" id="cesto" hidden>
+          <p class="cesto-vazio">O cesto está vazio.</p>
+          <ul class="cesto-linhas"></ul>
+          <a class="sobre-btn" href="/pagamento/">Efetuar pagamento</a>
+        </div>
       </header>
     {folha ? (
       <div class="folha-aberta">
@@ -118,10 +122,32 @@ function atual(href: string) {
       });
       const cestoBtn = document.querySelector<HTMLButtonElement>("#abrir-cesto");
       const cesto = document.querySelector<HTMLElement>("#cesto");
+      const pintarCesto = () => {
+        const lista = JSON.parse(sessionStorage.getItem("aldeia-cesto") || "[]") as { nome: string; preco: string }[];
+        const vazio = cesto?.querySelector(".cesto-vazio") as HTMLElement | null;
+        const linhas = cesto?.querySelector(".cesto-linhas");
+        if (vazio) vazio.hidden = lista.length > 0;
+        if (linhas) {
+          linhas.replaceChildren();
+          for (const item of lista) {
+            const li = document.createElement("li");
+            li.textContent = `${item.nome} — ${item.preco}`;
+            linhas.append(li);
+          }
+        }
+        const badge = document.querySelector(".cesto-n");
+        if (badge) {
+          badge.textContent = String(lista.length);
+          badge.toggleAttribute("hidden", lista.length === 0);
+        }
+      };
+      pintarCesto();
+      window.addEventListener("aldeia-cesto", pintarCesto);
       cestoBtn?.addEventListener("click", () => {
         const abrir = cestoBtn.getAttribute("aria-expanded") !== "true";
         cestoBtn.setAttribute("aria-expanded", abrir ? "true" : "false");
         if (cesto) cesto.hidden = !abrir;
+        pintarCesto();
       });
       const sobre = document.querySelector<HTMLDialogElement>("#sobre-fornada");
       document.querySelector("#abrir-sobre")?.addEventListener("click", () => sobre?.showModal());

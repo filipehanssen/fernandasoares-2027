@@ -37,10 +37,13 @@
   color:#fff6df;font-family:"Cinzel","Palatino Linotype",Palatino,serif;font-size:.82rem;font-weight:500;letter-spacing:.08em;
   line-height:1.3;text-align:center;text-transform:uppercase;cursor:pointer;
 }
-.barra-fornada .cesto-vazio{
-  position:absolute;top:calc(100% + .35rem);right:.7rem;margin:0;padding:.7rem .9rem;border-radius:.7rem;
-  background:rgba(10,14,12,.97);color:#f6efe2;border:1px solid rgba(240,212,138,.55);font-family:Petrona,Palatino,serif;
+.barra-fornada .cesto-painel{
+  position:absolute;top:calc(100% + .35rem);right:.7rem;z-index:202;width:min(18rem,80vw);padding:.8rem .9rem;
+  background:rgba(10,14,12,.97);color:#f6efe2;border:1px solid rgba(240,212,138,.55);border-radius:.7rem;
+  font-family:Petrona,Palatino,serif;
 }
+.barra-fornada .cesto-linhas{list-style:none;margin:.4rem 0;padding:0}
+.barra-fornada .cesto-vazio{margin:0}
 .barra-fornada .sobre-fornada{border:1px solid rgba(240,212,138,.45);border-radius:1rem;background:#12211b;color:#efe6d4;max-width:28rem;font-family:Petrona,Palatino,serif}
 .barra-fornada .sobre-fechar{margin-top:.7rem;background:none;border:0;color:#f3d48a;font-family:"Cinzel",Palatino,serif;cursor:pointer}
 @media (max-width:899px){

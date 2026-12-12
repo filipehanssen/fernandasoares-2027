@@ -1,0 +1,89 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base titulo="Pagamento — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <h1>Finalizar compra</h1>
+    <p class="nota-exemplo">Modo de teste. O PayPal está em sandbox e não faz cobrança. Nesta aldeia a encomenda fica só neste ecrã.</p>
+    <form class="carta checkout" id="checkout">
+      <h2>Faturação</h2>
+      <label for="billing_first_name">Nome</label>
+      <input id="billing_first_name" name="billing_first_name" autocomplete="given-name" required />
+      <label for="billing_last_name">Apelido</label>
+      <input id="billing_last_name" name="billing_last_name" autocomplete="family-name" required />
+      <label for="billing_country">País / Região</label>
+      <select id="billing_country" name="billing_country"><option>Portugal</option></select>
+      <label for="billing_address_1">Morada</label>
+      <input id="billing_address_1" name="billing_address_1" autocomplete="address-line1" required />
+      <label for="billing_address_2">Apartamento, andar, etc. (opcional)</label>
+      <input id="billing_address_2" name="billing_address_2" autocomplete="address-line2" />
+      <label for="billing_postcode">Código postal</label>
+      <input id="billing_postcode" name="billing_postcode" autocomplete="postal-code" inputmode="numeric" required placeholder="0000-000" />
+      <label for="billing_city">Localidade</label>
+      <input id="billing_city" name="billing_city" autocomplete="address-level2" required />
+      <label for="billing_phone">Telefone (opcional)</label>
+      <input id="billing_phone" name="billing_phone" autocomplete="tel" type="tel" />
+      <label for="billing_email">E-mail</label>
+      <input id="billing_email" name="billing_email" autocomplete="email" type="email" required />
+      <label for="billing_nif">NIF (opcional)</label>
+      <input id="billing_nif" name="billing_nif" inputmode="numeric" maxlength="9" autocomplete="off" />
+      <label class="lembrar"><input type="checkbox" name="ship_different" /> Enviar para uma morada diferente?</label>
+      <fieldset class="envio-outro" hidden>
+        <legend>Morada de envio</legend>
+        <label for="shipping_first_name">Nome</label>
+        <input id="shipping_first_name" name="shipping_first_name" autocomplete="shipping given-name" />
+        <label for="shipping_last_name">Apelido</label>
+        <input id="shipping_last_name" name="shipping_last_name" autocomplete="shipping family-name" />
+        <label for="shipping_address_1">Morada</label>
+        <input id="shipping_address_1" name="shipping_address_1" autocomplete="shipping address-line1" />
+        <label for="shipping_postcode">Código postal</label>
+        <input id="shipping_postcode" name="shipping_postcode" autocomplete="shipping postal-code" />
+        <label for="shipping_city">Localidade</label>
+        <input id="shipping_city" name="shipping_city" autocomplete="shipping address-level2" />
+      </fieldset>
+      <fieldset>
+        <legend>Envio</legend>
+        <label><input type="radio" name="shipping_method" value="continente" checked /> CTT — Portugal Continental<br /><small>3 a 5 dias úteis · até 200 g · 6,00 €</small></label>
+        <label><input type="radio" name="shipping_method" value="ilhas" /> CTT — Portugal Ilhas<br /><small>3 a 5 dias úteis · até 200 g · 9,00 €</small></label>
+        <label><input type="radio" name="shipping_method" value="atelier" /> Levantamento no Atelier em Castelo Branco<br /><small>Sem custo de envio · 0,00 €</small></label>
+      </fieldset>
+      <fieldset>
+        <legend>Pagamento</legend>
+        <label><input type="radio" name="payment_method" value="paypal" required checked /> PayPal<br /><small>Visa, Mastercard e American Express.</small></label>
+        <label><input type="radio" name="payment_method" value="bacs" /> Transferência bancária<br /><small>IBAN PT50 0000 0000 0000 0000 0000 0</small></label>
+      </fieldset>
+      <label for="customer_note">Notas da encomenda (opcional)</label>
+      <textarea id="customer_note" name="customer_note" rows="3"></textarea>
+      <h2>A tua encomenda</h2>
+      <ul class="cesto-resumo" id="resumo"></ul>
+      <button class="botao-placa" type="submit">Encomendar</button>
+      <p class="nota" hidden>EXEMPLO. A encomenda ficou neste ecrã. O PayPal e a transferência não estão ligados.</p>
+    </form>
+  </article>
+  <script>
+    const form = document.querySelector<HTMLFormElement>("#checkout");
+    const resumo = document.querySelector("#resumo");
+    const lista = JSON.parse(sessionStorage.getItem("aldeia-cesto") || "[]") as { nome: string; preco: string }[];
+    if (resumo) {
+      if (!lista.length) {
+        const li = document.createElement("li");
+        li.textContent = "O cesto está vazio.";
+        resumo.append(li);
+      }
+      for (const item of lista) {
+        const li = document.createElement("li");
+        li.textContent = `${item.nome} — ${item.preco}`;
+        resumo.append(li);
+      }
+    }
+    form?.querySelector<HTMLInputElement>("[name=ship_different]")?.addEventListener("change", (ev) => {
+      const box = form.querySelector(".envio-outro") as HTMLElement;
+      box.hidden = !(ev.target as HTMLInputElement).checked;
+    });
+    form?.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const nota = form.querySelector(".nota") as HTMLElement;
+      nota.hidden = false;
+    });
+  </script>
+</Base>

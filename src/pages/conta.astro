@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+const secoes = [
+  ["painel", "Painel"],
+  ["encomendas", "Encomendas"],
+  ["enderecos", "Endereços"],
+  ["detalhes", "Detalhes da conta"],
+  ["sair", "Sair"],
+];
+---
+<Base titulo="A minha conta — Fernanda Soares">
+  <article id="conteudo" class="miolo">
+    <h1>A minha conta</h1>
+    <p class="coluna-texto">Olá. Esta é a área do cliente, no mesmo recorte da loja de fornada.</p>
+    <nav class="conta-nav" aria-label="Conta">
+      {secoes.map(([id, nome]) => <a href={`#${id}`}>{nome}</a>)}
+    </nav>
+    <section id="painel">
+      <h2>Painel</h2>
+      <p>Ainda não há encomendas guardadas nesta aldeia.</p>
+    </section>
+    <section id="encomendas">
+      <h2>Encomendas</h2>
+      <p>Quando a compra ficar ligada, as encomendas aparecem aqui.</p>
+    </section>
+    <section id="enderecos">
+      <h2>Endereços</h2>
+      <p>A morada de faturação e de envio preenche-se em Finalizar compra.</p>
+    </section>
+    <section id="detalhes">
+      <h2>Detalhes da conta</h2>
+      <p>Nome e e-mail ficam na página Entrar. A palavra-passe não se grava neste sítio.</p>
+    </section>
+    <p id="sair"><a class="botao-placa" href="/">Sair</a></p>
+  </article>
+</Base>
