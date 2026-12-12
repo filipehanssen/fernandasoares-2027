@@ -24,7 +24,7 @@ img{max-width:100%;height:auto}
 }
 .placa{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 16px;font-size:16px;color:var(--ouro);cursor:pointer;background:url(/interface/03-placas/placa-botao-madeira-160x40.svg) center/100% 100% no-repeat;border:0;box-shadow:none}
 .placa:hover{color:var(--pergaminho)}
-.placa:focus-visible,.selo:focus-visible,.botao-fornada:focus-visible,.local:focus-visible{filter:drop-shadow(0 0 8px var(--brasa))}
+.placa:focus-visible,.selo:focus-visible,.local:focus-visible{filter:drop-shadow(0 0 8px var(--brasa))}
 .placa[aria-pressed="true"],.placa[aria-current="page"]{color:var(--pergaminho)}
 .placa-titulo{display:flex;align-items:center;justify-content:center;width:fit-content;min-width:min(480px,100%);max-width:100%;height:96px;margin:28px auto 24px;padding:0 76px;font-size:clamp(1.6rem,1rem + 1.6vw,2.6rem);color:var(--ouro);text-shadow:0 1px 0 #000;white-space:nowrap;background:url(/interface/03-placas/placa-titulo-madeira-480x96.svg) center/100% 100% no-repeat;border:0}
 .placa-titulo--verde{background-image:url(/interface/03-placas/placa-titulo-verde-480x96.svg)}
@@ -37,8 +37,6 @@ img{max-width:100%;height:auto}
 .selo{width:var(--selo);height:var(--selo);display:inline-grid;place-items:center;border:0;padding:6px;cursor:pointer;color:var(--pergaminho);font:14px/1.1 var(--fonte-titulo);text-align:center;background:url(/interface/05-selos/selo-lacre.png) center/contain no-repeat;border-radius:0;filter:drop-shadow(0 3px 6px rgb(0 0 0 / .55))}
 .selo--pequeno{--selo:var(--selo-pequeno);font-size:10px}
 .selo--fitas{width:120px;height:189px;align-content:start;padding-top:40px}
-.botao-fornada{display:block;width:210px;margin:14px auto 0;padding:0;border:0;background:none;line-height:0}
-.botao-fornada img{width:100%;height:auto;display:block}
 .cartao{position:relative;color:var(--carvao);padding:22px;background:var(--pergaminho) url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px;border:0;box-shadow:var(--sombra-cartao)}
 .cartao h3{margin:.2em 0;color:var(--vinho);font-size:1.3rem}
 .cartao figure{margin:0;aspect-ratio:4/3;display:grid;place-items:center;background:url(/interface/08-ilustracoes/peca-em-falta-forno.png) center/55% no-repeat,var(--pergaminho-sombra)}
@@ -89,19 +87,17 @@ img{max-width:100%;height:auto}
   .miniaturas{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:699px){.natal-colunas .painel-ilustracao,.duas-colunas .painel-ilustracao{max-width:260px;margin:0 auto}}
-.inicio .mapa-palco{display:grid;grid-template-columns:1fr 300px;gap:20px;padding:0 var(--margem);align-items:start}
-.historia-inicio{align-self:start;margin-top:var(--margem);z-index:5}
+.inicio .mapa-palco{display:flex;align-items:center;justify-content:center;padding:0}
 .dica-deslizar{display:none;margin:4px 16px;text-align:center;font-style:italic}
 .lista-locais{display:none}
 .mapa-palco{position:relative;height:calc(100svh - var(--cabecalho-alt));overflow:hidden}
-.mapa-pergaminho{position:relative;height:min(calc(100svh - var(--cabecalho-alt) - 2*var(--margem)),calc((100vw - 2*var(--margem) - 320px)*860/1600));aspect-ratio:1600/860;margin:0 auto}
+.mapa-pergaminho{position:relative;width:min(100%,calc((100svh - var(--cabecalho-alt))*1600/860));height:min(100%,calc(100vw*860/1600));aspect-ratio:1600/860;margin:0 auto}
 @media (max-width:899px),(orientation:portrait){
   .inicio .mapa-palco,.mapa-palco{display:block;height:auto;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:12px 0}
-  .inicio .mapa-pergaminho,.mapa-pergaminho{height:min(62svh,520px);width:max-content;aspect-ratio:1600/860;margin:0 16px}
+  .inicio .mapa-pergaminho,.mapa-pergaminho{width:max-content;height:calc(100svh - var(--cabecalho-alt) - 12px);aspect-ratio:1600/860;margin:0}
   .dica-deslizar,.lista-locais{display:grid}
   .lista-locais{grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:0 16px;margin:16px 0}
   .lista-locais .placa{width:100%}
-  .historia-inicio{margin:8px 16px 24px;max-width:none}
   .inicio .vela-mesa,.inicio .lanterna{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
