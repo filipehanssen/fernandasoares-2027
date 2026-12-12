@@ -128,6 +128,27 @@ function rota(ate: Ponto) {
   return ids.reverse().map((i) => pontos[i]);
 }
 
+let ancoraEl: HTMLElement | null = null;
+
+function colocarBalao() {
+  const mapa = balao.offsetParent as HTMLElement | null;
+  const ancora = ancoraEl;
+  if (!mapa || !ancora) return;
+  const mr = mapa.getBoundingClientRect();
+  const ar = ancora.getBoundingClientRect();
+  const cx = ar.left + ar.width / 2 - mr.left;
+  const acima = ar.top - mr.top > mr.height * 0.32;
+  const y = acima ? ar.top - mr.top : ar.bottom - mr.top;
+  balao.style.left = (cx / mr.width) * 100 + "%";
+  balao.style.top = (y / mr.height) * 100 + "%";
+  balao.style.transform = acima ? "translate(-50%, calc(-100% - 10px))" : "translate(-50%, 10px)";
+  const br = balao.getBoundingClientRect();
+  let dx = 0;
+  if (br.left < mr.left + 8) dx = mr.left + 8 - br.left;
+  else if (br.right > mr.right - 8) dx = mr.right - 8 - br.right;
+  if (dx) balao.style.left = ((cx + dx) / mr.width) * 100 + "%";
+}
+
 function mostrar(id: string) {
   const b = dados.baloes[id];
   const frase = dados.frases[id];
@@ -142,8 +163,12 @@ function mostrar(id: string) {
     balao.hidden = true;
     return;
   }
-  balao.style.left = (px / W) * 100 + "%";
-  balao.style.top = Math.max(4, (py / H) * 100 - 18) + "%";
+  if (!ancoraEl || ancoraEl.dataset.cena !== id) {
+    ancoraEl =
+      document.querySelector<HTMLElement>(`.placa-local[data-cena="${id}"]`) ||
+      document.querySelector<HTMLElement>(`.local[data-cena="${id}"]`);
+  }
+  colocarBalao();
   if (dados.baloes[id]) {
     visitadas.add(id);
     localStorage.setItem("velas", JSON.stringify([...visitadas]));
@@ -151,9 +176,10 @@ function mostrar(id: string) {
   }
 }
 
-function ir(id: string) {
+function ir(id: string, el?: HTMLElement) {
   const alvo = alvos[id];
   if (!alvo) return;
+  if (el) ancoraEl = el;
   destino = id;
   if (reduzido.matches) {
     px = alvo[0];
@@ -195,18 +221,18 @@ document.querySelectorAll<HTMLElement>("[data-cena]").forEach((el) => {
   const id = el.dataset.cena!;
   if (visitadas.has(id)) el.classList.add("visitada");
   let aberto = "";
-  el.addEventListener("mouseenter", () => ir(id));
-  el.addEventListener("focus", () => ir(id));
+  el.addEventListener("mouseenter", () => ir(id, el));
+  el.addEventListener("focus", () => ir(id, el));
   el.addEventListener("click", (ev) => {
     if (el.tagName !== "A") {
       ev.preventDefault();
-      ir(id);
+      ir(id, el);
       return;
     }
     if (aberto !== id) {
       ev.preventDefault();
       aberto = id;
-      ir(id);
+      ir(id, el);
     }
   });
 });
