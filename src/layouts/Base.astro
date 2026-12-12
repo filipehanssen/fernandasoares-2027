@@ -39,32 +39,7 @@ function atual(href: string) {
   </head>
   <body class:list={[corpo, interior && "interior", folha && "folha"]}>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
-    {interior ? (
-      <header class="cabecalho">
-        <a class="placa-topo" href="/" aria-label="Voltar ao mapa">
-          <picture>
-            <source media="(min-width: 768px)" srcset="/img/interior/Comuns/01-placa-topo-desktop@2x.webp" type="image/webp" />
-            <source media="(min-width: 768px)" srcset="/img/interior/Comuns/01-placa-topo-desktop@2x.png" type="image/png" />
-            <source srcset="/img/interior/Comuns/01-placa-topo-telemovel@2x.webp" type="image/webp" />
-            <img src="/img/interior/Comuns/01-placa-topo-telemovel@2x.png" alt="" width="360" />
-          </picture>
-        </a>
-        <button class="botao-menu" type="button" aria-expanded="false" aria-controls="painel-menu">Menu</button>
-        <nav class="nav-icones" aria-label="Páginas">
-          {locais.map((l) => (
-            <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>{l.nome}</a>
-          ))}
-        </nav>
-        <div id="painel-menu" class="painel-menu" hidden>
-          <ul class="painel-grelha">
-            {locais.map((l) => (
-              <li><a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>{l.nome}</a></li>
-            ))}
-          </ul>
-        </div>
-      </header>
-    ) : (
-      <header class="barra-fornada">
+    <header class="barra-fornada">
         <a class="brand" href="/">
           <img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Borboleta, marca de Fernanda Soares" width="192" height="192" />
           <span class="brand-name">FERNANDA SOARES<small>Cerâmica Fantástica</small></span>
@@ -83,13 +58,13 @@ function atual(href: string) {
         </div>
         <nav class="menu-panel" id="menu-site" hidden aria-label="O site">
           <button class="sobre-btn" type="button" id="abrir-sobre">O que é a fornada?</button>
-          <a href="/" aria-current="page">Início</a>
-          <a href="/fornadas/">Fornadas</a>
-          <a href="/portfolio/">Portfólio</a>
-          <a href="/agenda/">Agenda</a>
-          <a href="/atelier/">Atelier do Barro</a>
-          <a href="/contactos/">Contactos</a>
-          <a href="/informacoes/">Informações</a>
+          <a href="/" aria-current={caminho === "/" ? "page" : undefined}>Início</a>
+          <a href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a>
+          <a href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a>
+          <a href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a>
+          <a href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier do Barro</a>
+          <a href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a>
+          <a href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a>
         </nav>
         <dialog class="sobre-fornada" id="sobre-fornada">
           <p>Cada fornada tem um conjunto de peças à venda. É só escolher, adicionar ao cesto de compras e finalizar a compra.</p>
@@ -97,7 +72,6 @@ function atual(href: string) {
         </dialog>
         <p class="cesto-vazio" id="cesto" hidden>O cesto está vazio.</p>
       </header>
-    )}
     {folha ? (
       <div class="folha-aberta">
         <img class="folha-ponta" src="/img/interior/Comuns/09-pergaminho-topo-desktop@2x.webp" alt="" width="900" />
