@@ -42,10 +42,12 @@
 .peca .moldura{display:none}
 .pecas.portfolio{gap:18px;margin-top:8px}
 .pecas.anuncio{grid-template-columns:1fr}
+.anuncio-peca{gap:10px;padding:28px 22px 24px}
+.anuncio-peca .foto{width:min(180px,68%);aspect-ratio:1;object-fit:cover;margin:0;border-radius:.7rem;border:1px solid #8b6244;box-shadow:0 0 0 4px rgb(245 232 199 / .45),0 0 0 5px #c4a15a;background:#1a140f}
 .anuncio-peca h2{margin:.2rem 0 0;color:var(--verde);font-size:1.35rem}
 .anuncio-peca .preco{margin:0;font-family:var(--fonte-titulo);color:var(--vinho)}
 .anuncio-peca .curta{margin:0 0 4px;color:var(--carvao)}
-.anuncio-peca .botao-placa{margin-top:4px}
+.anuncio-peca .botao-placa{width:min(200px,100%);margin-top:4px}
 .pergaminho-peca{border:0;padding:0;background:transparent;max-width:min(520px,94vw)}
 .pergaminho-peca::backdrop{background:rgb(10 14 12 / .55)}
 .pergaminho-miolo{padding:72px 64px 80px;color:var(--carvao);background:url("/img/interior/Comuns/09-pergaminho-meio-desktop@2x.webp") center / 100% 100% no-repeat;text-align:left}
