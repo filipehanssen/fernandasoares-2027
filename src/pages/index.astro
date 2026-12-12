@@ -3,6 +3,8 @@ export const prerender = false;
 import Base from "../layouts/Base.astro";
 import posicoes from "../dados/10-posicoes.json";
 import { baloes, frasesEscondidas, boasVindas } from "../content/baloes";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { lerFornadas, escolherAtiva } from "../server/fornadas.mjs";
 
 const ativa = escolherAtiva(lerFornadas());
@@ -43,7 +45,9 @@ function publico(ficheiro: string) {
 function srcset(ficheiro: string) {
   const nome = publico(ficheiro);
   if (!nome.endsWith(".png")) return undefined;
-  return `/mapa/${nome} 1x, /mapa/${nome.replace(".png", "@2x.png")} 2x`;
+  const dobro = nome.replace(".png", "@2x.png");
+  if (!existsSync(join(process.cwd(), "public", "mapa", dobro))) return undefined;
+  return `/mapa/${nome} 1x, /mapa/${dobro} 2x`;
 }
 const dados = {
   caminhos: posicoes.caminhos_pontos_pergaminho_px,

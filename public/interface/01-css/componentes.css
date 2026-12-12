@@ -45,7 +45,7 @@ img{max-width:100%;height:auto}
 @media (max-width:1099px){.grelha-pecas{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:699px){.grelha-pecas{grid-template-columns:1fr}}
 .moldura{border:8px solid var(--ouro);background:var(--pergaminho);margin:0}
-.pergaminho-historia{position:relative;max-width:380px;color:var(--carvao);padding:30px 26px 40px;background:linear-gradient(180deg,#efdfb7,var(--pergaminho) 12%,var(--pergaminho) 88%,#e6d3a6);border-top:8px solid var(--pergaminho-sombra);border-bottom:8px solid var(--pergaminho-sombra);box-shadow:var(--sombra-cartao)}
+.pergaminho-historia{position:relative;max-width:380px;color:var(--carvao);padding:30px 26px 40px;background:url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px,linear-gradient(180deg,#efdfb7,var(--pergaminho) 12%,var(--pergaminho) 88%,#e6d3a6);border-top:8px solid var(--pergaminho-sombra);border-bottom:8px solid var(--pergaminho-sombra);box-shadow:var(--sombra-cartao)}
 .pergaminho-historia h2{font-size:1.3rem;color:var(--vinho);margin:0 0 6px}
 .agenda{position:relative;color:var(--carvao);padding:56px 90px;background:var(--pergaminho);border:12px solid var(--ouro);display:grid;grid-template-columns:minmax(220px,1fr) 1.4fr;gap:28px;align-items:center}
 .agenda ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}

@@ -8,7 +8,11 @@
 .local.visitada::after{content:"";position:absolute;left:42%;top:8%;width:14%;height:18%;background:radial-gradient(circle,var(--pergaminho),var(--brasa) 55%,transparent 72%);pointer-events:none}
 .mapa-pergaminho .placa-local{position:absolute;transform:translate(-50%,-50%);z-index:70;min-width:9.4%}
 .feiticeiro{position:absolute;z-index:60;background:url(/mapa/feiticeiro.webp) 0 0 / 600% 800% no-repeat;pointer-events:none}
-.balao{position:absolute;z-index:80;width:min(280px,42%);transform:translate(-20%,-110%)}
+.balao{position:absolute;z-index:80;width:min(280px,46%);transform:translate(-20%,-110%);color:var(--carvao);padding:18px 16px 22px;background:url(/interface/09-texturas-fundos/textura-pergaminho.webp) center/256px,linear-gradient(180deg,#efdfb7,var(--pergaminho) 12%,var(--pergaminho) 88%,#e6d3a6);border-top:8px solid var(--pergaminho-sombra);border-bottom:8px solid var(--pergaminho-sombra);box-shadow:var(--sombra-cartao)}
+.balao p{margin:.3rem 0}
+.balao-titulo{font-family:var(--fonte-titulo);color:var(--vinho);margin:0 0 6px}
+.balao-pratica{font-size:.92rem}
+.balao-cta{display:inline-block;margin-top:.4rem;background:var(--vinho);color:var(--pergaminho);padding:.35rem .7rem;border-radius:4px}
 .zona{position:absolute;top:0;bottom:0;width:33.33%;pointer-events:none}
 .brilho-chama.animar{animation:tremeluz 2.4s ease-in-out infinite alternate}
 .rio.animar{animation:rio-correr 8s linear infinite}
