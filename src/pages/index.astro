@@ -63,7 +63,8 @@ const dados = {
     <img class="fundo-mesa" src="/mapa/01-fundo-mesa.webp" alt="" />
     <div class="mapa-pergaminho">
       {elementos.map((el) => {
-        const estilo = `left:${el.x_pct}%;top:${el.y_pct}%;width:${el.largura_pct}%;height:${el.altura_pct}%;z-index:${el.z}`;
+        const z = el.elemento.startsWith("arvore") ? 65 : el.z;
+        const estilo = `left:${el.x_pct}%;top:${el.y_pct}%;width:${el.largura_pct}%;height:${el.altura_pct}%;z-index:${z}`;
         const id = ligacao[el.elemento];
         const frase = fraseDe[el.elemento];
         if (el.elemento === "rio") {
@@ -97,7 +98,8 @@ const dados = {
             </button>
           );
         }
-        return <img class="camada" src={src} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+        const classe = el.elemento.startsWith("arvore") ? "camada arvore" : "camada";
+        return <img class={classe} src={src} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
       })}
       {elementos.filter((el) => el.placa_texto).map((el) => {
         const id = ligacao[el.elemento];

@@ -9,17 +9,15 @@ const filtros = ["Tudo", "Canecas", "Enfeites", "Gnomos"];
       <div class="filtros" role="group" aria-label="Filtros">
         {filtros.map((f, i) => <button class="placa" type="button" aria-pressed={i === 0 ? "true" : "false"}>{f}</button>)}
       </div>
-      <div>
-        <figure class="moldura painel-ilustracao">
-          <img src="/mapa/locais/local-portfolio.png" alt="Peça de exemplo do portfólio, ainda sem fotografia real." />
-        </figure>
-        <p>Fernanda Soares é ceramista de fantasia. As peças, funcionais e artísticas, nascem do medieval e da fantasia: dragões, castelos, feiticeiros e criaturas lendárias.</p>
-        <ul class="miniaturas">
+      <figure class="moldura painel-ilustracao">
+        <img src="/mapa/locais/local-portfolio.png" alt="Peça de exemplo do portfólio, ainda sem fotografia real." />
+      </figure>
+      <p>Fernanda Soares é ceramista de fantasia. As peças, funcionais e artísticas, nascem do medieval e da fantasia: dragões, castelos, feiticeiros e criaturas lendárias.</p>
+      <ul class="miniaturas">
           {["Caneca", "Enfeite", "Gnomo", "Porta-vela"].map((n) => (
             <li class="cartao"><h3>{n}</h3><p class="nota-exemplo">Exemplo. Sem fotografia real.</p></li>
           ))}
-        </ul>
-      </div>
+      </ul>
     </div>
   </article>
   <script>

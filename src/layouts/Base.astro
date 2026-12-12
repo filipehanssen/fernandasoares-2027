@@ -2,6 +2,7 @@
 interface Props { titulo: string; descricao?: string; corpo?: string; }
 const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
 const caminho = Astro.url.pathname;
+const inicio = caminho === "/";
 ---
 <!doctype html>
 <html lang="pt-PT">
@@ -18,24 +19,28 @@ const caminho = Astro.url.pathname;
   <body class={corpo}>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header class="cabecalho">
-      <a class="marca" href="/">Fernanda Soares</a>
-      <button class="menu-botao placa" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-      <nav id="menu" aria-label="Páginas">
-        <ul>
-          <li><a class="placa" href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a></li>
-          <li><a class="placa" href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a></li>
-          <li><a class="placa" href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier</a></li>
-          <li><a class="placa" href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a></li>
-          <li><a class="placa" href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a></li>
-          <li><a class="placa" href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a></li>
-          <li><a class="placa" href="/natal/" aria-current={caminho.startsWith("/natal") ? "page" : undefined}>Natal</a></li>
-        </ul>
-      </nav>
+      <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
+      {!inicio && (
+        <>
+          <button class="menu-botao placa" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+          <nav id="menu" aria-label="Páginas">
+            <ul>
+              <li><a class="placa" href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a></li>
+              <li><a class="placa" href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a></li>
+              <li><a class="placa" href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier</a></li>
+              <li><a class="placa" href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a></li>
+              <li><a class="placa" href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a></li>
+              <li><a class="placa" href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a></li>
+              <li><a class="placa" href="/natal/" aria-current={caminho.startsWith("/natal") ? "page" : undefined}>Natal</a></li>
+            </ul>
+          </nav>
+        </>
+      )}
     </header>
     <slot />
     <footer class="rodape">
-      <p>Cerâmica Fantástica · Fernanda Soares</p>
-      <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+      <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
+      <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer"><img src="/interface/06-logos/Livro_Reclamacoes_banner_500x100.png" alt="Livro de Reclamações" /></a>
     </footer>
     <script>
       const botao = document.querySelector<HTMLButtonElement>(".menu-botao");
