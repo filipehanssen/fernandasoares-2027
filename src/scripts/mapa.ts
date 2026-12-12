@@ -58,7 +58,7 @@ for (let i = 0; i < extremos.length; i++) {
   for (let j = i + 1; j < extremos.length; j++) {
     const a = pontos[extremos[i]];
     const b = pontos[extremos[j]];
-    if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 120) ligar(extremos[i], extremos[j]);
+    if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 140) ligar(extremos[i], extremos[j]);
   }
 }
 
@@ -70,13 +70,14 @@ let frame = 0;
 let ultimo = 0;
 let destino = "";
 
-function colocar() {
+function colocar(agora = 0) {
   feiticeiro.style.left = ((px - 40) / W) * 100 + "%";
   feiticeiro.style.top = ((py - 102) / H) * 100 + "%";
   const linha: Record<string, number> = { S: 0, SW: 1, W: 2, NW: 3, N: 4, NE: 5, E: 6, SE: 7 };
   const passos = direcao === "S" || direcao === "N" ? 4 : 5;
-  const col = fila.length ? (frame % passos) + 1 : 0;
-  feiticeiro.style.backgroundPosition = `${-col * 80}px ${-(linha[direcao] || 0) * 108}px`;
+  const col = fila.length ? (frame % passos) + 1 : reduzido.matches ? 0 : Math.floor(agora / 280) % 2;
+  const row = linha[direcao] || 0;
+  feiticeiro.style.backgroundPosition = `${(col / 5) * 100}% ${(row / 7) * 100}%`;
 }
 
 function rumo(dx: number, dy: number) {
@@ -186,7 +187,7 @@ function passo(agora: number) {
     }
     if (!fila.length) mostrar(destino);
   }
-  colocar();
+  colocar(agora);
   requestAnimationFrame(passo);
 }
 

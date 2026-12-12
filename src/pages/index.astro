@@ -36,9 +36,14 @@ const fraseDe: Record<string, string> = {
 };
 const elementos = posicoes.elementos.filter((e) => e.elemento !== "fundo" && !e.elemento.startsWith("feiticeiro"));
 const feiticeiro = posicoes.elementos.find((e) => e.elemento.startsWith("feiticeiro"))!;
+function publico(ficheiro: string) {
+  if (ficheiro === "02-pergaminho.png") return "02-pergaminho.webp";
+  return ficheiro;
+}
 function srcset(ficheiro: string) {
-  if (!ficheiro.endsWith(".png")) return undefined;
-  return `/mapa/${ficheiro} 1x, /mapa/${ficheiro.replace(".png", "@2x.png")} 2x`;
+  const nome = publico(ficheiro);
+  if (!nome.endsWith(".png")) return undefined;
+  return `/mapa/${nome} 1x, /mapa/${nome.replace(".png", "@2x.png")} 2x`;
 }
 const dados = {
   caminhos: posicoes.caminhos_pontos_pergaminho_px,
@@ -65,7 +70,7 @@ const dados = {
           return <img class="camada caminhos" src="/mapa/03-caminhos.svg" alt="" style={estilo} />;
         }
         if (el.elemento === "brilho-vela" || el.elemento === "brilho-lanterna") {
-          return <img class="camada brilho-chama" src={`/mapa/${el.ficheiro}`} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
+          return <img class="camada brilho-chama" src={`/mapa/${publico(el.ficheiro)}`} srcset={srcset(el.ficheiro)} alt="" style={estilo} />;
         }
         if (el.elemento === "lanterna") {
           return <img class="camada lanterna" src="/mapa/07-lanterna.png" srcset={srcset("07-lanterna.png")} alt="" style={estilo} />;
@@ -73,7 +78,7 @@ const dados = {
         if (el.elemento === "vela") {
           return <img class="camada vela-mesa" src="/mapa/07-vela.png" srcset={srcset("07-vela.png")} alt="" style={estilo} />;
         }
-        const src = "/mapa/" + el.ficheiro;
+        const src = "/mapa/" + publico(el.ficheiro);
         if (id) {
           const b = textos[id];
           return (
