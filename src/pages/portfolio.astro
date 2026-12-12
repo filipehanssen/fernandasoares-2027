@@ -1,29 +1,36 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
 const filtros = ["Tudo", "Canecas", "Enfeites", "Gnomos"];
+const pecas = ["Caneca", "Enfeite", "Gnomo", "Porta-vela"];
 ---
 <Base titulo="Portfólio — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo">Portfólio</h1>
-    <div class="portfolio">
-      <div class="filtros" role="group" aria-label="Filtros">
-        {filtros.map((f, i) => <button class="placa" type="button" aria-pressed={i === 0 ? "true" : "false"}>{f}</button>)}
-      </div>
-      <figure class="moldura painel-ilustracao">
-        <img src="/mapa/locais/local-portfolio.png" alt="Peça de exemplo do portfólio, ainda sem fotografia real." />
-      </figure>
-      <p>Fernanda Soares é ceramista de fantasia. As peças, funcionais e artísticas, nascem do medieval e da fantasia: dragões, castelos, feiticeiros e criaturas lendárias.</p>
-      <ul class="miniaturas">
-          {["Caneca", "Enfeite", "Gnomo", "Porta-vela"].map((n) => (
-            <li class="cartao"><h3>{n}</h3><p class="nota-exemplo">Exemplo. Sem fotografia real.</p></li>
-          ))}
-      </ul>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Portfolio" nome="06-cabecalho-portfolio" largura={280} />
+    <h1>Portfólio</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="filtros" role="group" aria-label="Filtros">
+      {filtros.map((f, i) => <button class="filtro" type="button" aria-pressed={i === 0 ? "true" : "false"}>{f}</button>)}
     </div>
+    <p class="coluna-texto fumo">EXEMPLO. Fernanda Soares é ceramista de fantasia. As peças nascem do medieval e da fantasia. Sem fotografia real.</p>
+    <ul class="pecas portfolio">
+      {pecas.map((n) => (
+        <li class="peca">
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>EXEMPLO — {n}</span>
+          </div>
+          <a class="botao-placa" href="/portfolio/">Ver</a>
+        </li>
+      ))}
+    </ul>
   </article>
   <script>
-    document.querySelectorAll<HTMLButtonElement>(".filtros .placa").forEach((b) => {
+    document.querySelectorAll<HTMLButtonElement>(".filtro").forEach((b) => {
       b.addEventListener("click", () => {
-        document.querySelectorAll(".filtros .placa").forEach((o) => o.setAttribute("aria-pressed", "false"));
+        document.querySelectorAll(".filtro").forEach((o) => o.setAttribute("aria-pressed", "false"));
         b.setAttribute("aria-pressed", "true");
       });
     });

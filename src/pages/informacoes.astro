@@ -1,34 +1,29 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+const secoes = [
+  { icone: "19-icone-envios", titulo: "Envios", texto: "EXEMPLO. Envio pelos CTT, só para Portugal continental e ilhas." },
+  { icone: "19-icone-cuidados", titulo: "Cuidados", texto: "EXEMPLO. Lavar à mão com água morna. Evitar choques de temperatura." },
+  { icone: "19-icone-devolucoes", titulo: "Devoluções", texto: "EXEMPLO. Tens 14 dias para devolver uma peça intacta." },
+  { icone: "19-icone-livro", titulo: "Livro de Reclamações", texto: "Acesso eletrónico em livroreclamacoes.pt, também no rodapé." },
+];
 ---
 <Base titulo="Informações — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo placa-titulo--verde">Informações</h1>
-    <div class="duas-colunas">
-      <figure class="painel-ilustracao">
-        <img src="/mapa/locais/local-informacoes.png" alt="" />
-      </figure>
-      <div class="acordeao">
-        <details>
-          <summary>Envios</summary>
-          <div class="conteudo">A peça é preparada até 3 dias úteis depois da confirmação do pagamento. O envio é pelos CTT, só para moradas em Portugal. Cada peça vai embalada à parte, com proteção extra.</div>
-        </details>
-        <details>
-          <summary>Cuidados</summary>
-          <div class="conteudo">As peças são de barro. Lavam-se à mão.</div>
-        </details>
-        <details>
-          <summary>Devoluções</summary>
-          <div class="conteudo">A devolução pode ser pedida no prazo de 14 dias.</div>
-        </details>
-        <details open>
-          <summary>Livro de Reclamações</summary>
-          <div class="conteudo">
-            O Livro de Reclamações eletrónico está visível em todas as páginas.
-            <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer">Livro de Reclamações</a>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Informacoes" nome="06-cabecalho-informacoes" largura={280} />
+    <h1>Informações</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="infos">
+      {secoes.map((s) => (
+        <section class="info">
+          <img class="icone" src={`/img/interior/Informacoes/${s.icone}-desktop@2x.webp`} alt="" width="72" height="72" />
+          <div>
+            <h2>{s.titulo}</h2>
+            <p>{s.texto}</p>
           </div>
-        </details>
-      </div>
+          <img class="fita" src="/img/interior/Informacoes/19-fitinha-desktop@2x.webp" alt="" width="28" />
+        </section>
+      ))}
     </div>
   </article>
 </Base>

@@ -1,35 +1,23 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
 ---
 <Base titulo="Contactos — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo">Contactos</h1>
-    <div class="duas-colunas">
-      <figure class="painel-ilustracao">
-        <img src="/mapa/locais/local-contactos.png" alt="" />
-      </figure>
-      <form class="carta" id="carta">
-        <p>Dúvidas, orçamentos, peças ou workshops. O e-mail e o WhatsApp ainda não estão publicados nesta versão.</p>
-        <div class="campo">
-          <label for="nome">Nome</label>
-          <input id="nome" name="nome" required />
-        </div>
-        <div class="campo">
-          <label for="email">E-mail</label>
-          <input id="email" name="email" type="email" required />
-        </div>
-        <div class="campo">
-          <label for="mensagem">Mensagem</label>
-          <textarea id="mensagem" name="mensagem" required></textarea>
-        </div>
-        <button class="selo selo--fitas" type="submit">Enviar</button>
-        <p class="nota" hidden>O envio desta carta ainda não está ligado a uma caixa de correio.</p>
-        <div class="redes">
-          <a class="placa" href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a class="placa" href="https://x.com/fsoaresceramica" target="_blank" rel="noopener noreferrer">X</a>
-        </div>
-      </form>
-    </div>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Contactos" nome="06-cabecalho-contactos" largura={280} />
+    <h1>Contactos</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <form class="carta" id="carta">
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" required />
+      <label for="email">E-mail</label>
+      <input id="email" name="email" type="email" required />
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" required></textarea>
+      <button class="selo-enviar" type="submit">Enviar</button>
+      <img class="pena" src="/img/interior/Contactos/17-pena-desktop@2x.webp" alt="" width="72" />
+      <p class="nota" hidden>A carta ficou registada neste ecrã. O envio para uma caixa de correio ainda não está ligado.</p>
+    </form>
   </article>
   <script>
     const form = document.querySelector<HTMLFormElement>("#carta");

@@ -3,6 +3,21 @@ interface Props { titulo: string; descricao?: string; corpo?: string; }
 const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação para 2027, ainda escondido dos motores de busca.", corpo = "" } = Astro.props;
 const caminho = Astro.url.pathname;
 const inicio = caminho === "/";
+const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal"].some((p) => caminho.startsWith(p));
+const locais = [
+  { id: "fornadas", href: "/fornadas/", nome: "Fornadas" },
+  { id: "portfolio", href: "/portfolio/", nome: "Portfólio" },
+  { id: "atelier-do-barro", href: "/atelier/", nome: "Atelier" },
+  { id: "contactos", href: "/contactos/", nome: "Contactos" },
+  { id: "agenda", href: "/agenda/", nome: "Agenda" },
+  { id: "informacoes", href: "/informacoes/", nome: "Informações" },
+  { id: "natal", href: "/natal/", nome: "Natal" },
+  { id: "aldeia", href: "/", nome: "Aldeia" },
+];
+function atual(href: string) {
+  if (href === "/") return caminho === "/";
+  return caminho.startsWith(href);
+}
 ---
 <!doctype html>
 <html lang="pt-PT">
@@ -15,39 +30,93 @@ const inicio = caminho === "/";
     <link rel="stylesheet" href="/interface/01-css/tokens.css" />
     <link rel="stylesheet" href="/interface/01-css/componentes.css" />
     <link rel="stylesheet" href="/interface/01-css/mapa.css" />
+    <link rel="stylesheet" href="/interface/01-css/interior.css" />
   </head>
-  <body class={corpo}>
+  <body class:list={[corpo, interior && "interior"]}>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
-    <header class="cabecalho">
-      <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
-      {!inicio && (
-        <>
-          <button class="menu-botao placa" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-          <nav id="menu" aria-label="Páginas">
-            <ul>
-              <li><a class="placa" href="/fornadas/" aria-current={caminho.startsWith("/fornadas") ? "page" : undefined}>Fornadas</a></li>
-              <li><a class="placa" href="/portfolio/" aria-current={caminho.startsWith("/portfolio") ? "page" : undefined}>Portfólio</a></li>
-              <li><a class="placa" href="/atelier/" aria-current={caminho.startsWith("/atelier") ? "page" : undefined}>Atelier</a></li>
-              <li><a class="placa" href="/contactos/" aria-current={caminho.startsWith("/contactos") ? "page" : undefined}>Contactos</a></li>
-              <li><a class="placa" href="/agenda/" aria-current={caminho.startsWith("/agenda") ? "page" : undefined}>Agenda</a></li>
-              <li><a class="placa" href="/informacoes/" aria-current={caminho.startsWith("/informacoes") ? "page" : undefined}>Informações</a></li>
-              <li><a class="placa" href="/natal/" aria-current={caminho.startsWith("/natal") ? "page" : undefined}>Natal</a></li>
+    {interior ? (
+      <header class="cabecalho">
+        <a class="placa-topo" href="/" aria-label="Voltar ao mapa">
+          <picture>
+            <source media="(min-width: 768px)" srcset="/img/interior/Comuns/01-placa-topo-desktop@2x.webp" type="image/webp" />
+            <source media="(min-width: 768px)" srcset="/img/interior/Comuns/01-placa-topo-desktop@2x.png" type="image/png" />
+            <source srcset="/img/interior/Comuns/01-placa-topo-telemovel@2x.webp" type="image/webp" />
+            <img src="/img/interior/Comuns/01-placa-topo-telemovel@2x.png" alt="" width="360" />
+          </picture>
+        </a>
+        <button class="botao-menu" type="button" aria-expanded="false" aria-controls="painel-menu">
+          <img class="fechado" src="/img/interior/Comuns/04-botao-menu-fechado-telemovel@2x.webp" alt="" width="48" height="48" />
+          <img class="aberto" src="/img/interior/Comuns/04-botao-menu-aberto-telemovel@2x.webp" alt="" width="48" height="48" />
+          <span>Menu</span>
+        </button>
+        <nav class="nav-icones" aria-label="Páginas">
+          {locais.map((l) => (
+            <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>
+              <span class="icone-moldura">
+                {atual(l.href) && <img class="brilho" src="/img/interior/Comuns/03-brilho-ativo-desktop@2x.webp" alt="" />}
+                <img class="icone" src={`/img/interior/Comuns/02-icone-${l.id}-desktop@2x.webp`} alt="" width="96" height="96" />
+              </span>
+              {l.nome}
+            </a>
+          ))}
+        </nav>
+        <div id="painel-menu" class="painel-menu" hidden>
+          <img class="painel-topo" src="/img/interior/Comuns/05-painel-menu-topo-telemovel@2x.webp" alt="" />
+          <div class="painel-miolo">
+            <ul class="painel-grelha">
+              {locais.map((l) => (
+                <li>
+                  <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>
+                    <img src={`/img/interior/Comuns/02-icone-${l.id}-telemovel@2x.webp`} alt="" width="64" height="64" />
+                    {l.nome}
+                  </a>
+                </li>
+              ))}
             </ul>
-          </nav>
-        </>
-      )}
-    </header>
+          </div>
+          <img class="painel-base" src="/img/interior/Comuns/05-painel-menu-base-telemovel@2x.webp" alt="" />
+        </div>
+      </header>
+    ) : (
+      <header class="cabecalho">
+        <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
+      </header>
+    )}
     <slot />
-    <footer class="rodape">
-      <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
-      <a class="livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer"><img src="/interface/06-logos/Livro_Reclamacoes_banner_500x100.png" alt="Livro de Reclamações" /></a>
+    <footer class="rodape-ilustrado">
+      <div class="rodape-placa">
+        <picture>
+          <source media="(min-width: 768px)" srcset="/img/interior/Comuns/20-rodape-placa-desktop@2x.webp" type="image/webp" />
+          <source media="(min-width: 768px)" srcset="/img/interior/Comuns/20-rodape-placa-desktop@2x.png" type="image/png" />
+          <source srcset="/img/interior/Comuns/20-rodape-placa-telemovel@2x.webp" type="image/webp" />
+          <img src="/img/interior/Comuns/20-rodape-placa-telemovel@2x.png" alt="" width="340" />
+        </picture>
+        <a class="rodape-livro" href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener noreferrer"><span class="sr">Livro de Reclamações</span></a>
+      </div>
+      <p class="rodape-linha"><a class="sublinhado" href="/informacoes/">Informações</a> · <a class="sublinhado" href="https://www.instagram.com/fernandasoaresatelier/" target="_blank" rel="noopener noreferrer">Instagram</a> · © Fernanda Soares</p>
     </footer>
     <script>
-      const botao = document.querySelector<HTMLButtonElement>(".menu-botao");
-      const menu = document.querySelector("#menu");
+      const botao = document.querySelector<HTMLButtonElement>(".botao-menu");
+      const painel = document.querySelector<HTMLElement>("#painel-menu");
+      const fechar = () => {
+        painel?.classList.remove("aberto");
+        if (painel) painel.hidden = true;
+        botao?.setAttribute("aria-expanded", "false");
+      };
       botao?.addEventListener("click", () => {
-        const aberto = menu?.classList.toggle("aberto");
-        botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+        const abrir = botao.getAttribute("aria-expanded") !== "true";
+        botao.setAttribute("aria-expanded", abrir ? "true" : "false");
+        painel?.classList.toggle("aberto", abrir);
+        if (painel) painel.hidden = !abrir;
+      });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") fechar();
+      });
+      document.addEventListener("pointerdown", (ev) => {
+        const alvo = ev.target as Node;
+        if (!painel || painel.hidden) return;
+        if (painel.contains(alvo) || botao?.contains(alvo)) return;
+        fechar();
       });
     </script>
   </body>

@@ -1,33 +1,43 @@
 ---
 export const prerender = false;
 import Base from "../../layouts/Base.astro";
+import Figura from "../../components/Figura.astro";
 import { lerFornadas, escolherAtiva } from "../../server/fornadas.mjs";
 const fornadas = lerFornadas();
 const ativa = escolherAtiva(fornadas);
 const pecas = ativa?.produtos ?? [];
+const outras = fornadas.filter((f) => f.slug !== ativa?.slug);
 ---
 <Base titulo="Fornadas — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <div class="titulo-com-vinheta">
-      <h1 class="placa-titulo">Fornadas</h1>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Fornadas" nome="06-cabecalho-fornadas" largura={280} />
+    <h1>Fornadas</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="fumo">
+      <p class="coluna-texto">Em cada fornada, cada peça guarda a sua forma feita à mão em barro vermelho. Cada uma pode ter pequenas variações.</p>
+      <p class="nota-exemplo">EXEMPLO. As fotografias reais ainda não estão neste repositório.</p>
     </div>
-    <p>Na casa do forno, cada fornada guarda peças feitas à mão em barro vermelho. Cada uma pode ter pequenas variações.</p>
-    <p>Envio pelos CTT, só para moradas em Portugal, preparado até 3 dias úteis depois do pagamento.</p>
-    {!ativa && <p class="nota-exemplo">Próxima fornada em breve.</p>}
-    <ul class="grelha-pecas">
+    <ul class="pecas">
       {pecas.map((p) => (
-        <li class="cartao">
-          <figure><img src="/mapa/locais/local-fornadas.png" alt="" /></figure>
-          <h3>{p.nome}</h3>
-          <p class="nota-exemplo">{ativa?.exemplo ? "Exemplo. Ainda sem fotografia real." : p.preco}</p>
-          <a class="placa" href={ativa?.link || "/fornadas/"} aria-label={`Ver ${p.nome}`}>Ver</a>
+        <li class="peca">
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>{p.nome}</span>
+          </div>
+          <a class="botao-placa" href={ativa?.link || "/fornadas/"}>Ver</a>
         </li>
       ))}
-      {fornadas.filter((f) => f.slug !== ativa?.slug).map((f) => (
-        <li class="cartao">
-          <h3>{f.titulo}</h3>
-          <p>{f.exemplo ? "Exemplo." : ""}</p>
-          <a class="placa" href={f.link}>Ver</a>
+      {outras.map((f) => (
+        <li class="peca">
+          <img class="foto" src="/img/interior/Fornadas/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>{f.titulo}</span>
+          </div>
+          <a class="botao-placa" href="/contactos/">Avisa-me</a>
         </li>
       ))}
     </ul>

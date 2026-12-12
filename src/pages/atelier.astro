@@ -1,36 +1,25 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
 ---
 <Base titulo="Atelier do Barro — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo">Atelier do Barro</h1>
-    <div class="duas-colunas">
-      <figure class="painel-ilustracao">
-        <img src="/mapa/locais/local-atelier-do-barro.png" alt="" />
-      </figure>
-      <div class="coluna">
-        <article class="cartao oficina">
-          <div>
-            <h3>Sessão privada</h3>
-            <p>Aulas presenciais em Castelo Branco, com o material incluído. O barro ganha forma numa pequena mesa giratória manual, sem roda de oleiro.</p>
-          </div>
-          <a class="placa" href="/contactos/">Marcar</a>
-        </article>
-        <article class="cartao oficina">
-          <div>
-            <h3>Workshop em grupo</h3>
-            <p>Workshops em grupo, no atelier. Cada pessoa modela à mão.</p>
-          </div>
-          <a class="placa" href="/contactos/">Marcar</a>
-        </article>
-        <article class="cartao oficina">
-          <div>
-            <h3>Em dupla</h3>
-            <p>Uma sessão para duas pessoas, com o material incluído.</p>
-          </div>
-          <a class="placa" href="/contactos/">Marcar</a>
-        </article>
-      </div>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Atelier" nome="06-cabecalho-atelier-do-barro" largura={280} />
+    <h1>Atelier do Barro</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <div class="ofertas">
+      <article class="oferta">
+        <Figura pasta="Atelier" nome="16-atelier-sessao-privada" largura={200} />
+        <h2>Sessão privada</h2>
+        <p>Aulas presenciais em Castelo Branco, com o material incluído. O barro trabalha-se numa pequena mesa giratória manual, nunca numa roda de oleiro.</p>
+        <a class="botao-placa" href="/contactos/">Marcar</a>
+      </article>
+      <article class="oferta">
+        <Figura pasta="Atelier" nome="16-atelier-workshop" largura={200} />
+        <h2>Workshop</h2>
+        <p>Workshops em grupo ou em dupla, no atelier. Cada pessoa modela à mão, na mesa giratória manual.</p>
+        <a class="botao-placa" href="/contactos/">Marcar</a>
+      </article>
     </div>
   </article>
 </Base>

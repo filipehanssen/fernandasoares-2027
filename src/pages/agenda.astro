@@ -1,26 +1,32 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
+const eventos = [
+  { papel: "18-papel-1", data: "EXEMPLO", nome: "Feira de exemplo", local: "Local por confirmar." },
+  { papel: "18-papel-2", data: "EXEMPLO", nome: "Feira de artesanato", local: "Data por confirmar." },
+  { papel: "18-papel-3", data: "EXEMPLO", nome: "Yule", local: "Data por confirmar." },
+];
 ---
 <Base titulo="Agenda — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo placa-titulo--verde">Agenda</h1>
-    <section class="agenda">
-      <figure class="painel-ilustracao">
-        <img src="/mapa/locais/local-agenda.png" alt="" />
-        <figcaption>Feiras medievais, feiras de artesanato e eventos temáticos, entre eles o Yule.</figcaption>
-      </figure>
-      <div>
-        <p class="nota-exemplo">A lista fechada de datas ainda não está neste repositório. A linha abaixo é um exemplo.</p>
-        <ol>
-          <li>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Agenda" nome="06-cabecalho-agenda" largura={280} />
+    <h1>Agenda</h1>
+    <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <p class="nota-exemplo">EXEMPLO. A lista fechada de datas ainda não está neste repositório.</p>
+    <div class="quadro">
+      <img class="tabua" src="/img/interior/Agenda/18-quadro-avisos-desktop@2x.webp" alt="" width="900" />
+      <div class="papeis">
+        {eventos.map((e) => (
+          <article class="papel">
+            <img src={`/img/interior/Agenda/${e.papel}-desktop@2x.webp`} alt="" />
             <div>
-              <time datetime="2026-12-01">EXEMPLO</time>
-              <strong> Feira de exemplo</strong>
-              <p>Local por confirmar.</p>
+              <time>{e.data}</time>
+              <h2>{e.nome}</h2>
+              <p>{e.local}</p>
             </div>
-          </li>
-        </ol>
+          </article>
+        ))}
       </div>
-    </section>
+    </div>
   </article>
 </Base>

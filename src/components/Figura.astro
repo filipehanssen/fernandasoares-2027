@@ -1,0 +1,17 @@
+---
+interface Props {
+  pasta: string;
+  nome: string;
+  largura: number;
+  alt?: string;
+  lazy?: boolean;
+}
+const { pasta, nome, largura, alt = "", lazy = true } = Astro.props;
+const base = `/img/interior/${pasta}/${nome}`;
+---
+<picture>
+  <source media="(min-width: 768px)" srcset={`${base}-desktop@2x.webp`} type="image/webp" />
+  <source media="(min-width: 768px)" srcset={`${base}-desktop@2x.png`} type="image/png" />
+  <source srcset={`${base}-telemovel@2x.webp`} type="image/webp" />
+  <img src={`${base}-telemovel@2x.png`} alt={alt} width={largura} loading={lazy ? "lazy" : undefined} decoding="async" />
+</picture>

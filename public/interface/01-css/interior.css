@@ -1,0 +1,116 @@
+.interior{color:var(--pergaminho)}
+.interior .cabecalho{background:none;box-shadow:none;padding:8px 12px 0;position:relative;z-index:40}
+.placa-topo{display:block;margin:0 auto;width:min(900px,92vw)}
+.placa-topo img{width:100%;height:auto;display:block}
+.nav-icones{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;list-style:none;margin:10px auto 0;padding:0;max-width:1100px}
+.nav-icones a{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:96px;min-height:44px;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:1rem}
+.nav-icones a[aria-current="page"]{color:var(--brasa)}
+.icone-moldura{position:relative;width:96px;height:96px;display:grid;place-items:center}
+.icone-moldura .brilho{position:absolute;width:140px;height:140px;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.icone-moldura .icone{position:relative;width:96px;height:96px;object-fit:contain}
+.botao-menu{display:none;position:absolute;top:8px;right:10px;width:48px;height:48px;padding:0;border:0;background:none;cursor:pointer}
+.botao-menu span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.botao-menu img{width:48px;height:48px}
+.botao-menu .aberto{display:none}
+.botao-menu[aria-expanded="true"] .fechado{display:none}
+.botao-menu[aria-expanded="true"] .aberto{display:block}
+.painel-menu{display:none}
+.painel-menu.aberto{display:flex;flex-direction:column;position:fixed;z-index:80;left:50%;top:78px;transform:translateX(-50%);width:min(360px,94vw);max-height:calc(100svh - 96px);overflow:auto}
+.painel-topo,.painel-base{width:100%;height:auto;display:block}
+.painel-miolo{background:image-set(url("/img/interior/Comuns/05-painel-menu-meio-telemovel@2x.webp") type("image/webp"),url("/img/interior/Comuns/05-painel-menu-meio-telemovel@2x.png") type("image/png")) center top / 100% auto repeat-y;padding:8px 28px 12px}
+.painel-grelha{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px;list-style:none;margin:0;padding:0}
+.painel-grelha a{display:flex;flex-direction:column;align-items:center;color:var(--carvao);font-family:var(--fonte-titulo);min-height:44px}
+.painel-grelha a[aria-current="page"]{color:var(--brasa)}
+.painel-grelha img{width:64px;height:64px;object-fit:contain}
+.miolo{position:relative;z-index:1;width:min(1100px,100%);margin:0 auto;padding:8px 16px 24px;text-align:center;overflow-x:clip}
+.cabeca-pagina{margin:8px auto 0}
+.cabeca-pagina img{width:min(280px,46vw);height:auto}
+.miolo h1{margin:.2rem 0 0;color:var(--ouro);font-size:clamp(2rem,4vw,3rem)}
+.divisor{width:min(420px,70vw);height:auto;margin:4px auto 12px}
+.fumo{position:relative}
+.fumo::before{content:"";position:absolute;inset:-20px -8% -20px;background:image-set(url("/img/interior/Comuns/08-fumo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Comuns/08-fumo-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat;pointer-events:none;z-index:0}
+.fumo > *{position:relative;z-index:1}
+.coluna-texto{width:min(680px,100%);margin:0 auto;color:var(--pergaminho);text-align:center}
+.sublinhado{display:inline-block;color:var(--pergaminho);background:image-set(url("/img/interior/Comuns/14-sublinhado-telemovel@2x.webp") type("image/webp"),url("/img/interior/Comuns/14-sublinhado-telemovel@2x.png") type("image/png")) center bottom / 100% 8px no-repeat;text-decoration:none;padding-bottom:4px}
+.botao-placa,.botao-selo{display:inline-grid;place-items:center;border:0;cursor:pointer;color:var(--pergaminho);font-family:var(--fonte-titulo);font-size:1.15rem;text-decoration:none;background:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-normal@2x.png") type("image/png")) center/100% 100% no-repeat;min-height:56px;width:100%;max-width:100%;padding:8px 16px}
+.botao-placa:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-hover@2x.png") type("image/png"))}
+.botao-placa:active{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-telemovel-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-telemovel-premido@2x.png") type("image/png"))}
+.botao-selo{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-normal@2x.png") type("image/png"));width:96px;height:96px;min-height:44px;border-radius:50%}
+.botao-selo:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-hover@2x.png") type("image/png"))}
+.botao-selo:active{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-telemovel-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-telemovel-premido@2x.png") type("image/png"))}
+.pecas{display:grid;grid-template-columns:1fr;gap:28px;width:min(1080px,100%);margin:18px auto 0;list-style:none;padding:0}
+.peca{display:flex;flex-direction:column;align-items:center;gap:6px}
+.peca .foto{width:min(240px,70%);height:auto;margin-bottom:-18px;position:relative;z-index:1}
+.peca .sombra{width:min(200px,60%);height:auto;margin-top:-8px}
+.etiqueta{position:relative;width:min(160px,70%);min-height:80px;display:grid;place-items:center}
+.etiqueta img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.etiqueta span{position:relative;color:var(--carvao);font-family:var(--fonte-titulo);font-size:1rem;padding:18px 16px 8px}
+.nota-exemplo{color:var(--brasa);font-size:.92rem}
+.ofertas{display:grid;grid-template-columns:1fr;gap:28px;width:min(860px,100%);margin:12px auto}
+.oferta img{width:min(140px,40vw);height:auto}
+.carta{position:relative;width:min(340px,100%);margin:0 auto;padding:36px 28px 72px;background:image-set(url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-carta-fundo-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat;text-align:left;color:var(--carvao)}
+.carta label{display:block;margin:10px 0 2px;font-family:var(--fonte-titulo)}
+.carta input,.carta textarea{width:100%;border:0;background:image-set(url("/img/interior/Contactos/17-linha-campo-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-linha-campo-telemovel@2x.png") type("image/png")) left bottom / 100% 12px no-repeat;color:var(--carvao);font:1.05rem var(--fonte-texto);padding:6px 2px 10px}
+.carta textarea{min-height:90px;resize:vertical}
+.pena{position:absolute;right:8px;bottom:8px;width:72px;height:auto;pointer-events:none}
+.selo-enviar{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:88px;height:88px;border:0;background:image-set(url("/img/interior/Contactos/17-selo-enviar-telemovel@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-selo-enviar-telemovel@2x.png") type("image/png")) center/contain no-repeat;color:var(--pergaminho);font-family:var(--fonte-titulo);cursor:pointer}
+.quadro{position:relative;width:min(900px,100%);margin:12px auto}
+.quadro .tabua{width:100%;height:auto;display:none}
+.papeis{display:grid;gap:16px}
+.papel{position:relative;width:min(320px,100%);margin:0 auto;min-height:140px;display:grid;place-items:center;color:var(--carvao);padding:24px}
+.papel img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.papel div{position:relative}
+.infos{width:min(680px,100%);margin:0 auto;display:grid;gap:8px}
+.info{display:grid;grid-template-columns:56px 1fr 36px;gap:10px;align-items:center;text-align:left}
+.info h2{margin:0;color:var(--ouro);font-size:1.35rem}
+.info p{margin:.15rem 0 0}
+.info .icone{width:56px;height:56px;object-fit:contain}
+.info .fita{width:28px;height:auto}
+.filtros{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:8px 0 4px}
+.filtro{border:0;cursor:pointer;min-height:44px;min-width:110px;padding:8px 12px;color:var(--carvao);font-family:var(--fonte-titulo);background:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-normal-telemovel@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-normal-telemovel@2x.png") type("image/png")) center/100% 100% no-repeat}
+.filtro[aria-pressed="true"]{color:var(--pergaminho);background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-telemovel@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-telemovel@2x.png") type("image/png"))}
+.rodape-ilustrado{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 12px 28px;background:transparent}
+.rodape-placa{position:relative;width:min(340px,92vw)}
+.rodape-placa img{width:100%;height:auto;display:block}
+.rodape-livro{position:absolute;right:8%;bottom:18%;width:42%;height:36%;display:block;overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rodape-linha{margin:0;font-size:.9rem;color:var(--pergaminho)}
+.rodape-linha .sublinhado{color:var(--pergaminho)}
+@media (min-width:768px){
+  .placa-topo{width:min(900px,70vw)}
+  .botao-menu,.painel-menu{display:none !important}
+  .nav-icones{display:flex}
+  .fumo::before{background-image:image-set(url("/img/interior/Comuns/08-fumo-desktop@2x.webp") type("image/webp"),url("/img/interior/Comuns/08-fumo-desktop@2x.png") type("image/png"))}
+  .botao-placa{width:200px;height:60px;background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-normal@2x.png") type("image/png"))}
+  .botao-placa:hover{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-hover@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-hover@2x.png") type("image/png"))}
+  .botao-placa:active{background-image:image-set(url("/img/interior/Comuns/13-botao-placa-desktop-premido@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-placa-desktop-premido@2x.png") type("image/png"))}
+  .botao-selo{background-image:image-set(url("/img/interior/Comuns/13-botao-selo-desktop-normal@2x.webp") type("image/webp"),url("/img/interior/Comuns/13-botao-selo-desktop-normal@2x.png") type("image/png"))}
+  .pecas{grid-template-columns:repeat(4,1fr)}
+  .pecas.portfolio{grid-template-columns:repeat(4,1fr)}
+  .pecas.portfolio{grid-template-columns:1fr 1fr}
+  .etiqueta{width:200px;min-height:90px}
+  .peca .sombra{width:220px}
+  .ofertas{grid-template-columns:1fr 1fr}
+  .oferta img{width:200px}
+  .carta{width:min(640px,100%);padding:64px 72px 90px;background-image:image-set(url("/img/interior/Contactos/17-carta-fundo-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-carta-fundo-desktop@2x.png") type("image/png"))}
+  .carta input,.carta textarea{background-image:image-set(url("/img/interior/Contactos/17-linha-campo-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-linha-campo-desktop@2x.png") type("image/png"))}
+  .selo-enviar{background-image:image-set(url("/img/interior/Contactos/17-selo-enviar-desktop@2x.webp") type("image/webp"),url("/img/interior/Contactos/17-selo-enviar-desktop@2x.png") type("image/png"))}
+  .quadro .tabua{display:block}
+  .papeis{position:absolute;inset:12% 6% 14%;display:grid;grid-template-columns:repeat(3,1fr);align-items:center}
+  .papel{width:auto;min-height:180px}
+  .info{grid-template-columns:72px 1fr 48px}
+  .info .icone{width:72px;height:72px}
+  .filtro{min-width:130px;background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-normal-desktop@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-normal-desktop@2x.png") type("image/png"))}
+  .filtro[aria-pressed="true"]{background-image:image-set(url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-desktop@2x.webp") type("image/webp"),url("/img/interior/Portfolio/15-etiqueta-filtro-ativa-desktop@2x.png") type("image/png"))}
+  .rodape-placa{width:min(600px,70vw)}
+  .sublinhado{background-image:image-set(url("/img/interior/Comuns/14-sublinhado-desktop@2x.webp") type("image/webp"),url("/img/interior/Comuns/14-sublinhado-desktop@2x.png") type("image/png"))}
+}
+@media (max-width:767px){
+  .nav-icones{display:none}
+  .botao-menu{display:block}
+  .cabecalho{display:block}
+  .placa-topo{width:min(360px,78vw);margin-right:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  .painel-menu{scroll-behavior:auto}
+}

@@ -1,28 +1,30 @@
 ---
 export const prerender = false;
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
 import { lerFornadas, escolherAtiva } from "../server/fornadas.mjs";
 const ativa = escolherAtiva(lerFornadas());
 const pecas = ativa?.produtos ?? [];
 ---
 <Base titulo="Fornada de Natal — Fernanda Soares">
-  <article id="conteudo" class="pagina">
-    <h1 class="placa-titulo placa-titulo--natal">Fornada de Natal</h1>
-    <div class="natal-colunas">
-      <figure class="painel-ilustracao">
-        <img src="/mapa/locais/local-cavalete-natal.png" alt="" />
-        <figcaption>{ativa ? ativa.titulo : "Próxima fornada em breve"}</figcaption>
-      </figure>
-      <ul class="grelha-pecas">
-        {pecas.map((p) => (
-          <li class="cartao">
-            <h3>{p.nome}</h3>
-            <p class="nota-exemplo">{ativa?.exemplo ? "Exemplo. Ainda sem fotografia real." : ""}</p>
-            <a class="placa" href={ativa?.link || "/natal/"} aria-label={`Ver ${p.nome}`}>Ver</a>
-          </li>
-        ))}
-        {!pecas.length && <li class="cartao"><h3>Próxima fornada em breve</h3></li>}
-      </ul>
-    </div>
+  <article id="conteudo" class="miolo">
+    <Figura pasta="Natal" nome="06-cabecalho-natal" largura={280} />
+    <h1>Fornada de Natal</h1>
+    <Figura pasta="Natal" nome="07-divisor-natal" largura={420} />
+    <p class="nota-exemplo">EXEMPLO. Dados de demonstração, não são peças reais.</p>
+    <ul class="pecas">
+      {pecas.map((p) => (
+        <li class="peca">
+          <img class="foto" src="/img/interior/Natal/12-peca-a-caminho-do-forno-desktop@2x.webp" alt="" width="240" loading="lazy" />
+          <img class="sombra" src="/img/interior/Comuns/11-sombra-pouso-desktop@2x.webp" alt="" width="200" />
+          <div class="etiqueta">
+            <img src="/img/interior/Comuns/10-etiqueta-cordel-desktop@2x.webp" alt="" />
+            <span>{p.nome}</span>
+          </div>
+          <a class="botao-placa" href={ativa?.link || "/natal/"}>Ver</a>
+        </li>
+      ))}
+      {!pecas.length && <li class="peca"><p>Próxima fornada em breve</p></li>}
+    </ul>
   </article>
 </Base>
