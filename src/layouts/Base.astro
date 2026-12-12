@@ -4,6 +4,7 @@ const { titulo, descricao = "Aldeia de Fernanda Soares. Site de preparação par
 const caminho = Astro.url.pathname;
 const inicio = caminho === "/";
 const interior = ["/fornadas", "/portfolio", "/atelier", "/contactos", "/agenda", "/informacoes", "/natal"].some((p) => caminho.startsWith(p));
+const folha = interior && !caminho.startsWith("/contactos");
 const locais = [
   { id: "fornadas", href: "/fornadas/", nome: "Fornadas" },
   { id: "portfolio", href: "/portfolio/", nome: "Portfólio" },
@@ -32,7 +33,7 @@ function atual(href: string) {
     <link rel="stylesheet" href="/interface/01-css/mapa.css" />
     <link rel="stylesheet" href="/interface/01-css/interior.css" />
   </head>
-  <body class:list={[corpo, interior && "interior"]}>
+  <body class:list={[corpo, interior && "interior", folha && "folha"]}>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     {interior ? (
       <header class="cabecalho">
@@ -44,37 +45,18 @@ function atual(href: string) {
             <img src="/img/interior/Comuns/01-placa-topo-telemovel@2x.png" alt="" width="360" />
           </picture>
         </a>
-        <button class="botao-menu" type="button" aria-expanded="false" aria-controls="painel-menu">
-          <img class="fechado" src="/img/interior/Comuns/04-botao-menu-fechado-telemovel@2x.webp" alt="" width="48" height="48" />
-          <img class="aberto" src="/img/interior/Comuns/04-botao-menu-aberto-telemovel@2x.webp" alt="" width="48" height="48" />
-          <span>Menu</span>
-        </button>
+        <button class="botao-menu" type="button" aria-expanded="false" aria-controls="painel-menu">Menu</button>
         <nav class="nav-icones" aria-label="Páginas">
           {locais.map((l) => (
-            <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>
-              <span class="icone-moldura">
-                {atual(l.href) && <img class="brilho" src="/img/interior/Comuns/03-brilho-ativo-desktop@2x.webp" alt="" />}
-                <img class="icone" src={`/img/interior/Comuns/02-icone-${l.id}-desktop@2x.webp`} alt="" width="96" height="96" />
-              </span>
-              {l.nome}
-            </a>
+            <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>{l.nome}</a>
           ))}
         </nav>
         <div id="painel-menu" class="painel-menu" hidden>
-          <img class="painel-topo" src="/img/interior/Comuns/05-painel-menu-topo-telemovel@2x.webp" alt="" />
-          <div class="painel-miolo">
-            <ul class="painel-grelha">
-              {locais.map((l) => (
-                <li>
-                  <a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>
-                    <img src={`/img/interior/Comuns/02-icone-${l.id}-telemovel@2x.webp`} alt="" width="64" height="64" />
-                    {l.nome}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <img class="painel-base" src="/img/interior/Comuns/05-painel-menu-base-telemovel@2x.webp" alt="" />
+          <ul class="painel-grelha">
+            {locais.map((l) => (
+              <li><a href={l.href} aria-current={atual(l.href) ? "page" : undefined}>{l.nome}</a></li>
+            ))}
+          </ul>
         </div>
       </header>
     ) : (
@@ -82,7 +64,13 @@ function atual(href: string) {
         <a class="assinatura" href="/"><img src="/interface/06-logos/Logo_Fernanda_Soares.png" alt="Fernanda Soares" /></a>
       </header>
     )}
-    <slot />
+    {folha ? (
+      <div class="folha-aberta">
+        <img class="folha-ponta" src="/img/interior/Comuns/09-pergaminho-topo-desktop@2x.webp" alt="" width="900" />
+        <div class="folha-meio"><slot /></div>
+        <img class="folha-ponta" src="/img/interior/Comuns/09-pergaminho-base-desktop@2x.webp" alt="" width="900" />
+      </div>
+    ) : <slot />}
     <footer class="rodape-ilustrado">
       <div class="rodape-placa">
         <picture>
