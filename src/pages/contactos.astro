@@ -1,17 +1,30 @@
 ---
 import Base from "../layouts/Base.astro";
+import Figura from "../components/Figura.astro";
 ---
 <Base titulo="Contactos — Fernanda Soares">
   <article id="conteudo" class="miolo">
     <h1>Contactos</h1>
     <Figura pasta="Comuns" nome="07-divisor" largura={420} />
+    <p class="coluna-texto">Se tens alguma dúvida, queres um orçamento personalizado, falar sobre uma peça ou inscrever-te num workshop, contacta-me aqui.</p>
+    <p class="coluna-texto">
+      <a class="sublinhado" href="mailto:contacto@fernandasoares.pt">E-mail</a>
+      {" · "}
+      <a class="sublinhado" href="https://wa.me/351910715338">WhatsApp</a>
+      {" · "}
+      <a class="sublinhado" href="https://www.instagram.com/fernandasoaresatelier">Instagram</a>
+      {" · "}
+      <a class="sublinhado" href="https://www.facebook.com/fernandasoaresatelier">Facebook</a>
+    </p>
     <form class="carta" id="carta">
-      <label for="nome">Nome</label>
+      <label for="nome">O seu nome</label>
       <input id="nome" name="nome" required />
-      <label for="email">E-mail</label>
+      <label for="email">O seu e-mail</label>
       <input id="email" name="email" type="email" required />
-      <label for="mensagem">Mensagem</label>
-      <textarea id="mensagem" name="mensagem" required></textarea>
+      <label for="assunto">Assunto</label>
+      <input id="assunto" name="assunto" />
+      <label for="mensagem">A sua mensagem (opcional)</label>
+      <textarea id="mensagem" name="mensagem"></textarea>
       <button class="selo-enviar" type="submit">Enviar</button>
       <img class="pena" src="/img/interior/Contactos/17-pena-desktop@2x.webp" alt="" width="72" />
       <p class="nota" hidden>A carta ficou registada neste ecrã. O envio para uma caixa de correio ainda não está ligado.</p>

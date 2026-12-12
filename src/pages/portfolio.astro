@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Figura from "../components/Figura.astro";
-const filtros = ["Tudo", "Canecas", "Enfeites", "Gnomos"];
+const filtros = ["Peças", "Feiras", "Ao Vivo"];
 const pecas = ["Caneca", "Enfeite", "Gnomo", "Porta-vela"];
 ---
 <Base titulo="Portfólio — Fernanda Soares">
@@ -12,7 +12,12 @@ const pecas = ["Caneca", "Enfeite", "Gnomo", "Porta-vela"];
     <div class="filtros" role="group" aria-label="Filtros">
       {filtros.map((f, i) => <button class="filtro" type="button" aria-pressed={i === 0 ? "true" : "false"}>{f}</button>)}
     </div>
-    <p class="coluna-texto fumo">EXEMPLO. Fernanda Soares é ceramista de fantasia. As peças nascem do medieval e da fantasia. Sem fotografia real.</p>
+    <div class="coluna-texto fumo">
+      <p>Fernanda Soares. Registo Nacional do Artesão n.º 115301. Fotografia por Marco Oliveira Photography.</p>
+      <p>Sou ceramista de fantasia. Crio peças funcionais e artísticas moldadas pela influência do medieval e da fantasia, inspiradas por dragões, castelos, feiticeiros e criaturas lendárias. A minha cerâmica nasce da fusão entre história e imaginação, trazendo para o dia a dia fragmentos de mundos fantásticos.</p>
+      <p>Nasci no Brasil e comecei a trabalhar com as artes aos 9 anos, ao lado da minha mãe. Hoje vivo em Portugal, onde transformo barro em peças carregadas do imaginário fantástico que me acompanha desde a infância.</p>
+      <p>Minhas influências são: O Hobbit, O Senhor dos Anéis, Harry Potter, Eragon, As Crónicas de Nárnia, A Guerra dos Tronos e muitos outros.</p>
+    </div>
     <ul class="pecas portfolio">
       {pecas.map((n) => (
         <li class="peca marca">
